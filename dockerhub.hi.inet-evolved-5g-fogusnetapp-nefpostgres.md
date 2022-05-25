@@ -41,8 +41,8 @@
 |CRITICAL|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|glibc: Stack-based buffer overflow in svcunix_create via long pathnames|libc6|2.24-11+deb9u4||
 |CRITICAL|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|glibc: Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc6|2.24-11+deb9u4||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28-12+deb9u1||
-|CRITICAL|[CVE-2022-29155](https://nvd.nist.gov/vuln/detail/CVE-2022-29155)|openldap: OpenLDAP SQL injection|libldap-2.4-2|2.4.44+dfsg-5+deb9u8||
-|CRITICAL|[CVE-2022-29155](https://nvd.nist.gov/vuln/detail/CVE-2022-29155)|openldap: OpenLDAP SQL injection|libldap-common|2.4.44+dfsg-5+deb9u8||
+|CRITICAL|[CVE-2022-29155](https://nvd.nist.gov/vuln/detail/CVE-2022-29155)|openldap: OpenLDAP SQL injection|libldap-2.4-2|2.4.44+dfsg-5+deb9u8|2.4.44+dfsg-5+deb9u9|
+|CRITICAL|[CVE-2022-29155](https://nvd.nist.gov/vuln/detail/CVE-2022-29155)|openldap: OpenLDAP SQL injection|libldap-common|2.4.44+dfsg-5+deb9u8|2.4.44+dfsg-5+deb9u9|
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libsqlite3-0|3.16.2-5+deb9u3||
 |CRITICAL|[CVE-2022-1292](https://nvd.nist.gov/vuln/detail/CVE-2022-1292)|openssl: c_rehash script allows command injection|libssl1.1|1.1.0l-1~deb9u5|1.1.0l-1~deb9u6|
 |CRITICAL|[CVE-2018-6485](https://nvd.nist.gov/vuln/detail/CVE-2018-6485)|glibc: Integer overflow in posix_memalign in memalign functions|locales|2.24-11+deb9u4||
@@ -373,4 +373,4 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
 |UNKNOWN|[DLA-2963-1](https://nvd.nist.gov/vuln/detail/DLA-2963-1)|tzdata - new timezone database|tzdata|2021a-0+deb9u2|2021a-0+deb9u3|
 ***
-Date: 2022-05-20
+Date: 2022-05-25
