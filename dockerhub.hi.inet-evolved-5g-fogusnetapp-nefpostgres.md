@@ -6,11 +6,11 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 42 |
-| HIGH | 72 |
-| MEDIUM | 45 |
+| CRITICAL | 43 |
+| HIGH | 73 |
+| MEDIUM | 47 |
 | LOW | 194 |
-| UNKNOWN | 1 |
+| UNKNOWN | 2 |
 
 ***
 
@@ -18,6 +18,7 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
+|CRITICAL|[CVE-2022-1664](https://nvd.nist.gov/vuln/detail/CVE-2022-1664)|Dpkg::Source::Archive in dpkg, the Debian package management system, b ...|dpkg|1.18.25|1.18.26|
 |CRITICAL|[CVE-2019-12900](https://nvd.nist.gov/vuln/detail/CVE-2019-12900)|bzip2: out-of-bounds write in function BZ2_decompress|libbz2-1.0|1.0.6-8.1||
 |CRITICAL|[CVE-2018-6485](https://nvd.nist.gov/vuln/detail/CVE-2018-6485)|glibc: Integer overflow in posix_memalign in memalign functions|libc-bin|2.24-11+deb9u4||
 |CRITICAL|[CVE-2018-6551](https://nvd.nist.gov/vuln/detail/CVE-2018-6551)|glibc: integer overflow in malloc functions|libc-bin|2.24-11+deb9u4||
@@ -132,6 +133,7 @@
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|util-linux|2.29.2-1+deb9u1||
 |HIGH|[CVE-2022-1271](https://nvd.nist.gov/vuln/detail/CVE-2022-1271)|gzip: arbitrary-file-write vulnerability|xz-utils|5.2.2-1.2|5.2.2-1.2+deb9u1|
 |HIGH|[CVE-2018-25032](https://nvd.nist.gov/vuln/detail/CVE-2018-25032)|zlib: A flaw found in zlib when compressing (not decompressing) certain inputs|zlib1g|1:1.2.8.dfsg-5|1:1.2.8.dfsg-5+deb9u1|
+|HIGH|[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)|runc: incorrect handling of inheritable capabilities|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |MEDIUM|[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)|glibc: getaddrinfo should reject IP addresses with trailing characters|libc-bin|2.24-11+deb9u4||
 |MEDIUM|[CVE-2017-12132](https://nvd.nist.gov/vuln/detail/CVE-2017-12132)|glibc: Fragmentation attacks possible when EDNS0 is enabled|libc-bin|2.24-11+deb9u4||
 |MEDIUM|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|libc-bin|2.24-11+deb9u4||
@@ -159,6 +161,7 @@
 |MEDIUM|[CVE-2020-14155](https://nvd.nist.gov/vuln/detail/CVE-2020-14155)|pcre: Integer overflow when parsing callout numeric arguments|libpcre3|2:8.39-3||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.16.2-5+deb9u3||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|libssl1.1|1.1.0l-1~deb9u5||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|libssl1.1|1.1.0l-1~deb9u5||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2016-9318](https://nvd.nist.gov/vuln/detail/CVE-2016-9318)|libxml2: XML External Entity vulnerability|libxml2|2.9.4+dfsg1-2.2+deb9u5|2.9.4+dfsg1-2.2+deb9u6|
@@ -175,6 +178,7 @@
 |MEDIUM|[CVE-2020-10029](https://nvd.nist.gov/vuln/detail/CVE-2020-10029)|glibc: stack corruption from crafted input in cosl, sinl, sincosl, and tanl functions|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)|glibc: iconv when processing invalid multi-byte input sequences fails to advance the input state, wh|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|openssl|1.1.0l-1~deb9u5||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|openssl|1.1.0l-1~deb9u5||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|v1.0.3|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|1.4.11||
@@ -372,5 +376,6 @@
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
 |UNKNOWN|[DLA-2963-1](https://nvd.nist.gov/vuln/detail/DLA-2963-1)|tzdata - new timezone database|tzdata|2021a-0+deb9u2|2021a-0+deb9u3|
+|UNKNOWN|[DLA-3051-1](https://nvd.nist.gov/vuln/detail/DLA-3051-1)|tzdata - new timezone database|tzdata|2021a-0+deb9u2|2021a-0+deb9u4|
 ***
-Date: 2022-05-25
+Date: 2022-06-22

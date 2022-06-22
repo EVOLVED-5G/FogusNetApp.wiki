@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 42 |
 | HIGH | 293 |
-| MEDIUM | 256 |
+| MEDIUM | 260 |
 | LOW | 563 |
-| UNKNOWN | 6 |
+| UNKNOWN | 4 |
 
 ***
 
@@ -533,6 +533,8 @@
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.34.1-3||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-dev|3.34.1-3||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|libssl-dev|1.1.1n-0+deb11u1||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|libssl1.1|1.1.1n-0+deb11u1||
 |MEDIUM|[CVE-2021-28544](https://nvd.nist.gov/vuln/detail/CVE-2021-28544)|subversion: SVN authz protected copyfrom paths regression|libsvn1|1.14.1-3|1.14.1-3+deb11u1|
 |MEDIUM|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff-dev|4.2.0-1+deb11u1||
@@ -596,6 +598,8 @@
 |MEDIUM|[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)|kernel: sleep in atomic bug when firmware download timeout|linux-libc-dev|5.10.106-1|5.10.120-1|
 |MEDIUM|[CVE-2022-2078](https://nvd.nist.gov/vuln/detail/CVE-2022-2078)|kernel: Vulnerability of buffer overflow in nft_set_desc_concat_parse()|linux-libc-dev|5.10.106-1|5.10.120-1|
 |MEDIUM|[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)|kernel: possible to use the debugger to write zero into a location of choice|linux-libc-dev|5.10.106-1|5.10.120-1|
+|MEDIUM|[CVE-2022-33981](https://nvd.nist.gov/vuln/detail/CVE-2022-33981)|kernel: use-after-free in floppy driver may lead to a DoS|linux-libc-dev|5.10.106-1|5.10.113-1|
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|openssl|1.1.1n-0+deb11u1||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3.9|3.9.2-1||
@@ -1175,8 +1179,6 @@
 |UNKNOWN|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|The PPM reader in libjpeg-turbo through 2.0.90 mishandles use of tjLoa ...|libjpeg-dev|1:2.0.6-4||
 |UNKNOWN|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|The PPM reader in libjpeg-turbo through 2.0.90 mishandles use of tjLoa ...|libjpeg62-turbo|1:2.0.6-4||
 |UNKNOWN|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|The PPM reader in libjpeg-turbo through 2.0.90 mishandles use of tjLoa ...|libjpeg62-turbo-dev|1:2.0.6-4||
-|UNKNOWN|[CVE-2022-20148](https://nvd.nist.gov/vuln/detail/CVE-2022-20148)|In TBD of TBD, there is a possible use-after-free due to a race condit ...|linux-libc-dev|5.10.106-1||
 |UNKNOWN|[CVE-2022-20153](https://nvd.nist.gov/vuln/detail/CVE-2022-20153)|In rcu_cblist_dequeue of rcu_segcblist.c, there is a possible use-afte ...|linux-libc-dev|5.10.106-1|5.10.113-1|
-|UNKNOWN|[CVE-2022-33981](https://nvd.nist.gov/vuln/detail/CVE-2022-33981)|drivers/block/floppy.c in the Linux kernel before 5.17.6 is vulnerable ...|linux-libc-dev|5.10.106-1|5.10.113-1|
 ***
-Date: 2022-06-21
+Date: 2022-06-22
