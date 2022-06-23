@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 42 |
 | HIGH | 293 |
-| MEDIUM | 260 |
+| MEDIUM | 264 |
 | LOW | 563 |
-| UNKNOWN | 4 |
+| UNKNOWN | 1 |
 
 ***
 
@@ -293,7 +293,7 @@
 |HIGH|[CVE-2022-1048](https://nvd.nist.gov/vuln/detail/CVE-2022-1048)|kernel: race condition in snd_pcm_hw_free leading to use-after-free|linux-libc-dev|5.10.106-1|5.10.113-1|
 |HIGH|[CVE-2022-1247](https://nvd.nist.gov/vuln/detail/CVE-2022-1247)|kernel: A race condition bug in rose_connect()|linux-libc-dev|5.10.106-1||
 |HIGH|[CVE-2022-1353](https://nvd.nist.gov/vuln/detail/CVE-2022-1353)|Kernel: A kernel-info-leak issue in pfkey_register|linux-libc-dev|5.10.106-1|5.10.113-1|
-|HIGH|[CVE-2022-1652](https://nvd.nist.gov/vuln/detail/CVE-2022-1652)|kernel: A concurrency use-after-free in bad_flp_intr|linux-libc-dev|5.10.106-1||
+|HIGH|[CVE-2022-1652](https://nvd.nist.gov/vuln/detail/CVE-2022-1652)|kernel: A concurrency use-after-free in bad_flp_intr|linux-libc-dev|5.10.106-1|5.10.120-1|
 |HIGH|[CVE-2022-1679](https://nvd.nist.gov/vuln/detail/CVE-2022-1679)|kernel: Use-After-Free in ath9k_htc_probe_device() could cause an escalation of privileges|linux-libc-dev|5.10.106-1||
 |HIGH|[CVE-2022-1786](https://nvd.nist.gov/vuln/detail/CVE-2022-1786)|kernel: invalid-free in io_uring that can lead to LPE|linux-libc-dev|5.10.106-1|5.10.120-1|
 |HIGH|[CVE-2022-1882](https://nvd.nist.gov/vuln/detail/CVE-2022-1882)|kernel: Use-After-Free in free_pipe_info() could cause an escalation of privileges|linux-libc-dev|5.10.106-1||
@@ -417,6 +417,9 @@
 |MEDIUM|[CVE-2022-25309](https://nvd.nist.gov/vuln/detail/CVE-2022-25309)|fribidi: Heap-buffer-overflow in fribidi_cap_rtl_to_unicode|libfribidi0|1.0.8-2||
 |MEDIUM|[CVE-2022-25310](https://nvd.nist.gov/vuln/detail/CVE-2022-25310)|fribidi: SEGV in fribidi_remove_bidi_marks|libfribidi0|1.0.8-2||
 |MEDIUM|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|GnuTLS: Null pointer dereference in MD_UPDATE|libgnutls30|3.7.1-5||
+|MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg-dev|1:2.0.6-4||
+|MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo|1:2.0.6-4||
+|MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo-dev|1:2.0.6-4||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3||
@@ -533,8 +536,8 @@
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.34.1-3||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-dev|3.34.1-3||
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|libssl-dev|1.1.1n-0+deb11u1||
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|libssl1.1|1.1.1n-0+deb11u1||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl-dev|1.1.1n-0+deb11u1||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.1n-0+deb11u1||
 |MEDIUM|[CVE-2021-28544](https://nvd.nist.gov/vuln/detail/CVE-2021-28544)|subversion: SVN authz protected copyfrom paths regression|libsvn1|1.14.1-3|1.14.1-3+deb11u1|
 |MEDIUM|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff-dev|4.2.0-1+deb11u1||
@@ -579,7 +582,7 @@
 |MEDIUM|[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)|kernel: information leak in  scsi_ioctl()|linux-libc-dev|5.10.106-1|5.10.120-1|
 |MEDIUM|[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)|kernel: swiotlb information leak with DMA_FROM_DEVICE|linux-libc-dev|5.10.106-1|5.10.120-1|
 |MEDIUM|[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)|kernel: uninitialized registers on stack in nft_do_chain can cause kernel pointer leakage to UM|linux-libc-dev|5.10.106-1|5.10.113-1|
-|MEDIUM|[CVE-2022-1158](https://nvd.nist.gov/vuln/detail/CVE-2022-1158)|kernel: KASAN UAF write exception may lead to DoS|linux-libc-dev|5.10.106-1|5.10.113-1|
+|MEDIUM|[CVE-2022-1158](https://nvd.nist.gov/vuln/detail/CVE-2022-1158)|kernel: KVM: cmpxchg_gpte can write to pfns outside the userspace region|linux-libc-dev|5.10.106-1|5.10.113-1|
 |MEDIUM|[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)|kernel: use-after-free and memory errors in ext4 when mounting and operating on a corrupted image|linux-libc-dev|5.10.106-1||
 |MEDIUM|[CVE-2022-1195](https://nvd.nist.gov/vuln/detail/CVE-2022-1195)|kernel: A possible race condition (use-after-free) in drivers/net/hamradio/6pack ( mkiss.c) after un|linux-libc-dev|5.10.106-1|5.10.113-1|
 |MEDIUM|[CVE-2022-1198](https://nvd.nist.gov/vuln/detail/CVE-2022-1198)|kernel: use-after-free in drivers/net/hamradio/6pack.c|linux-libc-dev|5.10.106-1|5.10.113-1|
@@ -588,7 +591,7 @@
 |MEDIUM|[CVE-2022-1205](https://nvd.nist.gov/vuln/detail/CVE-2022-1205)|kernel: Null pointer dereference and use after free in net/ax25/ax25_timer.c|linux-libc-dev|5.10.106-1|5.10.113-1|
 |MEDIUM|[CVE-2022-1280](https://nvd.nist.gov/vuln/detail/CVE-2022-1280)|kernel: concurrency use-after-free between drm_setmaster_ioctl and drm_mode_getresources|linux-libc-dev|5.10.106-1||
 |MEDIUM|[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)|kernel: possible race condition in drivers/tty/tty_buffers.c|linux-libc-dev|5.10.106-1||
-|MEDIUM|[CVE-2022-1508](https://nvd.nist.gov/vuln/detail/CVE-2022-1508)|kernel: out-of-bounds read in iov_iter_revert() in lib/iov_iter.c|linux-libc-dev|5.10.106-1||
+|MEDIUM|[CVE-2022-1508](https://nvd.nist.gov/vuln/detail/CVE-2022-1508)|kernel: out-of-bounds read in iov_iter_revert() in lib/iov_iter.c|linux-libc-dev|5.10.106-1|5.10.120-1|
 |MEDIUM|[CVE-2022-1516](https://nvd.nist.gov/vuln/detail/CVE-2022-1516)|kernel: null-ptr-deref caused by x25_disconnect|linux-libc-dev|5.10.106-1|5.10.113-1|
 |MEDIUM|[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)|kernel: race condition in perf_event_open leads to privilege escalation|linux-libc-dev|5.10.106-1|5.10.120-1|
 |MEDIUM|[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)|kernel: KVM: NULL pointer dereference in kvm_mmu_invpcid_gva|linux-libc-dev|5.10.106-1|5.10.120-1|
@@ -598,8 +601,9 @@
 |MEDIUM|[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)|kernel: sleep in atomic bug when firmware download timeout|linux-libc-dev|5.10.106-1|5.10.120-1|
 |MEDIUM|[CVE-2022-2078](https://nvd.nist.gov/vuln/detail/CVE-2022-2078)|kernel: Vulnerability of buffer overflow in nft_set_desc_concat_parse()|linux-libc-dev|5.10.106-1|5.10.120-1|
 |MEDIUM|[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)|kernel: possible to use the debugger to write zero into a location of choice|linux-libc-dev|5.10.106-1|5.10.120-1|
+|MEDIUM|[CVE-2022-2153](https://nvd.nist.gov/vuln/detail/CVE-2022-2153)|kernel: KVM: NULL pointer dereference in kvm_irq_delivery_to_apic_fast()|linux-libc-dev|5.10.106-1|5.10.113-1|
 |MEDIUM|[CVE-2022-33981](https://nvd.nist.gov/vuln/detail/CVE-2022-33981)|kernel: use-after-free in floppy driver may lead to a DoS|linux-libc-dev|5.10.106-1|5.10.113-1|
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|openssl|1.1.1n-0+deb11u1||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.1n-0+deb11u1||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3.9|3.9.2-1||
@@ -1176,9 +1180,6 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
-|UNKNOWN|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|The PPM reader in libjpeg-turbo through 2.0.90 mishandles use of tjLoa ...|libjpeg-dev|1:2.0.6-4||
-|UNKNOWN|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|The PPM reader in libjpeg-turbo through 2.0.90 mishandles use of tjLoa ...|libjpeg62-turbo|1:2.0.6-4||
-|UNKNOWN|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|The PPM reader in libjpeg-turbo through 2.0.90 mishandles use of tjLoa ...|libjpeg62-turbo-dev|1:2.0.6-4||
 |UNKNOWN|[CVE-2022-20153](https://nvd.nist.gov/vuln/detail/CVE-2022-20153)|In rcu_cblist_dequeue of rcu_segcblist.c, there is a possible use-afte ...|linux-libc-dev|5.10.106-1|5.10.113-1|
 ***
-Date: 2022-06-22
+Date: 2022-06-23
