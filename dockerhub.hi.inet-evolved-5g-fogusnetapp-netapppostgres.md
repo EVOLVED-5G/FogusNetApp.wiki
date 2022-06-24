@@ -10,7 +10,6 @@
 | HIGH | 66 |
 | MEDIUM | 44 |
 | LOW | 194 |
-| UNKNOWN | 1 |
 
 ***
 
@@ -149,7 +148,7 @@
 |MEDIUM|[CVE-2020-14155](https://nvd.nist.gov/vuln/detail/CVE-2020-14155)|pcre: Integer overflow when parsing callout numeric arguments|libpcre3|2:8.39-3||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.16.2-5+deb9u3||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|libssl1.1|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|libssl1.1|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)|glibc: getaddrinfo should reject IP addresses with trailing characters|locales|2.24-11+deb9u4||
@@ -163,7 +162,7 @@
 |MEDIUM|[CVE-2020-10029](https://nvd.nist.gov/vuln/detail/CVE-2020-10029)|glibc: stack corruption from crafted input in cosl, sinl, sincosl, and tanl functions|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)|glibc: iconv when processing invalid multi-byte input sequences fails to advance the input state, wh|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|openssl|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|v1.0.3|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|1.4.11||
@@ -360,6 +359,5 @@
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.29b-1.1+deb9u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
-|UNKNOWN|[DLA-3051-1](https://nvd.nist.gov/vuln/detail/DLA-3051-1)|tzdata - new timezone database|tzdata|2021a-0+deb9u3|2021a-0+deb9u4|
 ***
-Date: 2022-06-22
+Date: 2022-06-24

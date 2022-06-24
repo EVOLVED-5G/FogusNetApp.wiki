@@ -6,11 +6,11 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 35 |
-| HIGH | 271 |
-| MEDIUM | 246 |
-| LOW | 563 |
-| UNKNOWN | 3 |
+| CRITICAL | 34 |
+| HIGH | 266 |
+| MEDIUM | 238 |
+| LOW | 562 |
+| UNKNOWN | 1 |
 
 ***
 
@@ -52,7 +52,6 @@
 |CRITICAL|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python(mailcap): findmatch() function does not sanitise the second argument|python3.9-minimal|3.9.2-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|python3.9-minimal|3.9.2-1||
 |CRITICAL|[CVE-2021-35042](https://nvd.nist.gov/vuln/detail/CVE-2021-35042)|django: potential SQL injection via unsanitized QuerySet.order_by() input|Django|3.1.7|3.1.13, 3.2.5|
-|CRITICAL|[CVE-2022-24065](https://nvd.nist.gov/vuln/detail/CVE-2022-24065)|The package cookiecutter before 2.1.1 are vulnerable to Command Inject ...|cookiecutter|1.7.3|2.1.1|
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|comerr-dev|1.46.2-2||
 |HIGH|[CVE-2021-22946](https://nvd.nist.gov/vuln/detail/CVE-2021-22946)|curl: Requirement to use TLS not properly enforced for IMAP, POP3, and FTP protocols|curl|7.74.0-1.3+deb11u1||
 |HIGH|[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)|curl: OAUTH2 bearer bypass in connection re-use|curl|7.74.0-1.3+deb11u1||
@@ -265,25 +264,20 @@
 |HIGH|[CVE-2022-0391](https://nvd.nist.gov/vuln/detail/CVE-2022-0391)|python: urllib.parse does not sanitize URLs containing ASCII newline and tabs|libpython3.9-stdlib|3.9.2-1||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libss2|1.46.2-2||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libtinfo6|6.2+20201114-2||
-|HIGH|[CVE-2013-7445](https://nvd.nist.gov/vuln/detail/CVE-2013-7445)|kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2019-19378](https://nvd.nist.gov/vuln/detail/CVE-2019-19378)|kernel: out-of-bounds write in index_rbio_pages in fs/btrfs/raid56.c|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2019-19449](https://nvd.nist.gov/vuln/detail/CVE-2019-19449)|kernel: mounting a crafted f2fs filesystem image can lead to slab-out-of-bounds read access in f2fs_|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2019-19814](https://nvd.nist.gov/vuln/detail/CVE-2019-19814)|kernel: out-of-bounds write in __remove_dirty_segment in fs/f2fs/segment.c|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2020-12362](https://nvd.nist.gov/vuln/detail/CVE-2020-12362)|kernel: Integer overflow in Intel(R) Graphics Drivers|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2021-3847](https://nvd.nist.gov/vuln/detail/CVE-2021-3847)|kernel: low-privileged user privileges escalation|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2021-3864](https://nvd.nist.gov/vuln/detail/CVE-2021-3864)|kernel: descendant's dumpable setting with certain SUID binaries|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2021-39686](https://nvd.nist.gov/vuln/detail/CVE-2021-39686)|kernel: race condition in the Android binder driver could lead to incorrect security checks|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)|kernel: improper input validation may lead to privilege escalation|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)|kernel: Linux ebpf logic vulnerability leads to critical memory read and write gaining root privileg|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2022-1012](https://nvd.nist.gov/vuln/detail/CVE-2022-1012)|kernel: Small table perturb size in the TCP source port generation algorithm can lead to information|linux-libc-dev|5.10.113-1|5.10.120-1|
-|HIGH|[CVE-2022-1247](https://nvd.nist.gov/vuln/detail/CVE-2022-1247)|kernel: A race condition bug in rose_connect()|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2022-1652](https://nvd.nist.gov/vuln/detail/CVE-2022-1652)|kernel: A concurrency use-after-free in bad_flp_intr|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2022-1679](https://nvd.nist.gov/vuln/detail/CVE-2022-1679)|kernel: Use-After-Free in ath9k_htc_probe_device() could cause an escalation of privileges|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2022-1786](https://nvd.nist.gov/vuln/detail/CVE-2022-1786)|kernel: invalid-free in io_uring that can lead to LPE|linux-libc-dev|5.10.113-1|5.10.120-1|
-|HIGH|[CVE-2022-1882](https://nvd.nist.gov/vuln/detail/CVE-2022-1882)|kernel: Use-After-Free in free_pipe_info() could cause an escalation of privileges|linux-libc-dev|5.10.113-1||
-|HIGH|[CVE-2022-28893](https://nvd.nist.gov/vuln/detail/CVE-2022-28893)|kernel: Use after free in SUNRPC subsystem|linux-libc-dev|5.10.113-1|5.10.120-1|
-|HIGH|[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)|kernel: netfilter: nf_tables: incorrect NFT_STATEFUL_EXPR check leads to a use-after-free (write)|linux-libc-dev|5.10.113-1|5.10.120-1|
-|HIGH|[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)|kernel: Linux kernel for powerpc 32-bit buffer overflow in ptrace PEEKUSER/POKEUSER|linux-libc-dev|5.10.113-1||
+|HIGH|[CVE-2013-7445](https://nvd.nist.gov/vuln/detail/CVE-2013-7445)|kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2019-19378](https://nvd.nist.gov/vuln/detail/CVE-2019-19378)|kernel: out-of-bounds write in index_rbio_pages in fs/btrfs/raid56.c|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2019-19449](https://nvd.nist.gov/vuln/detail/CVE-2019-19449)|kernel: mounting a crafted f2fs filesystem image can lead to slab-out-of-bounds read access in f2fs_|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2019-19814](https://nvd.nist.gov/vuln/detail/CVE-2019-19814)|kernel: out-of-bounds write in __remove_dirty_segment in fs/f2fs/segment.c|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2020-12362](https://nvd.nist.gov/vuln/detail/CVE-2020-12362)|kernel: Integer overflow in Intel(R) Graphics Drivers|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2021-3847](https://nvd.nist.gov/vuln/detail/CVE-2021-3847)|kernel: low-privileged user privileges escalation|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2021-3864](https://nvd.nist.gov/vuln/detail/CVE-2021-3864)|kernel: descendant's dumpable setting with certain SUID binaries|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2021-39686](https://nvd.nist.gov/vuln/detail/CVE-2021-39686)|kernel: race condition in the Android binder driver could lead to incorrect security checks|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)|kernel: improper input validation may lead to privilege escalation|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)|kernel: Linux ebpf logic vulnerability leads to critical memory read and write gaining root privileg|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2022-1247](https://nvd.nist.gov/vuln/detail/CVE-2022-1247)|kernel: A race condition bug in rose_connect()|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2022-1679](https://nvd.nist.gov/vuln/detail/CVE-2022-1679)|kernel: Use-After-Free in ath9k_htc_probe_device() could cause an escalation of privileges|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2022-1882](https://nvd.nist.gov/vuln/detail/CVE-2022-1882)|kernel: Use-After-Free in free_pipe_info() could cause an escalation of privileges|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)|kernel: Linux kernel for powerpc 32-bit buffer overflow in ptrace PEEKUSER/POKEUSER|linux-libc-dev|5.10.120-1||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.5.15-0+deb11u1||
@@ -388,6 +382,9 @@
 |MEDIUM|[CVE-2022-25309](https://nvd.nist.gov/vuln/detail/CVE-2022-25309)|fribidi: Heap-buffer-overflow in fribidi_cap_rtl_to_unicode|libfribidi0|1.0.8-2||
 |MEDIUM|[CVE-2022-25310](https://nvd.nist.gov/vuln/detail/CVE-2022-25310)|fribidi: SEGV in fribidi_remove_bidi_marks|libfribidi0|1.0.8-2||
 |MEDIUM|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|GnuTLS: Null pointer dereference in MD_UPDATE|libgnutls30|3.7.1-5||
+|MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg-dev|1:2.0.6-4||
+|MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo|1:2.0.6-4||
+|MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo-dev|1:2.0.6-4||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3||
@@ -504,8 +501,8 @@
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.34.1-3||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-dev|3.34.1-3||
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|libssl-dev|1.1.1n-0+deb11u2||
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|libssl1.1|1.1.1n-0+deb11u2||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl-dev|1.1.1n-0+deb11u2||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.1n-0+deb11u2||
 |MEDIUM|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiff-dev|4.2.0-1+deb11u1||
@@ -521,43 +518,32 @@
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)|libtiff: out-of-bounds read in LZWDecode|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1623](https://nvd.nist.gov/vuln/detail/CVE-2022-1623)|libtiff: out-of-bounds read in LZWDecode|libtiffxx5|4.2.0-1+deb11u1||
-|MEDIUM|[CVE-2019-15213](https://nvd.nist.gov/vuln/detail/CVE-2019-15213)|kernel: use-after-free caused by malicious USB device in drivers/media/usb/dvb-usb/dvb-usb-init.c|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2019-15794](https://nvd.nist.gov/vuln/detail/CVE-2019-15794)|kernel: Overlayfs in the Linux kernel and shiftfs  not restoring original value on error leading to |linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2019-16089](https://nvd.nist.gov/vuln/detail/CVE-2019-16089)|kernel: Improper return check in nbd_genl_status function in drivers/block/nbd.c|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2019-20794](https://nvd.nist.gov/vuln/detail/CVE-2019-20794)|kernel: task processes not being properly ended could lead to resource exhaustion|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2020-12363](https://nvd.nist.gov/vuln/detail/CVE-2020-12363)|kernel: Improper input validation in some Intel(R) Graphics Drivers|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2020-12364](https://nvd.nist.gov/vuln/detail/CVE-2020-12364)|kernel: Null pointer dereference in some Intel(R) Graphics Drivers|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2020-14304](https://nvd.nist.gov/vuln/detail/CVE-2020-14304)|kernel: ethtool when reading eeprom of device could lead to memory leak|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2020-15802](https://nvd.nist.gov/vuln/detail/CVE-2020-15802)|hardware: BLURtooth: "Dual mode" hardware using CTKD are vulnerable to key overwrite|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2020-24504](https://nvd.nist.gov/vuln/detail/CVE-2020-24504)|kernel: Uncontrolled resource consumption in some Intel(R) Ethernet E810 Adapter drivers|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2020-26555](https://nvd.nist.gov/vuln/detail/CVE-2020-26555)|kernel: Bluetooth BR/EDR PIN Pairing procedure is vulnerable to an impersonation attack|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)|kernel: an off-path attacker may inject data or terminate a victim's TCP session|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2021-33061](https://nvd.nist.gov/vuln/detail/CVE-2021-33061)|kernel: insufficient control flow management for the Intel(R) 82599 Ethernet Controllers and Adapter|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)|kernel: reading /proc/sysvipc/shm does not scale with large shared memory segment counts|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2021-3714](https://nvd.nist.gov/vuln/detail/CVE-2021-3714)|kernel: Remote Page Deduplication Attacks|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2021-3759](https://nvd.nist.gov/vuln/detail/CVE-2021-3759)|kernel: unaccounted ipc objects in Linux kernel lead to breaking memcg limits and DoS attacks|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2021-4023](https://nvd.nist.gov/vuln/detail/CVE-2021-4023)|kernel: Improper IO-uring request cancellation operation allows local users to cause a crash|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)|kernel: security regression for CVE-2018-13405|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2021-4149](https://nvd.nist.gov/vuln/detail/CVE-2021-4149)|kernel: Improper lock operation in btrfs|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2021-44879](https://nvd.nist.gov/vuln/detail/CVE-2021-44879)|kernel: NULL pointer dereference in folio_mark_dirty() via a crafted f2fs image|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2022-0171](https://nvd.nist.gov/vuln/detail/CVE-2022-0171)|kernel: KVM: cache incoherence issue in SEV API may lead to kernel crash|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2022-0400](https://nvd.nist.gov/vuln/detail/CVE-2022-0400)|kernel: Out of bounds read in the smc protocol stack|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)|kernel: memcg does not limit the number of POSIX file locks allowing memory exhaustion|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)|kernel: information leak in  scsi_ioctl()|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)|kernel: swiotlb information leak with DMA_FROM_DEVICE|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)|kernel: use-after-free and memory errors in ext4 when mounting and operating on a corrupted image|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2022-1280](https://nvd.nist.gov/vuln/detail/CVE-2022-1280)|kernel: concurrency use-after-free between drm_setmaster_ioctl and drm_mode_getresources|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)|kernel: possible race condition in drivers/tty/tty_buffers.c|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2022-1508](https://nvd.nist.gov/vuln/detail/CVE-2022-1508)|kernel: out-of-bounds read in iov_iter_revert() in lib/iov_iter.c|linux-libc-dev|5.10.113-1||
-|MEDIUM|[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)|kernel: race condition in perf_event_open leads to privilege escalation|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-1789](https://nvd.nist.gov/vuln/detail/CVE-2022-1789)|kernel: KVM: NULL pointer dereference in kvm_mmu_invpcid_gva|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-1852](https://nvd.nist.gov/vuln/detail/CVE-2022-1852)|kernel: NULL pointer dereference in x86_emulate_insn may lead to DoS|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-1972](https://nvd.nist.gov/vuln/detail/CVE-2022-1972)|kernel: out-of-bounds write vulnerability in nftable may lead to local privilege escalation|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-1974](https://nvd.nist.gov/vuln/detail/CVE-2022-1974)|kernel: use-after-free in /net/nfc/core.c causes kernel crash by simulating nfc device from user-spa|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)|kernel: sleep in atomic bug when firmware download timeout|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-2078](https://nvd.nist.gov/vuln/detail/CVE-2022-2078)|kernel: Vulnerability of buffer overflow in nft_set_desc_concat_parse()|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)|kernel: possible to use the debugger to write zero into a location of choice|linux-libc-dev|5.10.113-1|5.10.120-1|
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|In addition to the c_rehash shell command injection identified in CVE- ...|openssl|1.1.1n-0+deb11u2||
+|MEDIUM|[CVE-2019-15213](https://nvd.nist.gov/vuln/detail/CVE-2019-15213)|kernel: use-after-free caused by malicious USB device in drivers/media/usb/dvb-usb/dvb-usb-init.c|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2019-15794](https://nvd.nist.gov/vuln/detail/CVE-2019-15794)|kernel: Overlayfs in the Linux kernel and shiftfs  not restoring original value on error leading to |linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2019-16089](https://nvd.nist.gov/vuln/detail/CVE-2019-16089)|kernel: Improper return check in nbd_genl_status function in drivers/block/nbd.c|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2019-20794](https://nvd.nist.gov/vuln/detail/CVE-2019-20794)|kernel: task processes not being properly ended could lead to resource exhaustion|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2020-12363](https://nvd.nist.gov/vuln/detail/CVE-2020-12363)|kernel: Improper input validation in some Intel(R) Graphics Drivers|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2020-12364](https://nvd.nist.gov/vuln/detail/CVE-2020-12364)|kernel: Null pointer dereference in some Intel(R) Graphics Drivers|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2020-14304](https://nvd.nist.gov/vuln/detail/CVE-2020-14304)|kernel: ethtool when reading eeprom of device could lead to memory leak|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2020-15802](https://nvd.nist.gov/vuln/detail/CVE-2020-15802)|hardware: BLURtooth: "Dual mode" hardware using CTKD are vulnerable to key overwrite|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2020-24504](https://nvd.nist.gov/vuln/detail/CVE-2020-24504)|kernel: Uncontrolled resource consumption in some Intel(R) Ethernet E810 Adapter drivers|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2020-26555](https://nvd.nist.gov/vuln/detail/CVE-2020-26555)|kernel: Bluetooth BR/EDR PIN Pairing procedure is vulnerable to an impersonation attack|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2020-36516](https://nvd.nist.gov/vuln/detail/CVE-2020-36516)|kernel: an off-path attacker may inject data or terminate a victim's TCP session|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2021-33061](https://nvd.nist.gov/vuln/detail/CVE-2021-33061)|kernel: insufficient control flow management for the Intel(R) 82599 Ethernet Controllers and Adapter|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2021-3669](https://nvd.nist.gov/vuln/detail/CVE-2021-3669)|kernel: reading /proc/sysvipc/shm does not scale with large shared memory segment counts|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2021-3714](https://nvd.nist.gov/vuln/detail/CVE-2021-3714)|kernel: Remote Page Deduplication Attacks|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2021-3759](https://nvd.nist.gov/vuln/detail/CVE-2021-3759)|kernel: unaccounted ipc objects in Linux kernel lead to breaking memcg limits and DoS attacks|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2021-4023](https://nvd.nist.gov/vuln/detail/CVE-2021-4023)|kernel: Improper IO-uring request cancellation operation allows local users to cause a crash|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2021-4037](https://nvd.nist.gov/vuln/detail/CVE-2021-4037)|kernel: security regression for CVE-2018-13405|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2021-4149](https://nvd.nist.gov/vuln/detail/CVE-2021-4149)|kernel: Improper lock operation in btrfs|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2021-44879](https://nvd.nist.gov/vuln/detail/CVE-2021-44879)|kernel: NULL pointer dereference in folio_mark_dirty() via a crafted f2fs image|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2022-0171](https://nvd.nist.gov/vuln/detail/CVE-2022-0171)|kernel: KVM: cache incoherence issue in SEV API may lead to kernel crash|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2022-0400](https://nvd.nist.gov/vuln/detail/CVE-2022-0400)|kernel: Out of bounds read in the smc protocol stack|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)|kernel: memcg does not limit the number of POSIX file locks allowing memory exhaustion|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)|kernel: use-after-free and memory errors in ext4 when mounting and operating on a corrupted image|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2022-1280](https://nvd.nist.gov/vuln/detail/CVE-2022-1280)|kernel: concurrency use-after-free between drm_setmaster_ioctl and drm_mode_getresources|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)|kernel: possible race condition in drivers/tty/tty_buffers.c|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.1n-0+deb11u2||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3.9|3.9.2-1||
@@ -1053,49 +1039,48 @@
 |LOW|[CVE-2009-3546](https://nvd.nist.gov/vuln/detail/CVE-2009-3546)|gd: insufficient input validation in _gdGetColors()|libwmf0.2-7|0.2.8.4-17||
 |LOW|[CVE-2015-9019](https://nvd.nist.gov/vuln/detail/CVE-2015-9019)|libxslt: math.random() in xslt uses unseeded randomness|libxslt1-dev|1.1.34-4||
 |LOW|[CVE-2015-9019](https://nvd.nist.gov/vuln/detail/CVE-2015-9019)|libxslt: math.random() in xslt uses unseeded randomness|libxslt1.1|1.1.34-4||
-|LOW|[CVE-2004-0230](https://nvd.nist.gov/vuln/detail/CVE-2004-0230)|TCP, when using a large Window Size, makes it easier for remote attack ...|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2005-3660](https://nvd.nist.gov/vuln/detail/CVE-2005-3660)|Linux kernel 2.4 and 2.6 allows attackers to cause a denial of service ...|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2007-3719](https://nvd.nist.gov/vuln/detail/CVE-2007-3719)|kernel: secretly Monopolizing the CPU Without Superuser Privileges|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2008-2544](https://nvd.nist.gov/vuln/detail/CVE-2008-2544)|kernel: mounting proc readonly on a different mount point silently mounts it rw if the /proc mount i|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2008-4609](https://nvd.nist.gov/vuln/detail/CVE-2008-4609)|kernel: TCP protocol vulnerabilities from Outpost24|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2010-4563](https://nvd.nist.gov/vuln/detail/CVE-2010-4563)|kernel: ipv6: sniffer detection|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2010-5321](https://nvd.nist.gov/vuln/detail/CVE-2010-5321)|kernel: v4l: videobuf: hotfix a bug on multiple calls to mmap()|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2011-4915](https://nvd.nist.gov/vuln/detail/CVE-2011-4915)|fs/proc/base.c in the Linux kernel through 3.1 allows local users to o ...|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2011-4917](https://nvd.nist.gov/vuln/detail/CVE-2011-4917)|In the Linux kernel through 3.1 there is an information disclosure iss ...|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2012-4542](https://nvd.nist.gov/vuln/detail/CVE-2012-4542)|kernel: block: default SCSI command filter does not accomodate commands overlap across device classe|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2014-9892](https://nvd.nist.gov/vuln/detail/CVE-2014-9892)|The snd_compr_tstamp function in sound/core/compress_offload.c in the  ...|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2014-9900](https://nvd.nist.gov/vuln/detail/CVE-2014-9900)|kernel: Info leak in uninitialized structure ethtool_wolinfo in ethtool_get_wol()|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2015-2877](https://nvd.nist.gov/vuln/detail/CVE-2015-2877)|Kernel: Cross-VM ASL INtrospection (CAIN)|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2016-10723](https://nvd.nist.gov/vuln/detail/CVE-2016-10723)|** DISPUTED ** An issue was discovered in the Linux kernel through 4.1 ...|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2016-8660](https://nvd.nist.gov/vuln/detail/CVE-2016-8660)|kernel: xfs: local DoS due to a page lock order bug in the XFS seek hole/data implementation|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2017-0630](https://nvd.nist.gov/vuln/detail/CVE-2017-0630)|kernel: Information disclosure vulnerability in kernel trace subsystem|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2017-13693](https://nvd.nist.gov/vuln/detail/CVE-2017-13693)|kernel: ACPI operand cache leak in dsutils.c|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2017-13694](https://nvd.nist.gov/vuln/detail/CVE-2017-13694)|kernel: ACPI node and node_ext cache leak|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2018-1121](https://nvd.nist.gov/vuln/detail/CVE-2018-1121)|procps-ng, procps: process hiding through race condition enumerating /proc|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2018-12928](https://nvd.nist.gov/vuln/detail/CVE-2018-12928)|kernel: NULL pointer dereference in hfs_ext_read_extent in hfs.ko|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2018-17977](https://nvd.nist.gov/vuln/detail/CVE-2018-17977)|kernel: Mishandled interactions among XFRM Netlink messages, IPPROTO_AH packets, and IPPROTO_IP pack|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-11191](https://nvd.nist.gov/vuln/detail/CVE-2019-11191)|kernel: race condition in load_aout_binary() allows local users to bypass ASLR on setuid a.out progr|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-12378](https://nvd.nist.gov/vuln/detail/CVE-2019-12378)|kernel: unchecked kmalloc of new_ra in ip6_ra_control leads to denial of service|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-12379](https://nvd.nist.gov/vuln/detail/CVE-2019-12379)|kernel:  memory leak in con_insert_unipair in drivers/tty/vt/consolemap.c|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-12380](https://nvd.nist.gov/vuln/detail/CVE-2019-12380)|kernel: memory allocation failure in the efi subsystem leads to denial of service|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-12381](https://nvd.nist.gov/vuln/detail/CVE-2019-12381)|kernel: unchecked kmalloc of new_ra in ip_ra_control leads to denial of service|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-12382](https://nvd.nist.gov/vuln/detail/CVE-2019-12382)|kernel: unchecked kstrdup of fwstr in drm_load_edid_firmware leads to denial of service|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-12455](https://nvd.nist.gov/vuln/detail/CVE-2019-12455)|kernel: null pointer dereference in sunxi_divs_clk_setup in drivers/clk/sunxi/clk-sunxi.c causing de|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-12456](https://nvd.nist.gov/vuln/detail/CVE-2019-12456)|kernel: double fetch in the MPT3COMMAND case in _ctl_ioctl_main in drivers/scsi/mpt3sas/mpt3sas_ctl.|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-16229](https://nvd.nist.gov/vuln/detail/CVE-2019-16229)|kernel: null pointer dereference in drivers/gpu/drm/amd/amdkfd/kfd_interrupt.c|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-16230](https://nvd.nist.gov/vuln/detail/CVE-2019-16230)|kernel: null pointer dereference in drivers/gpu/drm/radeon/radeon_display.c|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-16231](https://nvd.nist.gov/vuln/detail/CVE-2019-16231)|kernel: null-pointer dereference in drivers/net/fjes/fjes_main.c|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-16232](https://nvd.nist.gov/vuln/detail/CVE-2019-16232)|kernel: null-pointer dereference in drivers/net/wireless/marvell/libertas/if_sdio.c|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-16233](https://nvd.nist.gov/vuln/detail/CVE-2019-16233)|kernel: null pointer dereference in drivers/scsi/qla2xxx/qla_os.c|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)|kernel: null pointer dereference in drivers/net/wireless/intel/iwlwifi/pcie/trans.c|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2019-19070](https://nvd.nist.gov/vuln/detail/CVE-2019-19070)|kernel: A memory leak in the spi_gpio_probe() function in drivers/spi/spi-gpio.c allows for a DoS|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2020-11725](https://nvd.nist.gov/vuln/detail/CVE-2020-11725)|kernel: improper handling of private_size*count multiplication due to count=info->owner typo|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2020-35501](https://nvd.nist.gov/vuln/detail/CVE-2020-35501)|kernel: audit not logging access to syscall open_by_handle_at for users with CAP_DAC_READ_SEARCH cap|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2021-26934](https://nvd.nist.gov/vuln/detail/CVE-2021-26934)|An issue was discovered in the Linux kernel 4.18 through 5.10.16, as u ...|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2021-32078](https://nvd.nist.gov/vuln/detail/CVE-2021-32078)|kernel: out-of-bounds read in arch/arm/mach-footbridge/personal-pci.c due to improper input validati|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2022-1734](https://nvd.nist.gov/vuln/detail/CVE-2022-1734)|kernel: Use-After-Free in NFC driver in nfcmrvl_nci_unregister_dev when simulating NFC device from u|linux-libc-dev|5.10.113-1|5.10.120-1|
-|LOW|[CVE-2022-25265](https://nvd.nist.gov/vuln/detail/CVE-2022-25265)|kernel: Executable Space Protection Bypass|linux-libc-dev|5.10.113-1||
-|LOW|[CVE-2022-32296](https://nvd.nist.gov/vuln/detail/CVE-2022-32296)|kernel: insufficient TCP source port randomness leads to client identification|linux-libc-dev|5.10.113-1||
+|LOW|[CVE-2004-0230](https://nvd.nist.gov/vuln/detail/CVE-2004-0230)|TCP, when using a large Window Size, makes it easier for remote attack ...|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2005-3660](https://nvd.nist.gov/vuln/detail/CVE-2005-3660)|Linux kernel 2.4 and 2.6 allows attackers to cause a denial of service ...|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2007-3719](https://nvd.nist.gov/vuln/detail/CVE-2007-3719)|kernel: secretly Monopolizing the CPU Without Superuser Privileges|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2008-2544](https://nvd.nist.gov/vuln/detail/CVE-2008-2544)|kernel: mounting proc readonly on a different mount point silently mounts it rw if the /proc mount i|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2008-4609](https://nvd.nist.gov/vuln/detail/CVE-2008-4609)|kernel: TCP protocol vulnerabilities from Outpost24|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2010-4563](https://nvd.nist.gov/vuln/detail/CVE-2010-4563)|kernel: ipv6: sniffer detection|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2010-5321](https://nvd.nist.gov/vuln/detail/CVE-2010-5321)|kernel: v4l: videobuf: hotfix a bug on multiple calls to mmap()|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2011-4915](https://nvd.nist.gov/vuln/detail/CVE-2011-4915)|fs/proc/base.c in the Linux kernel through 3.1 allows local users to o ...|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2011-4917](https://nvd.nist.gov/vuln/detail/CVE-2011-4917)|In the Linux kernel through 3.1 there is an information disclosure iss ...|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2012-4542](https://nvd.nist.gov/vuln/detail/CVE-2012-4542)|kernel: block: default SCSI command filter does not accomodate commands overlap across device classe|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2014-9892](https://nvd.nist.gov/vuln/detail/CVE-2014-9892)|The snd_compr_tstamp function in sound/core/compress_offload.c in the  ...|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2014-9900](https://nvd.nist.gov/vuln/detail/CVE-2014-9900)|kernel: Info leak in uninitialized structure ethtool_wolinfo in ethtool_get_wol()|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2015-2877](https://nvd.nist.gov/vuln/detail/CVE-2015-2877)|Kernel: Cross-VM ASL INtrospection (CAIN)|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2016-10723](https://nvd.nist.gov/vuln/detail/CVE-2016-10723)|** DISPUTED ** An issue was discovered in the Linux kernel through 4.1 ...|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2016-8660](https://nvd.nist.gov/vuln/detail/CVE-2016-8660)|kernel: xfs: local DoS due to a page lock order bug in the XFS seek hole/data implementation|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2017-0630](https://nvd.nist.gov/vuln/detail/CVE-2017-0630)|kernel: Information disclosure vulnerability in kernel trace subsystem|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2017-13693](https://nvd.nist.gov/vuln/detail/CVE-2017-13693)|kernel: ACPI operand cache leak in dsutils.c|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2017-13694](https://nvd.nist.gov/vuln/detail/CVE-2017-13694)|kernel: ACPI node and node_ext cache leak|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2018-1121](https://nvd.nist.gov/vuln/detail/CVE-2018-1121)|procps-ng, procps: process hiding through race condition enumerating /proc|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2018-12928](https://nvd.nist.gov/vuln/detail/CVE-2018-12928)|kernel: NULL pointer dereference in hfs_ext_read_extent in hfs.ko|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2018-17977](https://nvd.nist.gov/vuln/detail/CVE-2018-17977)|kernel: Mishandled interactions among XFRM Netlink messages, IPPROTO_AH packets, and IPPROTO_IP pack|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-11191](https://nvd.nist.gov/vuln/detail/CVE-2019-11191)|kernel: race condition in load_aout_binary() allows local users to bypass ASLR on setuid a.out progr|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-12378](https://nvd.nist.gov/vuln/detail/CVE-2019-12378)|kernel: unchecked kmalloc of new_ra in ip6_ra_control leads to denial of service|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-12379](https://nvd.nist.gov/vuln/detail/CVE-2019-12379)|kernel:  memory leak in con_insert_unipair in drivers/tty/vt/consolemap.c|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-12380](https://nvd.nist.gov/vuln/detail/CVE-2019-12380)|kernel: memory allocation failure in the efi subsystem leads to denial of service|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-12381](https://nvd.nist.gov/vuln/detail/CVE-2019-12381)|kernel: unchecked kmalloc of new_ra in ip_ra_control leads to denial of service|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-12382](https://nvd.nist.gov/vuln/detail/CVE-2019-12382)|kernel: unchecked kstrdup of fwstr in drm_load_edid_firmware leads to denial of service|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-12455](https://nvd.nist.gov/vuln/detail/CVE-2019-12455)|kernel: null pointer dereference in sunxi_divs_clk_setup in drivers/clk/sunxi/clk-sunxi.c causing de|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-12456](https://nvd.nist.gov/vuln/detail/CVE-2019-12456)|kernel: double fetch in the MPT3COMMAND case in _ctl_ioctl_main in drivers/scsi/mpt3sas/mpt3sas_ctl.|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-16229](https://nvd.nist.gov/vuln/detail/CVE-2019-16229)|kernel: null pointer dereference in drivers/gpu/drm/amd/amdkfd/kfd_interrupt.c|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-16230](https://nvd.nist.gov/vuln/detail/CVE-2019-16230)|kernel: null pointer dereference in drivers/gpu/drm/radeon/radeon_display.c|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-16231](https://nvd.nist.gov/vuln/detail/CVE-2019-16231)|kernel: null-pointer dereference in drivers/net/fjes/fjes_main.c|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-16232](https://nvd.nist.gov/vuln/detail/CVE-2019-16232)|kernel: null-pointer dereference in drivers/net/wireless/marvell/libertas/if_sdio.c|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-16233](https://nvd.nist.gov/vuln/detail/CVE-2019-16233)|kernel: null pointer dereference in drivers/scsi/qla2xxx/qla_os.c|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-16234](https://nvd.nist.gov/vuln/detail/CVE-2019-16234)|kernel: null pointer dereference in drivers/net/wireless/intel/iwlwifi/pcie/trans.c|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2019-19070](https://nvd.nist.gov/vuln/detail/CVE-2019-19070)|kernel: A memory leak in the spi_gpio_probe() function in drivers/spi/spi-gpio.c allows for a DoS|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2020-11725](https://nvd.nist.gov/vuln/detail/CVE-2020-11725)|kernel: improper handling of private_size*count multiplication due to count=info->owner typo|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2020-35501](https://nvd.nist.gov/vuln/detail/CVE-2020-35501)|kernel: audit not logging access to syscall open_by_handle_at for users with CAP_DAC_READ_SEARCH cap|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2021-26934](https://nvd.nist.gov/vuln/detail/CVE-2021-26934)|An issue was discovered in the Linux kernel 4.18 through 5.10.16, as u ...|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2021-32078](https://nvd.nist.gov/vuln/detail/CVE-2021-32078)|kernel: out-of-bounds read in arch/arm/mach-footbridge/personal-pci.c due to improper input validati|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2022-25265](https://nvd.nist.gov/vuln/detail/CVE-2022-25265)|kernel: Executable Space Protection Bypass|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2022-32296](https://nvd.nist.gov/vuln/detail/CVE-2022-32296)|kernel: insufficient TCP source port randomness leads to client identification|linux-libc-dev|5.10.120-1||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.8.1-1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.8.1-1||
 |LOW|[CVE-2019-19882](https://nvd.nist.gov/vuln/detail/CVE-2019-19882)|shadow-utils: local users can obtain root access because setuid programs are misconfigured|login|1:4.8.1-1||
@@ -1133,8 +1118,6 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
-|UNKNOWN|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|The PPM reader in libjpeg-turbo through 2.0.90 mishandles use of tjLoa ...|libjpeg-dev|1:2.0.6-4||
-|UNKNOWN|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|The PPM reader in libjpeg-turbo through 2.0.90 mishandles use of tjLoa ...|libjpeg62-turbo|1:2.0.6-4||
-|UNKNOWN|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|The PPM reader in libjpeg-turbo through 2.0.90 mishandles use of tjLoa ...|libjpeg62-turbo-dev|1:2.0.6-4||
+|UNKNOWN|[CVE-2022-33068](https://nvd.nist.gov/vuln/detail/CVE-2022-33068)|An integer overflow in the component hb-ot-shape-fallback.cc of Harfbu ...|libharfbuzz0b|2.7.4-1||
 ***
-Date: 2022-06-22
+Date: 2022-06-24
