@@ -501,8 +501,8 @@
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.34.1-3||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-dev|3.34.1-3||
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl-dev|1.1.1n-0+deb11u2||
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.1n-0+deb11u2||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl-dev|1.1.1n-0+deb11u2|1.1.1n-0+deb11u3|
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.1n-0+deb11u2|1.1.1n-0+deb11u3|
 |MEDIUM|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiff-dev|4.2.0-1+deb11u1||
@@ -543,7 +543,7 @@
 |MEDIUM|[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)|kernel: use-after-free and memory errors in ext4 when mounting and operating on a corrupted image|linux-libc-dev|5.10.120-1||
 |MEDIUM|[CVE-2022-1280](https://nvd.nist.gov/vuln/detail/CVE-2022-1280)|kernel: concurrency use-after-free between drm_setmaster_ioctl and drm_mode_getresources|linux-libc-dev|5.10.120-1||
 |MEDIUM|[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)|kernel: possible race condition in drivers/tty/tty_buffers.c|linux-libc-dev|5.10.120-1||
-|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.1n-0+deb11u2||
+|MEDIUM|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.1n-0+deb11u2|1.1.1n-0+deb11u3|
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3.9|3.9.2-1||
@@ -1120,4 +1120,4 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
 |UNKNOWN|[CVE-2022-33068](https://nvd.nist.gov/vuln/detail/CVE-2022-33068)|An integer overflow in the component hb-ot-shape-fallback.cc of Harfbu ...|libharfbuzz0b|2.7.4-1||
 ***
-Date: 2022-06-24
+Date: 2022-06-27
