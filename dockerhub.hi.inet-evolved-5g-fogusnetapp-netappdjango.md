@@ -321,10 +321,10 @@
 |MEDIUM|[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)|curl: Server responses received before STARTTLS processed after TLS handshake|curl|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|curl|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|curl|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)|[Set-Cookie denial of service]|curl|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|[HTTP compression denial of service]|curl|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32207](https://nvd.nist.gov/vuln/detail/CVE-2022-32207)|[Unpreserved file permissions]|curl|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|[FTP-KRB bad message verification]|curl|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)|curl: Set-Cookie denial of service|curl|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|curl: HTTP compression denial of service|curl|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32207](https://nvd.nist.gov/vuln/detail/CVE-2022-32207)|curl: Unpreserved file permissions|curl|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|curl|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|imagemagick|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|imagemagick|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|imagemagick|8:6.9.11.60+dfsg-1.3||
@@ -361,24 +361,24 @@
 |MEDIUM|[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)|curl: Server responses received before STARTTLS processed after TLS handshake|libcurl3-gnutls|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl3-gnutls|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl3-gnutls|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)|[Set-Cookie denial of service]|libcurl3-gnutls|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|[HTTP compression denial of service]|libcurl3-gnutls|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32207](https://nvd.nist.gov/vuln/detail/CVE-2022-32207)|[Unpreserved file permissions]|libcurl3-gnutls|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|[FTP-KRB bad message verification]|libcurl3-gnutls|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)|curl: Set-Cookie denial of service|libcurl3-gnutls|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|curl: HTTP compression denial of service|libcurl3-gnutls|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32207](https://nvd.nist.gov/vuln/detail/CVE-2022-32207)|curl: Unpreserved file permissions|libcurl3-gnutls|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl3-gnutls|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)|curl: Server responses received before STARTTLS processed after TLS handshake|libcurl4|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl4|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl4|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)|[Set-Cookie denial of service]|libcurl4|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|[HTTP compression denial of service]|libcurl4|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32207](https://nvd.nist.gov/vuln/detail/CVE-2022-32207)|[Unpreserved file permissions]|libcurl4|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|[FTP-KRB bad message verification]|libcurl4|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)|curl: Set-Cookie denial of service|libcurl4|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|curl: HTTP compression denial of service|libcurl4|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32207](https://nvd.nist.gov/vuln/detail/CVE-2022-32207)|curl: Unpreserved file permissions|libcurl4|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl4|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)|curl: Server responses received before STARTTLS processed after TLS handshake|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)|[Set-Cookie denial of service]|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|[HTTP compression denial of service]|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32207](https://nvd.nist.gov/vuln/detail/CVE-2022-32207)|[Unpreserved file permissions]|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|[FTP-KRB bad message verification]|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32205](https://nvd.nist.gov/vuln/detail/CVE-2022-32205)|curl: Set-Cookie denial of service|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|curl: HTTP compression denial of service|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32207](https://nvd.nist.gov/vuln/detail/CVE-2022-32207)|curl: Unpreserved file permissions|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
+|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl4-openssl-dev|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2020-21594](https://nvd.nist.gov/vuln/detail/CVE-2020-21594)|libde265 v1.0.4 contains a heap buffer overflow in the put_epel_hv_fal ...|libde265-0|1.0.8-1||
 |MEDIUM|[CVE-2020-21595](https://nvd.nist.gov/vuln/detail/CVE-2020-21595)|libde265 v1.0.4 contains a heap buffer overflow in the mc_luma functio ...|libde265-0|1.0.8-1||
 |MEDIUM|[CVE-2020-21596](https://nvd.nist.gov/vuln/detail/CVE-2020-21596)|libde265 v1.0.4 contains a global buffer overflow in the decode_CABAC_ ...|libde265-0|1.0.8-1||
