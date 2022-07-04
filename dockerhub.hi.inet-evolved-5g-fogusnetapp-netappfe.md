@@ -7,9 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 38 |
-| HIGH | 416 |
-| MEDIUM | 470 |
-| LOW | 1172 |
+| HIGH | 417 |
+| MEDIUM | 474 |
+| LOW | 1170 |
+| UNKNOWN | 11 |
 
 ***
 
@@ -416,25 +417,26 @@
 |HIGH|[CVE-2021-38207](https://nvd.nist.gov/vuln/detail/CVE-2021-38207)|kernel: buffer overflow in drivers/net/ethernet/xilinx/ll_temac_main.c by sending heavy network traf|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2021-3847](https://nvd.nist.gov/vuln/detail/CVE-2021-3847)|kernel: low-privileged user privileges escalation|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2021-3864](https://nvd.nist.gov/vuln/detail/CVE-2021-3864)|kernel: descendant's dumpable setting with certain SUID binaries|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2021-4197](https://nvd.nist.gov/vuln/detail/CVE-2021-4197)|kernel: cgroup: Use open-time creds and namespace for migration perm checks|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-1011](https://nvd.nist.gov/vuln/detail/CVE-2022-1011)|kernel: FUSE allows UAF reads of write() buffers, allowing theft of (partial) /etc/shadow hashes|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-1012](https://nvd.nist.gov/vuln/detail/CVE-2022-1012)|kernel: Small table perturb size in the TCP source port generation algorithm can lead to information|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-1048](https://nvd.nist.gov/vuln/detail/CVE-2022-1048)|kernel: race condition in snd_pcm_hw_free leading to use-after-free|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2021-4197](https://nvd.nist.gov/vuln/detail/CVE-2021-4197)|kernel: cgroup: Use open-time creds and namespace for migration perm checks|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-1011](https://nvd.nist.gov/vuln/detail/CVE-2022-1011)|kernel: FUSE allows UAF reads of write() buffers, allowing theft of (partial) /etc/shadow hashes|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-1012](https://nvd.nist.gov/vuln/detail/CVE-2022-1012)|kernel: Small table perturb size in the TCP source port generation algorithm can lead to information|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-1048](https://nvd.nist.gov/vuln/detail/CVE-2022-1048)|kernel: race condition in snd_pcm_hw_free leading to use-after-free|linux-libc-dev|4.19.235-1|4.19.249-2|
 |HIGH|[CVE-2022-1247](https://nvd.nist.gov/vuln/detail/CVE-2022-1247)|kernel: A race condition bug in rose_connect()|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-1353](https://nvd.nist.gov/vuln/detail/CVE-2022-1353)|Kernel: A kernel-info-leak issue in pfkey_register|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-1419](https://nvd.nist.gov/vuln/detail/CVE-2022-1419)|kernel: a concurrency use-after-free in vgem_gem_dumb_create|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-1652](https://nvd.nist.gov/vuln/detail/CVE-2022-1652)|kernel: A concurrency use-after-free in bad_flp_intr|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-1353](https://nvd.nist.gov/vuln/detail/CVE-2022-1353)|Kernel: A kernel-info-leak issue in pfkey_register|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-1419](https://nvd.nist.gov/vuln/detail/CVE-2022-1419)|kernel: a concurrency use-after-free in vgem_gem_dumb_create|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-1652](https://nvd.nist.gov/vuln/detail/CVE-2022-1652)|kernel: A concurrency use-after-free in bad_flp_intr|linux-libc-dev|4.19.235-1|4.19.249-2|
 |HIGH|[CVE-2022-1679](https://nvd.nist.gov/vuln/detail/CVE-2022-1679)|kernel: Use-After-Free in ath9k_htc_probe_device() could cause an escalation of privileges|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-23038](https://nvd.nist.gov/vuln/detail/CVE-2022-23038)|Linux PV device frontends vulnerable to attacks by backends T[his CNA  ...|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-26490](https://nvd.nist.gov/vuln/detail/CVE-2022-26490)|kernel: potential buffer overflows in EVT_TRANSACTION in st21nfca|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-27666](https://nvd.nist.gov/vuln/detail/CVE-2022-27666)|kernel: buffer overflow in IPsec ESP transformation code|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-28356](https://nvd.nist.gov/vuln/detail/CVE-2022-28356)|CVE-2022-28356 kernel: refcount leak in llc_ui_bind and llc_ui_autobind|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-28388](https://nvd.nist.gov/vuln/detail/CVE-2022-28388)|kernel: a double free in usb_8dev_start_xmit in drivers/net/can/usb/usb_8dev.c|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-28389](https://nvd.nist.gov/vuln/detail/CVE-2022-28389)|kernel: a double free in mcba_usb_start_xmit in drivers/net/can/usb/mcba_usb.c|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-28390](https://nvd.nist.gov/vuln/detail/CVE-2022-28390)|kernel: a double free in ems_usb_start_xmit in drivers/net/can/usb/ems_usb.c|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-29581](https://nvd.nist.gov/vuln/detail/CVE-2022-29581)|kernel: Improper Update of Reference Count vulnerability in net/sched|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-30594](https://nvd.nist.gov/vuln/detail/CVE-2022-30594)|kernel: mishandled seccomp permissions|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)|kernel: netfilter: nf_tables: incorrect NFT_STATEFUL_EXPR check leads to a use-after-free (write)|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)|kernel: race condition in perf_event_open leads to privilege escalation|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-1734](https://nvd.nist.gov/vuln/detail/CVE-2022-1734)|kernel: Use-After-Free in NFC driver in nfcmrvl_nci_unregister_dev when simulating NFC device from u|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-26490](https://nvd.nist.gov/vuln/detail/CVE-2022-26490)|kernel: potential buffer overflows in EVT_TRANSACTION in st21nfca|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-27666](https://nvd.nist.gov/vuln/detail/CVE-2022-27666)|kernel: buffer overflow in IPsec ESP transformation code|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-28356](https://nvd.nist.gov/vuln/detail/CVE-2022-28356)|CVE-2022-28356 kernel: refcount leak in llc_ui_bind and llc_ui_autobind|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-28388](https://nvd.nist.gov/vuln/detail/CVE-2022-28388)|kernel: a double free in usb_8dev_start_xmit in drivers/net/can/usb/usb_8dev.c|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-28389](https://nvd.nist.gov/vuln/detail/CVE-2022-28389)|kernel: a double free in mcba_usb_start_xmit in drivers/net/can/usb/mcba_usb.c|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-28390](https://nvd.nist.gov/vuln/detail/CVE-2022-28390)|kernel: a double free in ems_usb_start_xmit in drivers/net/can/usb/ems_usb.c|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-29581](https://nvd.nist.gov/vuln/detail/CVE-2022-29581)|kernel: Improper Update of Reference Count vulnerability in net/sched|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-30594](https://nvd.nist.gov/vuln/detail/CVE-2022-30594)|kernel: mishandled seccomp permissions|linux-libc-dev|4.19.235-1|4.19.249-2|
+|HIGH|[CVE-2022-32250](https://nvd.nist.gov/vuln/detail/CVE-2022-32250)|kernel: netfilter: nf_tables: incorrect NFT_STATEFUL_EXPR check leads to a use-after-free (write)|linux-libc-dev|4.19.235-1|4.19.249-2|
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)|mariadb: use-after-poison when complex conversion is involved in blob|mariadb-common|1:10.3.34-0+deb10u1||
@@ -909,23 +911,27 @@
 |MEDIUM|[CVE-2021-44879](https://nvd.nist.gov/vuln/detail/CVE-2021-44879)|kernel: NULL pointer dereference in folio_mark_dirty() via a crafted f2fs image|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-0400](https://nvd.nist.gov/vuln/detail/CVE-2022-0400)|kernel: Out of bounds read in the smc protocol stack|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)|kernel: memcg does not limit the number of POSIX file locks allowing memory exhaustion|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)|kernel: information leak in  scsi_ioctl()|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-0812](https://nvd.nist.gov/vuln/detail/CVE-2022-0812)|kernel: NFS over RDMA random memory leakage|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)|kernel: swiotlb information leak with DMA_FROM_DEVICE|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)|kernel: uninitialized registers on stack in nft_do_chain can cause kernel pointer leakage to UM|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)|kernel: use-after-free and memory errors in ext4 when mounting and operating on a corrupted image|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-1198](https://nvd.nist.gov/vuln/detail/CVE-2022-1198)|kernel: use-after-free in drivers/net/hamradio/6pack.c|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-1204](https://nvd.nist.gov/vuln/detail/CVE-2022-1204)|kernel: Use after free in net/ax25/af_ax25.c|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-1205](https://nvd.nist.gov/vuln/detail/CVE-2022-1205)|kernel: Null pointer dereference and use after free in net/ax25/ax25_timer.c|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-0494](https://nvd.nist.gov/vuln/detail/CVE-2022-0494)|kernel: information leak in  scsi_ioctl()|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-0812](https://nvd.nist.gov/vuln/detail/CVE-2022-0812)|kernel: NFS over RDMA random memory leakage|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-0854](https://nvd.nist.gov/vuln/detail/CVE-2022-0854)|kernel: swiotlb information leak with DMA_FROM_DEVICE|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-1016](https://nvd.nist.gov/vuln/detail/CVE-2022-1016)|kernel: uninitialized registers on stack in nft_do_chain can cause kernel pointer leakage to UM|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)|kernel: use-after-free and memory errors in ext4 when mounting and operating on a corrupted image|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-1195](https://nvd.nist.gov/vuln/detail/CVE-2022-1195)|kernel: A possible race condition (use-after-free) in drivers/net/hamradio/6pack ( mkiss.c) after un|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-1198](https://nvd.nist.gov/vuln/detail/CVE-2022-1198)|kernel: use-after-free in drivers/net/hamradio/6pack.c|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-1199](https://nvd.nist.gov/vuln/detail/CVE-2022-1199)|kernel: Null pointer dereference and use after free in ax25_release()|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-1204](https://nvd.nist.gov/vuln/detail/CVE-2022-1204)|kernel: Use after free in net/ax25/af_ax25.c|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-1205](https://nvd.nist.gov/vuln/detail/CVE-2022-1205)|kernel: Null pointer dereference and use after free in net/ax25/ax25_timer.c|linux-libc-dev|4.19.235-1|4.19.249-2|
 |MEDIUM|[CVE-2022-1280](https://nvd.nist.gov/vuln/detail/CVE-2022-1280)|kernel: concurrency use-after-free between drm_setmaster_ioctl and drm_mode_getresources|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)|kernel: possible race condition in drivers/tty/tty_buffers.c|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-1729](https://nvd.nist.gov/vuln/detail/CVE-2022-1729)|kernel: race condition in perf_event_open leads to privilege escalation|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-1974](https://nvd.nist.gov/vuln/detail/CVE-2022-1974)|kernel: use-after-free in /net/nfc/core.c causes kernel crash by simulating nfc device from user-spa|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)|kernel: sleep in atomic bug when firmware download timeout|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)|hw: cpu: Incomplete cleanup of multi-core shared buffers (aka SBDR)|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)|hw: cpu: Incomplete cleanup of microarchitectural fill buffers (aka SBDS)|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)|hw: cpu: Incomplete cleanup in specific special register write operations (aka DRPW)|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-2153](https://nvd.nist.gov/vuln/detail/CVE-2022-2153)|kernel: KVM: NULL pointer dereference in kvm_irq_delivery_to_apic_fast()|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-1516](https://nvd.nist.gov/vuln/detail/CVE-2022-1516)|kernel: null-ptr-deref caused by x25_disconnect|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-1974](https://nvd.nist.gov/vuln/detail/CVE-2022-1974)|kernel: use-after-free in /net/nfc/core.c causes kernel crash by simulating nfc device from user-spa|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)|kernel: sleep in atomic bug when firmware download timeout|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)|hw: cpu: Incomplete cleanup of multi-core shared buffers (aka SBDR)|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)|hw: cpu: Incomplete cleanup of microarchitectural fill buffers (aka SBDS)|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)|hw: cpu: Incomplete cleanup in specific special register write operations (aka DRPW)|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-21499](https://nvd.nist.gov/vuln/detail/CVE-2022-21499)|kernel: possible to use the debugger to write zero into a location of choice|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-2153](https://nvd.nist.gov/vuln/detail/CVE-2022-2153)|kernel: KVM: NULL pointer dereference in kvm_irq_delivery_to_apic_fast()|linux-libc-dev|4.19.235-1|4.19.249-2|
+|MEDIUM|[CVE-2022-23960](https://nvd.nist.gov/vuln/detail/CVE-2022-23960)|hw: cpu: arm64: Spectre-BHB|linux-libc-dev|4.19.235-1|4.19.249-2|
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python2.7-minimal|2.7.16-2+deb10u1||
@@ -2041,12 +2047,10 @@
 |LOW|[CVE-2021-0929](https://nvd.nist.gov/vuln/detail/CVE-2021-0929)|kernel: use-after-free in ion_dma_buf_end_cpu_access and related functions in ion.c|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2021-26934](https://nvd.nist.gov/vuln/detail/CVE-2021-26934)|An issue was discovered in the Linux kernel 4.18 through 5.10.16, as u ...|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2021-32078](https://nvd.nist.gov/vuln/detail/CVE-2021-32078)|kernel: out-of-bounds read in arch/arm/mach-footbridge/personal-pci.c due to improper input validati|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2022-1516](https://nvd.nist.gov/vuln/detail/CVE-2022-1516)|kernel: null-ptr-deref caused by x25_disconnect|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2022-1734](https://nvd.nist.gov/vuln/detail/CVE-2022-1734)|kernel: Use-After-Free in NFC driver in nfcmrvl_nci_unregister_dev when simulating NFC device from u|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-25265](https://nvd.nist.gov/vuln/detail/CVE-2022-25265)|kernel: Executable Space Protection Bypass|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2022-32296](https://nvd.nist.gov/vuln/detail/CVE-2022-32296)|kernel: insufficient TCP source port randomness leads to client identification|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)|kernel: Linux kernel for powerpc 32-bit buffer overflow in ptrace PEEKUSER/POKEUSER|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2022-33981](https://nvd.nist.gov/vuln/detail/CVE-2022-33981)|kernel: use-after-free in floppy driver may lead to a DoS|linux-libc-dev|4.19.235-1||
+|LOW|[CVE-2022-32296](https://nvd.nist.gov/vuln/detail/CVE-2022-32296)|kernel: insufficient TCP source port randomness leads to client identification|linux-libc-dev|4.19.235-1|4.19.249-2|
+|LOW|[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)|kernel: Linux kernel for powerpc 32-bit buffer overflow in ptrace PEEKUSER/POKEUSER|linux-libc-dev|4.19.235-1|4.19.249-1|
+|LOW|[CVE-2022-33981](https://nvd.nist.gov/vuln/detail/CVE-2022-33981)|kernel: use-after-free in floppy driver may lead to a DoS|linux-libc-dev|4.19.235-1|4.19.249-2|
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.5-1.1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.5-1.1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|login|1:4.5-1.1||
@@ -2113,5 +2117,16 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.33.1-0.1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|uuid-dev|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.33.1-0.1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|dirmngr|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg-l10n|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg-utils|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg-agent|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg-wks-client|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg-wks-server|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgconf|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgsm|2.2.12-1+deb10u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgv|2.2.12-1+deb10u1||
 ***
-Date: 2022-07-02
+Date: 2022-07-04

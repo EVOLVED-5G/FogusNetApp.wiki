@@ -10,6 +10,7 @@
 | HIGH | 304 |
 | MEDIUM | 251 |
 | LOW | 537 |
+| UNKNOWN | 11 |
 
 ***
 
@@ -1108,7 +1109,7 @@
 |LOW|[CVE-2021-32078](https://nvd.nist.gov/vuln/detail/CVE-2021-32078)|kernel: out-of-bounds read in arch/arm/mach-footbridge/personal-pci.c due to improper input validati|linux-libc-dev|5.10.120-1||
 |LOW|[CVE-2022-25265](https://nvd.nist.gov/vuln/detail/CVE-2022-25265)|kernel: Executable Space Protection Bypass|linux-libc-dev|5.10.120-1||
 |LOW|[CVE-2022-32296](https://nvd.nist.gov/vuln/detail/CVE-2022-32296)|kernel: insufficient TCP source port randomness leads to client identification|linux-libc-dev|5.10.120-1||
-|LOW|[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)|kernel: Linux kernel for powerpc 32-bit buffer overflow in ptrace PEEKUSER/POKEUSER|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)|kernel: Linux kernel for powerpc 32-bit buffer overflow in ptrace PEEKUSER/POKEUSER|linux-libc-dev|5.10.120-1|5.10.127-1|
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.8.1-1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.8.1-1||
 |LOW|[CVE-2019-19882](https://nvd.nist.gov/vuln/detail/CVE-2019-19882)|shadow-utils: local users can obtain root access because setuid programs are misconfigured|login|1:4.8.1-1||
@@ -1146,5 +1147,16 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|dirmngr|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg-l10n|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg-utils|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg-agent|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg-wks-client|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg-wks-server|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgconf|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgsm|2.2.27-2+deb11u1||
+|UNKNOWN|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgv|2.2.27-2+deb11u1||
 ***
-Date: 2022-07-02
+Date: 2022-07-04
