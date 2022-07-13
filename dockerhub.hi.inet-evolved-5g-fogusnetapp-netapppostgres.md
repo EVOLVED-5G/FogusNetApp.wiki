@@ -8,8 +8,8 @@
 |---|---|
 | CRITICAL | 40 |
 | HIGH | 68 |
-| MEDIUM | 48 |
-| LOW | 194 |
+| MEDIUM | 46 |
+| LOW | 196 |
 
 ***
 
@@ -125,10 +125,10 @@
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-modules-5.24|5.24.1-3+deb9u7||
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|util-linux|2.29.2-1+deb9u1||
 |HIGH|[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)|runc: incorrect handling of inheritable capabilities|github.com/opencontainers/runc|v1.0.1|v1.1.2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|dirmngr|2.1.18-8~deb9u4||
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg|2.1.18-8~deb9u4||
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg-agent|2.1.18-8~deb9u4||
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgv|2.1.18-8~deb9u4||
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|dirmngr|2.1.18-8~deb9u4||
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg|2.1.18-8~deb9u4||
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-agent|2.1.18-8~deb9u4||
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpgv|2.1.18-8~deb9u4||
 |MEDIUM|[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)|glibc: getaddrinfo should reject IP addresses with trailing characters|libc-bin|2.24-11+deb9u4||
 |MEDIUM|[CVE-2017-12132](https://nvd.nist.gov/vuln/detail/CVE-2017-12132)|glibc: Fragmentation attacks possible when EDNS0 is enabled|libc-bin|2.24-11+deb9u4||
 |MEDIUM|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|libc-bin|2.24-11+deb9u4||
@@ -156,7 +156,6 @@
 |MEDIUM|[CVE-2020-14155](https://nvd.nist.gov/vuln/detail/CVE-2020-14155)|pcre: Integer overflow when parsing callout numeric arguments|libpcre3|2:8.39-3||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.16.2-5+deb9u3||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|libssl1.1|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|AES OCB mode for 32-bit x86 platforms using the AES-NI assembly optimi ...|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)|glibc: getaddrinfo should reject IP addresses with trailing characters|locales|2.24-11+deb9u4||
@@ -170,7 +169,6 @@
 |MEDIUM|[CVE-2020-10029](https://nvd.nist.gov/vuln/detail/CVE-2020-10029)|glibc: stack corruption from crafted input in cosl, sinl, sincosl, and tanl functions|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)|glibc: iconv when processing invalid multi-byte input sequences fails to advance the input state, wh|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|openssl|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|AES OCB mode for 32-bit x86 platforms using the AES-NI assembly optimi ...|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|v1.0.3|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|1.4.11||
@@ -287,6 +285,7 @@
 |LOW|[CVE-2020-11656](https://nvd.nist.gov/vuln/detail/CVE-2020-11656)|sqlite: use-after-free in the ALTER TABLE implementation|libsqlite3-0|3.16.2-5+deb9u3||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.0l-1~deb9u6||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.0l-1~deb9u6||
+|LOW|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.0l-1~deb9u6||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|232-25+deb9u13||
 |LOW|[CVE-2017-1000082](https://nvd.nist.gov/vuln/detail/CVE-2017-1000082)|systemd: fails to parse usernames that start with digits|libsystemd0|232-25+deb9u13||
 |LOW|[CVE-2017-18078](https://nvd.nist.gov/vuln/detail/CVE-2017-18078)|systemd: Unsafe handling of hard links allowing privilege escalation|libsystemd0|232-25+deb9u13||
@@ -355,6 +354,7 @@
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-bin|6.0+20161126-1+deb9u2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|openssl|1.1.0l-1~deb9u6||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|openssl|1.1.0l-1~deb9u6||
+|LOW|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.0l-1~deb9u6||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|passwd|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|passwd|1:4.4-4.1+deb9u1||
@@ -368,4 +368,4 @@
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
 ***
-Date: 2022-07-06
+Date: 2022-07-13

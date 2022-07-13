@@ -6,11 +6,11 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 37 |
-| HIGH | 304 |
-| MEDIUM | 266 |
-| LOW | 537 |
-| UNKNOWN | 47 |
+| CRITICAL | 45 |
+| HIGH | 336 |
+| MEDIUM | 260 |
+| LOW | 543 |
+| UNKNOWN | 6 |
 
 ***
 
@@ -30,9 +30,15 @@
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28+dfsg1-0.8||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3-dev|5.3.28+dfsg1-0.8||
 |CRITICAL|[CVE-2022-1253](https://nvd.nist.gov/vuln/detail/CVE-2022-1253)|Heap-based Buffer Overflow in GitHub repository strukturag/libde265 pr ...|libde265-0|1.0.8-1||
-|CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer Overflow|libfreetype-dev|2.10.4+dfsg-1||
-|CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer Overflow|libfreetype6|2.10.4+dfsg-1||
-|CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer Overflow|libfreetype6-dev|2.10.4+dfsg-1||
+|CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer Overflow|libfreetype-dev|2.10.4+dfsg-1|2.10.4+dfsg-1+deb11u1|
+|CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer Overflow|libfreetype6|2.10.4+dfsg-1|2.10.4+dfsg-1+deb11u1|
+|CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer Overflow|libfreetype6-dev|2.10.4+dfsg-1|2.10.4+dfsg-1+deb11u1|
+|CRITICAL|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|mariadb: use-after-poison in prepare_inplace_add_virtual in handler0alter.cc|libmariadb-dev|1:10.5.15-0+deb11u1||
+|CRITICAL|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|mariadb: server crash in JOIN_CACHE::free or in copy_fields|libmariadb-dev|1:10.5.15-0+deb11u1||
+|CRITICAL|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|mariadb: use-after-poison in prepare_inplace_add_virtual in handler0alter.cc|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|CRITICAL|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|mariadb: server crash in JOIN_CACHE::free or in copy_fields|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|CRITICAL|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|mariadb: use-after-poison in prepare_inplace_add_virtual in handler0alter.cc|libmariadb3|1:10.5.15-0+deb11u1||
+|CRITICAL|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|mariadb: server crash in JOIN_CACHE::free or in copy_fields|libmariadb3|1:10.5.15-0+deb11u1||
 |CRITICAL|[CVE-2022-1586](https://nvd.nist.gov/vuln/detail/CVE-2022-1586)|pcre2: Out-of-bounds read in compile_xclass_matchingpath in pcre2_jit_compile.c|libpcre2-16-0|10.36-2||
 |CRITICAL|[CVE-2022-1587](https://nvd.nist.gov/vuln/detail/CVE-2022-1587)|pcre2: Out-of-bounds read in get_recurse_data_length in pcre2_jit_compile.c|libpcre2-16-0|10.36-2||
 |CRITICAL|[CVE-2022-1586](https://nvd.nist.gov/vuln/detail/CVE-2022-1586)|pcre2: Out-of-bounds read in compile_xclass_matchingpath in pcre2_jit_compile.c|libpcre2-32-0|10.36-2||
@@ -49,6 +55,8 @@
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|libpython3.9-stdlib|3.9.2-1||
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl-dev|1.1.1n-0+deb11u2|1.1.1n-0+deb11u3|
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.1n-0+deb11u2|1.1.1n-0+deb11u3|
+|CRITICAL|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|mariadb: use-after-poison in prepare_inplace_add_virtual in handler0alter.cc|mariadb-common|1:10.5.15-0+deb11u1||
+|CRITICAL|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|mariadb: server crash in JOIN_CACHE::free or in copy_fields|mariadb-common|1:10.5.15-0+deb11u1||
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.1n-0+deb11u2|1.1.1n-0+deb11u3|
 |CRITICAL|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python(mailcap): findmatch() function does not sanitise the second argument|python3.9|3.9.2-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|python3.9|3.9.2-1||
@@ -91,12 +99,10 @@
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3||
 |HIGH|[CVE-2020-36131](https://nvd.nist.gov/vuln/detail/CVE-2020-36131)|AOM v2.0.1 was discovered to contain a stack buffer overflow via the c ...|libaom0|1.0.0.errata1-3||
 |HIGH|[CVE-2020-36133](https://nvd.nist.gov/vuln/detail/CVE-2020-36133)|AOM v2.0.1 was discovered to contain a global buffer overflow via the  ...|libaom0|1.0.0.errata1-3||
-|HIGH|[CVE-2020-26556](https://nvd.nist.gov/vuln/detail/CVE-2020-26556)|kernel: malleable commitment Bluetooth Mesh Provisioning|libbluetooth-dev|5.55-3.1||
 |HIGH|[CVE-2020-26557](https://nvd.nist.gov/vuln/detail/CVE-2020-26557)|kernel: predictable Authvalue in Bluetooth Mesh Provisioning Leads to MITM|libbluetooth-dev|5.55-3.1||
 |HIGH|[CVE-2020-26559](https://nvd.nist.gov/vuln/detail/CVE-2020-26559)|kernel: Authvalue leak in Bluetooth Mesh Provisioning|libbluetooth-dev|5.55-3.1||
 |HIGH|[CVE-2020-26560](https://nvd.nist.gov/vuln/detail/CVE-2020-26560)|kernel: impersonation attack in Bluetooth Mesh Provisioning|libbluetooth-dev|5.55-3.1||
 |HIGH|[CVE-2022-0204](https://nvd.nist.gov/vuln/detail/CVE-2022-0204)|bluez: heap-based buffer overflow in the implementation of the gatt protocol|libbluetooth-dev|5.55-3.1||
-|HIGH|[CVE-2020-26556](https://nvd.nist.gov/vuln/detail/CVE-2020-26556)|kernel: malleable commitment Bluetooth Mesh Provisioning|libbluetooth3|5.55-3.1||
 |HIGH|[CVE-2020-26557](https://nvd.nist.gov/vuln/detail/CVE-2020-26557)|kernel: predictable Authvalue in Bluetooth Mesh Provisioning Leads to MITM|libbluetooth3|5.55-3.1||
 |HIGH|[CVE-2020-26559](https://nvd.nist.gov/vuln/detail/CVE-2020-26559)|kernel: Authvalue leak in Bluetooth Mesh Provisioning|libbluetooth3|5.55-3.1||
 |HIGH|[CVE-2020-26560](https://nvd.nist.gov/vuln/detail/CVE-2020-26560)|kernel: impersonation attack in Bluetooth Mesh Provisioning|libbluetooth3|5.55-3.1||
@@ -124,13 +130,13 @@
 |HIGH|[CVE-2020-21598](https://nvd.nist.gov/vuln/detail/CVE-2020-21598)|libde265 v1.0.4 contains a heap buffer overflow in the ff_hevc_put_unw ...|libde265-0|1.0.8-1||
 |HIGH|[CVE-2021-36409](https://nvd.nist.gov/vuln/detail/CVE-2021-36409)|There is an Assertion `scaling_list_pred_matrix_id_delta==1' failed at ...|libde265-0|1.0.8-1||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libext2fs2|1.46.2-2||
-|HIGH|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segementation Fault|libfreetype-dev|2.10.4+dfsg-1||
-|HIGH|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation|libfreetype-dev|2.10.4+dfsg-1||
-|HIGH|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segementation Fault|libfreetype6|2.10.4+dfsg-1||
-|HIGH|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation|libfreetype6|2.10.4+dfsg-1||
-|HIGH|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segementation Fault|libfreetype6-dev|2.10.4+dfsg-1||
-|HIGH|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation|libfreetype6-dev|2.10.4+dfsg-1||
-|HIGH|[CVE-2022-25308](https://nvd.nist.gov/vuln/detail/CVE-2022-25308)|fribidi: Stack based buffer overflow|libfribidi0|1.0.8-2||
+|HIGH|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segementation Fault|libfreetype-dev|2.10.4+dfsg-1|2.10.4+dfsg-1+deb11u1|
+|HIGH|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation|libfreetype-dev|2.10.4+dfsg-1|2.10.4+dfsg-1+deb11u1|
+|HIGH|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segementation Fault|libfreetype6|2.10.4+dfsg-1|2.10.4+dfsg-1+deb11u1|
+|HIGH|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation|libfreetype6|2.10.4+dfsg-1|2.10.4+dfsg-1+deb11u1|
+|HIGH|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segementation Fault|libfreetype6-dev|2.10.4+dfsg-1|2.10.4+dfsg-1+deb11u1|
+|HIGH|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation|libfreetype6-dev|2.10.4+dfsg-1|2.10.4+dfsg-1+deb11u1|
+|HIGH|[CVE-2022-25308](https://nvd.nist.gov/vuln/detail/CVE-2022-25308)|fribidi: Stack based buffer overflow|libfribidi0|1.0.8-2|1.0.8-2+deb11u1|
 |HIGH|[CVE-2021-33560](https://nvd.nist.gov/vuln/detail/CVE-2021-33560)|libgcrypt: mishandles ElGamal encryption because it lacks exponent blinding to address a side-channe|libgcrypt20|1.8.7-6||
 |HIGH|[CVE-2021-44648](https://nvd.nist.gov/vuln/detail/CVE-2021-44648)|gdk-pixbuf: heap-buffer overflow when decoding the lzw compressed stream of image data|libgdk-pixbuf-2.0-0|2.42.2+dfsg-1||
 |HIGH|[CVE-2021-44648](https://nvd.nist.gov/vuln/detail/CVE-2021-44648)|gdk-pixbuf: heap-buffer overflow when decoding the lzw compressed stream of image data|libgdk-pixbuf-2.0-dev|2.42.2+dfsg-1||
@@ -242,6 +248,14 @@
 |HIGH|[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)|mariadb: assertion failure in VDec::VDec at /sql/sql_type.cc|libmariadb-dev|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27457](https://nvd.nist.gov/vuln/detail/CVE-2022-27457)|mariadb: incorrect key in "dup value" error after long unique|libmariadb-dev|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)|mariadb: use-after-poison in Binary_string::free_buffer|libmariadb-dev|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|mariadb: assertion failure at table->get_ref_count() == 0 in dict0dict.cc|libmariadb-dev|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|mariadb: server crash at Item_subselect::init_expr_cache_tracker|libmariadb-dev|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|mariadb: segmentation fault via the component sub_select|libmariadb-dev|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|mariadb: server crash in Item_func_in::cleanup/Item::cleanup_processor|libmariadb-dev|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|mariadb: server crash in Item_field::fix_outer_field for INSERT SELECT|libmariadb-dev|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|mariadb: server crash in Item_args::walk_args|libmariadb-dev|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|mariadb: segmentation fault in Exec_time_tracker::get_loops/Filesort_tracker::report_use/filesort|libmariadb-dev|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|mariadb: server crash in st_select_lex_unit::exclude_level|libmariadb-dev|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)|mariadb: use-after-poison when complex conversion is involved in blob|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
@@ -267,6 +281,14 @@
 |HIGH|[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)|mariadb: assertion failure in VDec::VDec at /sql/sql_type.cc|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27457](https://nvd.nist.gov/vuln/detail/CVE-2022-27457)|mariadb: incorrect key in "dup value" error after long unique|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)|mariadb: use-after-poison in Binary_string::free_buffer|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|mariadb: assertion failure at table->get_ref_count() == 0 in dict0dict.cc|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|mariadb: server crash at Item_subselect::init_expr_cache_tracker|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|mariadb: segmentation fault via the component sub_select|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|mariadb: server crash in Item_func_in::cleanup/Item::cleanup_processor|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|mariadb: server crash in Item_field::fix_outer_field for INSERT SELECT|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|mariadb: server crash in Item_args::walk_args|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|mariadb: segmentation fault in Exec_time_tracker::get_loops/Filesort_tracker::report_use/filesort|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|mariadb: server crash in st_select_lex_unit::exclude_level|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|libmariadb3|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|libmariadb3|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)|mariadb: use-after-poison when complex conversion is involved in blob|libmariadb3|1:10.5.15-0+deb11u1||
@@ -292,6 +314,14 @@
 |HIGH|[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)|mariadb: assertion failure in VDec::VDec at /sql/sql_type.cc|libmariadb3|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27457](https://nvd.nist.gov/vuln/detail/CVE-2022-27457)|mariadb: incorrect key in "dup value" error after long unique|libmariadb3|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)|mariadb: use-after-poison in Binary_string::free_buffer|libmariadb3|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|mariadb: assertion failure at table->get_ref_count() == 0 in dict0dict.cc|libmariadb3|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|mariadb: server crash at Item_subselect::init_expr_cache_tracker|libmariadb3|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|mariadb: segmentation fault via the component sub_select|libmariadb3|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|mariadb: server crash in Item_func_in::cleanup/Item::cleanup_processor|libmariadb3|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|mariadb: server crash in Item_field::fix_outer_field for INSERT SELECT|libmariadb3|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|mariadb: server crash in Item_args::walk_args|libmariadb3|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|mariadb: segmentation fault in Exec_time_tracker::get_loops/Filesort_tracker::report_use/filesort|libmariadb3|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|mariadb: server crash in st_select_lex_unit::exclude_level|libmariadb3|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncurses-dev|6.2+20201114-2||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncurses5-dev|6.2+20201114-2||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncurses6|6.2+20201114-2||
@@ -316,9 +346,11 @@
 |HIGH|[CVE-2021-39686](https://nvd.nist.gov/vuln/detail/CVE-2021-39686)|kernel: race condition in the Android binder driver could lead to incorrect security checks|linux-libc-dev|5.10.120-1||
 |HIGH|[CVE-2021-4204](https://nvd.nist.gov/vuln/detail/CVE-2021-4204)|kernel: improper input validation may lead to privilege escalation|linux-libc-dev|5.10.120-1||
 |HIGH|[CVE-2022-0500](https://nvd.nist.gov/vuln/detail/CVE-2022-0500)|kernel: Linux ebpf logic vulnerability leads to critical memory read and write gaining root privileg|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2022-1012](https://nvd.nist.gov/vuln/detail/CVE-2022-1012)|kernel: Small table perturb size in the TCP source port generation algorithm can lead to information|linux-libc-dev|5.10.120-1|5.10.127-1|
 |HIGH|[CVE-2022-1247](https://nvd.nist.gov/vuln/detail/CVE-2022-1247)|kernel: A race condition bug in rose_connect()|linux-libc-dev|5.10.120-1||
 |HIGH|[CVE-2022-1679](https://nvd.nist.gov/vuln/detail/CVE-2022-1679)|kernel: Use-After-Free in ath9k_htc_probe_device() could cause an escalation of privileges|linux-libc-dev|5.10.120-1||
 |HIGH|[CVE-2022-1882](https://nvd.nist.gov/vuln/detail/CVE-2022-1882)|kernel: Use-After-Free in free_pipe_info() could cause an escalation of privileges|linux-libc-dev|5.10.120-1||
+|HIGH|[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)|kernel: heap overflow in nft_set_elem_init()|linux-libc-dev|5.10.120-1||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.5.15-0+deb11u1||
@@ -345,6 +377,14 @@
 |HIGH|[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)|mariadb: assertion failure in VDec::VDec at /sql/sql_type.cc|mariadb-common|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27457](https://nvd.nist.gov/vuln/detail/CVE-2022-27457)|mariadb: incorrect key in "dup value" error after long unique|mariadb-common|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)|mariadb: use-after-poison in Binary_string::free_buffer|mariadb-common|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|mariadb: assertion failure at table->get_ref_count() == 0 in dict0dict.cc|mariadb-common|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|mariadb: server crash at Item_subselect::init_expr_cache_tracker|mariadb-common|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|mariadb: segmentation fault via the component sub_select|mariadb-common|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|mariadb: server crash in Item_func_in::cleanup/Item::cleanup_processor|mariadb-common|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|mariadb: server crash in Item_field::fix_outer_field for INSERT SELECT|mariadb-common|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|mariadb: server crash in Item_args::walk_args|mariadb-common|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|mariadb: segmentation fault in Exec_time_tracker::get_loops/Filesort_tracker::report_use/filesort|mariadb-common|1:10.5.15-0+deb11u1||
+|HIGH|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|mariadb: server crash in st_select_lex_unit::exclude_level|mariadb-common|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-base|6.2+20201114-2||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-bin|6.2+20201114-2||
 |HIGH|[CVE-2021-41617](https://nvd.nist.gov/vuln/detail/CVE-2021-41617)|openssh: privilege escalation when AuthorizedKeysCommand or AuthorizedPrincipalsCommand are configur|openssh-client|1:8.4p1-5||
@@ -366,17 +406,17 @@
 |MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|curl: HTTP compression denial of service|curl|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-32207](https://nvd.nist.gov/vuln/detail/CVE-2022-32207)|curl: Unpreserved file permissions|curl|7.74.0-1.3+deb11u1||
 |MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|curl|7.74.0-1.3+deb11u1||
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|dirmngr|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg-l10n|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gnupg-utils|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg-agent|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg-wks-client|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpg-wks-server|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgconf|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgsm|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|GnuPG through 2.3.6, in unusual situations where an attacker possesses ...|gpgv|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|dirmngr|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-l10n|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-utils|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpg|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpg-agent|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpg-wks-client|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpg-wks-server|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpgconf|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpgsm|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpgv|2.2.27-2+deb11u1|2.2.27-2+deb11u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|imagemagick|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|imagemagick|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|imagemagick|8:6.9.11.60+dfsg-1.3||
@@ -444,9 +484,9 @@
 |MEDIUM|[CVE-2021-36408](https://nvd.nist.gov/vuln/detail/CVE-2021-36408)|An issue was discovered in libde265 v1.0.8.There is a Heap-use-after-f ...|libde265-0|1.0.8-1||
 |MEDIUM|[CVE-2021-36410](https://nvd.nist.gov/vuln/detail/CVE-2021-36410)|A stack-buffer-overflow exists in libde265 v1.0.8 via fallback-motion. ...|libde265-0|1.0.8-1||
 |MEDIUM|[CVE-2021-36411](https://nvd.nist.gov/vuln/detail/CVE-2021-36411)|An issue has been found in libde265 v1.0.8 due to incorrect access con ...|libde265-0|1.0.8-1||
-|MEDIUM|[CVE-2022-25309](https://nvd.nist.gov/vuln/detail/CVE-2022-25309)|fribidi: Heap-buffer-overflow in fribidi_cap_rtl_to_unicode|libfribidi0|1.0.8-2||
-|MEDIUM|[CVE-2022-25310](https://nvd.nist.gov/vuln/detail/CVE-2022-25310)|fribidi: SEGV in fribidi_remove_bidi_marks|libfribidi0|1.0.8-2||
-|MEDIUM|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|GnuTLS: Null pointer dereference in MD_UPDATE|libgnutls30|3.7.1-5||
+|MEDIUM|[CVE-2022-25309](https://nvd.nist.gov/vuln/detail/CVE-2022-25309)|fribidi: Heap-buffer-overflow in fribidi_cap_rtl_to_unicode|libfribidi0|1.0.8-2|1.0.8-2+deb11u1|
+|MEDIUM|[CVE-2022-25310](https://nvd.nist.gov/vuln/detail/CVE-2022-25310)|fribidi: SEGV in fribidi_remove_bidi_marks|libfribidi0|1.0.8-2|1.0.8-2+deb11u1|
+|MEDIUM|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|GnuTLS: Null pointer dereference in MD_UPDATE|libgnutls30|3.7.1-5|3.7.1-5+deb11u1|
 |MEDIUM|[CVE-2022-33068](https://nvd.nist.gov/vuln/detail/CVE-2022-33068)|harfbuzz: integer overflow in the component hb-ot-shape-fallback.cc|libharfbuzz0b|2.7.4-1||
 |MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg-dev|1:2.0.6-4||
 |MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo|1:2.0.6-4||
@@ -557,9 +597,6 @@
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.34.1-3||
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-dev|3.34.1-3||
-|MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|AES OCB mode for 32-bit x86 platforms using the AES-NI assembly optimi ...|libssl-dev|1.1.1n-0+deb11u2||
-|MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|AES OCB mode for 32-bit x86 platforms using the AES-NI assembly optimi ...|libssl1.1|1.1.1n-0+deb11u2||
-|MEDIUM|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)|libtiff: out-of-bounds read in LZWDecode|libtiff-dev|4.2.0-1+deb11u1||
@@ -567,7 +604,6 @@
 |MEDIUM|[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)|LibTiff: DoS from Divide By Zero Error|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2057](https://nvd.nist.gov/vuln/detail/CVE-2022-2057)|LibTiff: DoS from Divide By Zero Error|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2058](https://nvd.nist.gov/vuln/detail/CVE-2022-2058)|LibTiff: DoS from Divide By Zero Error|libtiff-dev|4.2.0-1+deb11u1||
-|MEDIUM|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)|libtiff: out-of-bounds read in LZWDecode|libtiff5|4.2.0-1+deb11u1||
@@ -575,7 +611,6 @@
 |MEDIUM|[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)|LibTiff: DoS from Divide By Zero Error|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2057](https://nvd.nist.gov/vuln/detail/CVE-2022-2057)|LibTiff: DoS from Divide By Zero Error|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2058](https://nvd.nist.gov/vuln/detail/CVE-2022-2058)|LibTiff: DoS from Divide By Zero Error|libtiff5|4.2.0-1+deb11u1||
-|MEDIUM|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)|libtiff: out-of-bounds read in LZWDecode|libtiffxx5|4.2.0-1+deb11u1||
@@ -605,14 +640,13 @@
 |MEDIUM|[CVE-2022-0171](https://nvd.nist.gov/vuln/detail/CVE-2022-0171)|kernel: KVM: cache incoherence issue in SEV API may lead to kernel crash|linux-libc-dev|5.10.120-1||
 |MEDIUM|[CVE-2022-0400](https://nvd.nist.gov/vuln/detail/CVE-2022-0400)|kernel: Out of bounds read in the smc protocol stack|linux-libc-dev|5.10.120-1||
 |MEDIUM|[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)|kernel: memcg does not limit the number of POSIX file locks allowing memory exhaustion|linux-libc-dev|5.10.120-1||
-|MEDIUM|[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)|kernel: use-after-free and memory errors in ext4 when mounting and operating on a corrupted image|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2022-1184](https://nvd.nist.gov/vuln/detail/CVE-2022-1184)|kernel: use-after-free and memory errors in ext4 when mounting and operating on a corrupted image|linux-libc-dev|5.10.120-1|5.10.127-1|
 |MEDIUM|[CVE-2022-1280](https://nvd.nist.gov/vuln/detail/CVE-2022-1280)|kernel: concurrency use-after-free between drm_setmaster_ioctl and drm_mode_getresources|linux-libc-dev|5.10.120-1||
 |MEDIUM|[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)|kernel: possible race condition in drivers/tty/tty_buffers.c|linux-libc-dev|5.10.120-1||
-|MEDIUM|[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)|hw: cpu: Incomplete cleanup of multi-core shared buffers (aka SBDR)|linux-libc-dev|5.10.120-1||
-|MEDIUM|[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)|hw: cpu: Incomplete cleanup of microarchitectural fill buffers (aka SBDS)|linux-libc-dev|5.10.120-1||
-|MEDIUM|[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)|hw: cpu: Incomplete cleanup in specific special register write operations (aka DRPW)|linux-libc-dev|5.10.120-1||
+|MEDIUM|[CVE-2022-21123](https://nvd.nist.gov/vuln/detail/CVE-2022-21123)|hw: cpu: Incomplete cleanup of multi-core shared buffers (aka SBDR)|linux-libc-dev|5.10.120-1|5.10.127-1|
+|MEDIUM|[CVE-2022-21125](https://nvd.nist.gov/vuln/detail/CVE-2022-21125)|hw: cpu: Incomplete cleanup of microarchitectural fill buffers (aka SBDS)|linux-libc-dev|5.10.120-1|5.10.127-1|
+|MEDIUM|[CVE-2022-21166](https://nvd.nist.gov/vuln/detail/CVE-2022-21166)|hw: cpu: Incomplete cleanup in specific special register write operations (aka DRPW)|linux-libc-dev|5.10.120-1|5.10.127-1|
 |MEDIUM|[CVE-2022-2318](https://nvd.nist.gov/vuln/detail/CVE-2022-2318)|Kernel: A use-after-free vulnerabilities caused by timer handler in net/rose/rose_timer.c|linux-libc-dev|5.10.120-1||
-|MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|AES OCB mode for 32-bit x86 platforms using the AES-NI assembly optimi ...|openssl|1.1.1n-0+deb11u2||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3.9|3.9.2-1||
@@ -1038,8 +1072,10 @@
 |LOW|[CVE-2021-36690](https://nvd.nist.gov/vuln/detail/CVE-2021-36690)|** DISPUTED ** A segmentation fault can occur in the sqlite3.exe comma ...|libsqlite3-dev|3.34.1-3||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl-dev|1.1.1n-0+deb11u2||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl-dev|1.1.1n-0+deb11u2||
+|LOW|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl-dev|1.1.1n-0+deb11u2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.1n-0+deb11u2||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.1n-0+deb11u2||
+|LOW|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.1n-0+deb11u2||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|247.3-7||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libsystemd0|247.3-7||
 |LOW|[CVE-2021-35331](https://nvd.nist.gov/vuln/detail/CVE-2021-35331)|** DISPUTED ** In Tcl 8.6.11, a format string vulnerability in nmakehl ...|libtcl8.6|8.6.11+dfsg-1||
@@ -1050,6 +1086,7 @@
 |LOW|[CVE-2017-9117](https://nvd.nist.gov/vuln/detail/CVE-2017-9117)|libtiff: Heap-based buffer over-read in bmp2tiff|libtiff-dev|4.2.0-1+deb11u1||
 |LOW|[CVE-2018-10126](https://nvd.nist.gov/vuln/detail/CVE-2018-10126)|libtiff: NULL pointer dereference in the jpeg_fdct_16x16 function in jfdctint.c|libtiff-dev|4.2.0-1+deb11u1||
 |LOW|[CVE-2022-1056](https://nvd.nist.gov/vuln/detail/CVE-2022-1056)|Out-of-bounds Read error in tiffcrop in libtiff 4.3.0 allows attackers ...|libtiff-dev|4.2.0-1+deb11u1||
+|LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff-dev|4.2.0-1+deb11u1||
 |LOW|[CVE-2014-8130](https://nvd.nist.gov/vuln/detail/CVE-2014-8130)|libtiff: divide by zero in the tiffdither tool|libtiff5|4.2.0-1+deb11u1||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiff5|4.2.0-1+deb11u1||
 |LOW|[CVE-2017-17973](https://nvd.nist.gov/vuln/detail/CVE-2017-17973)|libtiff: heap-based use after free in tiff2pdf.c:t2p_writeproc|libtiff5|4.2.0-1+deb11u1||
@@ -1057,6 +1094,7 @@
 |LOW|[CVE-2017-9117](https://nvd.nist.gov/vuln/detail/CVE-2017-9117)|libtiff: Heap-based buffer over-read in bmp2tiff|libtiff5|4.2.0-1+deb11u1||
 |LOW|[CVE-2018-10126](https://nvd.nist.gov/vuln/detail/CVE-2018-10126)|libtiff: NULL pointer dereference in the jpeg_fdct_16x16 function in jfdctint.c|libtiff5|4.2.0-1+deb11u1||
 |LOW|[CVE-2022-1056](https://nvd.nist.gov/vuln/detail/CVE-2022-1056)|Out-of-bounds Read error in tiffcrop in libtiff 4.3.0 allows attackers ...|libtiff5|4.2.0-1+deb11u1||
+|LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff5|4.2.0-1+deb11u1||
 |LOW|[CVE-2014-8130](https://nvd.nist.gov/vuln/detail/CVE-2014-8130)|libtiff: divide by zero in the tiffdither tool|libtiffxx5|4.2.0-1+deb11u1||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiffxx5|4.2.0-1+deb11u1||
 |LOW|[CVE-2017-17973](https://nvd.nist.gov/vuln/detail/CVE-2017-17973)|libtiff: heap-based use after free in tiff2pdf.c:t2p_writeproc|libtiffxx5|4.2.0-1+deb11u1||
@@ -1064,6 +1102,7 @@
 |LOW|[CVE-2017-9117](https://nvd.nist.gov/vuln/detail/CVE-2017-9117)|libtiff: Heap-based buffer over-read in bmp2tiff|libtiffxx5|4.2.0-1+deb11u1||
 |LOW|[CVE-2018-10126](https://nvd.nist.gov/vuln/detail/CVE-2018-10126)|libtiff: NULL pointer dereference in the jpeg_fdct_16x16 function in jfdctint.c|libtiffxx5|4.2.0-1+deb11u1||
 |LOW|[CVE-2022-1056](https://nvd.nist.gov/vuln/detail/CVE-2022-1056)|Out-of-bounds Read error in tiffcrop in libtiff 4.3.0 allows attackers ...|libtiffxx5|4.2.0-1+deb11u1||
+|LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiffxx5|4.2.0-1+deb11u1||
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libtinfo6|6.2+20201114-2||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|247.3-7||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libudev1|247.3-7||
@@ -1123,7 +1162,7 @@
 |LOW|[CVE-2021-26934](https://nvd.nist.gov/vuln/detail/CVE-2021-26934)|An issue was discovered in the Linux kernel 4.18 through 5.10.16, as u ...|linux-libc-dev|5.10.120-1||
 |LOW|[CVE-2021-32078](https://nvd.nist.gov/vuln/detail/CVE-2021-32078)|kernel: out-of-bounds read in arch/arm/mach-footbridge/personal-pci.c due to improper input validati|linux-libc-dev|5.10.120-1||
 |LOW|[CVE-2022-25265](https://nvd.nist.gov/vuln/detail/CVE-2022-25265)|kernel: Executable Space Protection Bypass|linux-libc-dev|5.10.120-1||
-|LOW|[CVE-2022-32296](https://nvd.nist.gov/vuln/detail/CVE-2022-32296)|kernel: insufficient TCP source port randomness leads to client identification|linux-libc-dev|5.10.120-1||
+|LOW|[CVE-2022-32296](https://nvd.nist.gov/vuln/detail/CVE-2022-32296)|kernel: insufficient TCP source port randomness leads to client identification|linux-libc-dev|5.10.120-1|5.10.127-1|
 |LOW|[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)|kernel: Linux kernel for powerpc 32-bit buffer overflow in ptrace PEEKUSER/POKEUSER|linux-libc-dev|5.10.120-1|5.10.127-1|
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.8.1-1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.8.1-1||
@@ -1144,6 +1183,7 @@
 |LOW|[CVE-2021-36368](https://nvd.nist.gov/vuln/detail/CVE-2021-36368)|openssh: possible bypass of fido 2 devices and ssh-askpass|openssh-client|1:8.4p1-5||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|openssl|1.1.1n-0+deb11u2||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|openssl|1.1.1n-0+deb11u2||
+|LOW|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.1n-0+deb11u2||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|passwd|1:4.8.1-1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.8.1-1||
 |LOW|[CVE-2019-19882](https://nvd.nist.gov/vuln/detail/CVE-2019-19882)|shadow-utils: local users can obtain root access because setuid programs are misconfigured|passwd|1:4.8.1-1||
@@ -1162,52 +1202,11 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
-|UNKNOWN|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|MariaDB v10.4 to v10.7 was discovered to contain an use-after-poison i ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|MariaDB v10.5 to v10.7 was discovered to contain an assertion failure  ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|MariaDB v10.2 to v10.6.1 was discovered to contain a segmentation faul ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|MariaDB v10.4 to v10.8 was discovered to contain a segmentation fault  ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|MariaDB v10.5 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|MariaDB v10.7 was discovered to contain an use-after-poison in in __in ...|libmariadb-dev|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|MariaDB v10.4 to v10.7 was discovered to contain an use-after-poison i ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|MariaDB v10.5 to v10.7 was discovered to contain an assertion failure  ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|MariaDB v10.2 to v10.6.1 was discovered to contain a segmentation faul ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|MariaDB v10.4 to v10.8 was discovered to contain a segmentation fault  ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|MariaDB v10.5 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|MariaDB v10.7 was discovered to contain an use-after-poison in in __in ...|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|MariaDB v10.4 to v10.7 was discovered to contain an use-after-poison i ...|libmariadb3|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|MariaDB v10.5 to v10.7 was discovered to contain an assertion failure  ...|libmariadb3|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|MariaDB v10.2 to v10.6.1 was discovered to contain a segmentation faul ...|libmariadb3|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb3|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb3|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|MariaDB v10.4 to v10.8 was discovered to contain a segmentation fault  ...|libmariadb3|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb3|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb3|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|MariaDB v10.5 to v10.7 was discovered to contain a segmentation fault  ...|libmariadb3|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|MariaDB v10.7 was discovered to contain an use-after-poison in in __in ...|libmariadb3|1:10.5.15-0+deb11u1||
 |UNKNOWN|[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)|Linux disk/nic frontends data leaks T[his CNA information record relat ...|linux-libc-dev|5.10.120-1||
 |UNKNOWN|[CVE-2022-33740](https://nvd.nist.gov/vuln/detail/CVE-2022-33740)|Linux disk/nic frontends data leaks T[his CNA information record relat ...|linux-libc-dev|5.10.120-1||
 |UNKNOWN|[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)|Linux disk/nic frontends data leaks T[his CNA information record relat ...|linux-libc-dev|5.10.120-1||
 |UNKNOWN|[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)|Linux disk/nic frontends data leaks T[his CNA information record relat ...|linux-libc-dev|5.10.120-1||
 |UNKNOWN|[CVE-2022-33743](https://nvd.nist.gov/vuln/detail/CVE-2022-33743)|network backend may cause Linux netfront to use freed SKBs While addin ...|linux-libc-dev|5.10.120-1||
 |UNKNOWN|[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)|Arm guests can cause Dom0 DoS via PV devices When mapping pages of gue ...|linux-libc-dev|5.10.120-1||
-|UNKNOWN|[CVE-2022-34918](https://nvd.nist.gov/vuln/detail/CVE-2022-34918)|An issue was discovered in the Linux kernel through 5.18.9. A type con ...|linux-libc-dev|5.10.120-1||
-|UNKNOWN|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|MariaDB v10.4 to v10.7 was discovered to contain an use-after-poison i ...|mariadb-common|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|MariaDB v10.5 to v10.7 was discovered to contain an assertion failure  ...|mariadb-common|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|MariaDB v10.2 to v10.6.1 was discovered to contain a segmentation faul ...|mariadb-common|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|mariadb-common|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|mariadb-common|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|MariaDB v10.4 to v10.8 was discovered to contain a segmentation fault  ...|mariadb-common|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|mariadb-common|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|MariaDB v10.2 to v10.7 was discovered to contain a segmentation fault  ...|mariadb-common|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|MariaDB v10.5 to v10.7 was discovered to contain a segmentation fault  ...|mariadb-common|1:10.5.15-0+deb11u1||
-|UNKNOWN|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|MariaDB v10.7 was discovered to contain an use-after-poison in in __in ...|mariadb-common|1:10.5.15-0+deb11u1||
 ***
-Date: 2022-07-06
+Date: 2022-07-13
