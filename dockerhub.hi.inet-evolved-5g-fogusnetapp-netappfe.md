@@ -10,7 +10,7 @@
 | HIGH | 498 |
 | MEDIUM | 522 |
 | LOW | 1229 |
-| UNKNOWN | 3 |
+| UNKNOWN | 5 |
 
 ***
 
@@ -2317,5 +2317,7 @@
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|bzip2|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-1.0|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-dev|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
+|UNKNOWN|[CVE-2022-3204](https://nvd.nist.gov/vuln/detail/CVE-2022-3204)||libunbound8|1.9.0-2+deb10u2||
+|UNKNOWN|[CVE-2022-41218](https://nvd.nist.gov/vuln/detail/CVE-2022-41218)|In drivers/media/dvb-core/dmxdev.c in the Linux kernel through 5.19.10 ...|linux-libc-dev|4.19.235-1||
 ***
-Date: 2022-09-21
+Date: 2022-09-22
