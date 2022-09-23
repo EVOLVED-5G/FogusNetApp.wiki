@@ -25,8 +25,8 @@
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28+dfsg1-0.8||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3-dev|5.3.28+dfsg1-0.8||
 |CRITICAL|[CVE-2022-1253](https://nvd.nist.gov/vuln/detail/CVE-2022-1253)|Heap-based Buffer Overflow in GitHub repository strukturag/libde265 pr ...|libde265-0|1.0.8-1||
-|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1|2.2.10-2+deb11u3||
-|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1-dev|2.2.10-2+deb11u3||
+|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1|2.2.10-2+deb11u3|2.2.10-2+deb11u4|
+|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1-dev|2.2.10-2+deb11u3|2.2.10-2+deb11u4|
 |CRITICAL|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python(mailcap): findmatch() function does not sanitise the second argument|libpython3.9-minimal|3.9.2-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|libpython3.9-minimal|3.9.2-1||
 |CRITICAL|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python(mailcap): findmatch() function does not sanitise the second argument|libpython3.9-stdlib|3.9.2-1||
