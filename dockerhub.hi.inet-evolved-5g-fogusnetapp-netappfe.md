@@ -9,7 +9,7 @@
 | CRITICAL | 47 |
 | HIGH | 499 |
 | MEDIUM | 523 |
-| LOW | 1229 |
+| LOW | 1233 |
 | UNKNOWN | 3 |
 
 ***
@@ -37,8 +37,8 @@
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28+dfsg1-0.5||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3-dev|5.3.28+dfsg1-0.5||
 |CRITICAL|[CVE-2022-1253](https://nvd.nist.gov/vuln/detail/CVE-2022-1253)|Heap-based Buffer Overflow in GitHub repository strukturag/libde265 pr ...|libde265-0|1.0.3-1||
-|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1|2.2.6-2+deb10u4||
-|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1-dev|2.2.6-2+deb10u4||
+|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1|2.2.6-2+deb10u4|2.2.6-2+deb10u5|
+|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1-dev|2.2.6-2+deb10u4|2.2.6-2+deb10u5|
 |CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer overflow in sfnt_init_face|libfreetype6|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
 |CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer overflow in sfnt_init_face|libfreetype6-dev|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
 |CRITICAL|[CVE-2022-1586](https://nvd.nist.gov/vuln/detail/CVE-2022-1586)|pcre2: Out-of-bounds read in compile_xclass_matchingpath in pcre2_jit_compile.c|libpcre2-8-0|10.32-5||
@@ -2087,10 +2087,12 @@
 |LOW|[CVE-2019-18348](https://nvd.nist.gov/vuln/detail/CVE-2019-18348)|python: CRLF injection via the host part of the url passed to urlopen()|libpython3.7-minimal|3.7.3-2+deb10u3||
 |LOW|[CVE-2019-9674](https://nvd.nist.gov/vuln/detail/CVE-2019-9674)|python: Nested zip file (Zip bomb) vulnerability in Lib/zipfile.py|libpython3.7-minimal|3.7.3-2+deb10u3||
 |LOW|[CVE-2020-27619](https://nvd.nist.gov/vuln/detail/CVE-2020-27619)|python: Unsafe use of eval() on data retrieved via HTTP in the test suite|libpython3.7-minimal|3.7.3-2+deb10u3||
+|LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|python: an open redirection vulnerability in lib/http/server.py may lead to information disclosure|libpython3.7-minimal|3.7.3-2+deb10u3||
 |LOW|[CVE-2017-17522](https://nvd.nist.gov/vuln/detail/CVE-2017-17522)|python: Command injection in Lib/webbrowser.py|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |LOW|[CVE-2019-18348](https://nvd.nist.gov/vuln/detail/CVE-2019-18348)|python: CRLF injection via the host part of the url passed to urlopen()|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |LOW|[CVE-2019-9674](https://nvd.nist.gov/vuln/detail/CVE-2019-9674)|python: Nested zip file (Zip bomb) vulnerability in Lib/zipfile.py|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |LOW|[CVE-2020-27619](https://nvd.nist.gov/vuln/detail/CVE-2020-27619)|python: Unsafe use of eval() on data retrieved via HTTP in the test suite|libpython3.7-stdlib|3.7.3-2+deb10u3||
+|LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|python: an open redirection vulnerability in lib/http/server.py may lead to information disclosure|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |LOW|[CVE-2019-9893](https://nvd.nist.gov/vuln/detail/CVE-2019-9893)|libseccomp: incorrect generation of syscall filters in libseccomp|libseccomp2|2.3.3-4||
 |LOW|[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)|libsepol: use-after-free in __cil_verify_classperms()|libsepol1|2.8-1||
 |LOW|[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)|libsepol: use-after-free in __cil_verify_classperms()|libsepol1|2.8-1||
@@ -2304,10 +2306,12 @@
 |LOW|[CVE-2019-18348](https://nvd.nist.gov/vuln/detail/CVE-2019-18348)|python: CRLF injection via the host part of the url passed to urlopen()|python3.7|3.7.3-2+deb10u3||
 |LOW|[CVE-2019-9674](https://nvd.nist.gov/vuln/detail/CVE-2019-9674)|python: Nested zip file (Zip bomb) vulnerability in Lib/zipfile.py|python3.7|3.7.3-2+deb10u3||
 |LOW|[CVE-2020-27619](https://nvd.nist.gov/vuln/detail/CVE-2020-27619)|python: Unsafe use of eval() on data retrieved via HTTP in the test suite|python3.7|3.7.3-2+deb10u3||
+|LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|python: an open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.7|3.7.3-2+deb10u3||
 |LOW|[CVE-2017-17522](https://nvd.nist.gov/vuln/detail/CVE-2017-17522)|python: Command injection in Lib/webbrowser.py|python3.7-minimal|3.7.3-2+deb10u3||
 |LOW|[CVE-2019-18348](https://nvd.nist.gov/vuln/detail/CVE-2019-18348)|python: CRLF injection via the host part of the url passed to urlopen()|python3.7-minimal|3.7.3-2+deb10u3||
 |LOW|[CVE-2019-9674](https://nvd.nist.gov/vuln/detail/CVE-2019-9674)|python: Nested zip file (Zip bomb) vulnerability in Lib/zipfile.py|python3.7-minimal|3.7.3-2+deb10u3||
 |LOW|[CVE-2020-27619](https://nvd.nist.gov/vuln/detail/CVE-2020-27619)|python: Unsafe use of eval() on data retrieved via HTTP in the test suite|python3.7-minimal|3.7.3-2+deb10u3||
+|LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|python: an open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.7-minimal|3.7.3-2+deb10u3||
 |LOW|[CVE-2005-2541](https://nvd.nist.gov/vuln/detail/CVE-2005-2541)|tar: does not properly warn the user when extracting setuid or setgid files|tar|1.30+dfsg-6||
 |LOW|[CVE-2019-9923](https://nvd.nist.gov/vuln/detail/CVE-2019-9923)|tar: null-pointer dereference in pax_decode_header in sparse.c|tar|1.30+dfsg-6||
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.30+dfsg-6||
@@ -2320,4 +2324,4 @@
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-1.0|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-dev|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 ***
-Date: 2022-09-24
+Date: 2022-09-26
