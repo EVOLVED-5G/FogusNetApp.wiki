@@ -7,8 +7,8 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 47 |
-| HIGH | 499 |
-| MEDIUM | 523 |
+| HIGH | 455 |
+| MEDIUM | 524 |
 | LOW | 1233 |
 | UNKNOWN | 3 |
 
@@ -307,33 +307,22 @@
 |HIGH|[CVE-2022-27379](https://nvd.nist.gov/vuln/detail/CVE-2022-27379)|mariadb: server crash in component arg_comparator::compare_real_fixed|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27380](https://nvd.nist.gov/vuln/detail/CVE-2022-27380)|mariadb: server crash at my_decimal::operator=|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27381](https://nvd.nist.gov/vuln/detail/CVE-2022-27381)|mariadb: server crash at Field::set_default via specially crafted SQL statements|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27382](https://nvd.nist.gov/vuln/detail/CVE-2022-27382)|mariadb: assertion failure via component Item_field::used_tables/update_depend_map_for_order|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27383](https://nvd.nist.gov/vuln/detail/CVE-2022-27383)|mariadb: use-after-poison in my_strcasecmp_8bit() of ctype-simple.c|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27384](https://nvd.nist.gov/vuln/detail/CVE-2022-27384)|mariadb: crash via component Item_subselect::init_expr_cache_tracker|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27385](https://nvd.nist.gov/vuln/detail/CVE-2022-27385)|mariadb: crash in Used_tables_and_const_cache::used_tables_and_const_cache_join|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27386](https://nvd.nist.gov/vuln/detail/CVE-2022-27386)|mariadb: server crashes in query_arena::set_query_arena upon SELECT from view|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27387](https://nvd.nist.gov/vuln/detail/CVE-2022-27387)|mariadb: assertion failures in decimal_bin_size|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27444](https://nvd.nist.gov/vuln/detail/CVE-2022-27444)|mariadb: crash when using HAVING with NOT EXIST predicate in an equality|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27445](https://nvd.nist.gov/vuln/detail/CVE-2022-27445)|mariadb: assertion failure in compare_order_elements|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27446](https://nvd.nist.gov/vuln/detail/CVE-2022-27446)|mariadb: crash when using HAVING with IS NULL predicate in an equality|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27447](https://nvd.nist.gov/vuln/detail/CVE-2022-27447)|mariadb: use-after-poison in Binary_string::free_buffer|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27448](https://nvd.nist.gov/vuln/detail/CVE-2022-27448)|mariadb: crash in multi-update and implicit grouping|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27449](https://nvd.nist.gov/vuln/detail/CVE-2022-27449)|mariadb: assertion failure in sql/item_func.cc|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27451](https://nvd.nist.gov/vuln/detail/CVE-2022-27451)|mariadb: crash via window function in expression in ORDER BY|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27452](https://nvd.nist.gov/vuln/detail/CVE-2022-27452)|mariadb: assertion failure in sql/item_cmpfunc.cc|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27455](https://nvd.nist.gov/vuln/detail/CVE-2022-27455)|mariadb: use-after-free when WHERE has subquery with an outer reference in HAVING|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)|mariadb: assertion failure in VDec::VDec at /sql/sql_type.cc|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27457](https://nvd.nist.gov/vuln/detail/CVE-2022-27457)|mariadb: incorrect key in "dup value" error after long unique|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)|mariadb: use-after-poison in Binary_string::free_buffer|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|mariadb: use-after-poison in prepare_inplace_add_virtual in handler0alter.cc|libmariadb-dev|1:10.3.34-0+deb10u1||
-|HIGH|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|mariadb: assertion failure at table->get_ref_count() == 0 in dict0dict.cc|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|mariadb: server crash at Item_subselect::init_expr_cache_tracker|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|mariadb: segmentation fault via the component sub_select|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|mariadb: server crash in Item_func_in::cleanup/Item::cleanup_processor|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|mariadb: server crash in Item_field::fix_outer_field for INSERT SELECT|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|mariadb: server crash in Item_args::walk_args|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|mariadb: segmentation fault in Exec_time_tracker::get_loops/Filesort_tracker::report_use/filesort|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|mariadb: server crash in st_select_lex_unit::exclude_level|libmariadb-dev|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|mariadb: server crash in JOIN_CACHE::free or in copy_fields|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
@@ -342,33 +331,22 @@
 |HIGH|[CVE-2022-27379](https://nvd.nist.gov/vuln/detail/CVE-2022-27379)|mariadb: server crash in component arg_comparator::compare_real_fixed|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27380](https://nvd.nist.gov/vuln/detail/CVE-2022-27380)|mariadb: server crash at my_decimal::operator=|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27381](https://nvd.nist.gov/vuln/detail/CVE-2022-27381)|mariadb: server crash at Field::set_default via specially crafted SQL statements|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27382](https://nvd.nist.gov/vuln/detail/CVE-2022-27382)|mariadb: assertion failure via component Item_field::used_tables/update_depend_map_for_order|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27383](https://nvd.nist.gov/vuln/detail/CVE-2022-27383)|mariadb: use-after-poison in my_strcasecmp_8bit() of ctype-simple.c|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27384](https://nvd.nist.gov/vuln/detail/CVE-2022-27384)|mariadb: crash via component Item_subselect::init_expr_cache_tracker|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27385](https://nvd.nist.gov/vuln/detail/CVE-2022-27385)|mariadb: crash in Used_tables_and_const_cache::used_tables_and_const_cache_join|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27386](https://nvd.nist.gov/vuln/detail/CVE-2022-27386)|mariadb: server crashes in query_arena::set_query_arena upon SELECT from view|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27387](https://nvd.nist.gov/vuln/detail/CVE-2022-27387)|mariadb: assertion failures in decimal_bin_size|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27444](https://nvd.nist.gov/vuln/detail/CVE-2022-27444)|mariadb: crash when using HAVING with NOT EXIST predicate in an equality|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27445](https://nvd.nist.gov/vuln/detail/CVE-2022-27445)|mariadb: assertion failure in compare_order_elements|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27446](https://nvd.nist.gov/vuln/detail/CVE-2022-27446)|mariadb: crash when using HAVING with IS NULL predicate in an equality|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27447](https://nvd.nist.gov/vuln/detail/CVE-2022-27447)|mariadb: use-after-poison in Binary_string::free_buffer|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27448](https://nvd.nist.gov/vuln/detail/CVE-2022-27448)|mariadb: crash in multi-update and implicit grouping|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27449](https://nvd.nist.gov/vuln/detail/CVE-2022-27449)|mariadb: assertion failure in sql/item_func.cc|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27451](https://nvd.nist.gov/vuln/detail/CVE-2022-27451)|mariadb: crash via window function in expression in ORDER BY|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27452](https://nvd.nist.gov/vuln/detail/CVE-2022-27452)|mariadb: assertion failure in sql/item_cmpfunc.cc|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27455](https://nvd.nist.gov/vuln/detail/CVE-2022-27455)|mariadb: use-after-free when WHERE has subquery with an outer reference in HAVING|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)|mariadb: assertion failure in VDec::VDec at /sql/sql_type.cc|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27457](https://nvd.nist.gov/vuln/detail/CVE-2022-27457)|mariadb: incorrect key in "dup value" error after long unique|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)|mariadb: use-after-poison in Binary_string::free_buffer|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|mariadb: use-after-poison in prepare_inplace_add_virtual in handler0alter.cc|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
-|HIGH|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|mariadb: assertion failure at table->get_ref_count() == 0 in dict0dict.cc|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|mariadb: server crash at Item_subselect::init_expr_cache_tracker|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|mariadb: segmentation fault via the component sub_select|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|mariadb: server crash in Item_func_in::cleanup/Item::cleanup_processor|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|mariadb: server crash in Item_field::fix_outer_field for INSERT SELECT|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|mariadb: server crash in Item_args::walk_args|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|mariadb: segmentation fault in Exec_time_tracker::get_loops/Filesort_tracker::report_use/filesort|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|mariadb: server crash in st_select_lex_unit::exclude_level|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|mariadb: server crash in JOIN_CACHE::free or in copy_fields|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
@@ -377,33 +355,22 @@
 |HIGH|[CVE-2022-27379](https://nvd.nist.gov/vuln/detail/CVE-2022-27379)|mariadb: server crash in component arg_comparator::compare_real_fixed|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27380](https://nvd.nist.gov/vuln/detail/CVE-2022-27380)|mariadb: server crash at my_decimal::operator=|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27381](https://nvd.nist.gov/vuln/detail/CVE-2022-27381)|mariadb: server crash at Field::set_default via specially crafted SQL statements|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27382](https://nvd.nist.gov/vuln/detail/CVE-2022-27382)|mariadb: assertion failure via component Item_field::used_tables/update_depend_map_for_order|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27383](https://nvd.nist.gov/vuln/detail/CVE-2022-27383)|mariadb: use-after-poison in my_strcasecmp_8bit() of ctype-simple.c|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27384](https://nvd.nist.gov/vuln/detail/CVE-2022-27384)|mariadb: crash via component Item_subselect::init_expr_cache_tracker|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27385](https://nvd.nist.gov/vuln/detail/CVE-2022-27385)|mariadb: crash in Used_tables_and_const_cache::used_tables_and_const_cache_join|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27386](https://nvd.nist.gov/vuln/detail/CVE-2022-27386)|mariadb: server crashes in query_arena::set_query_arena upon SELECT from view|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27387](https://nvd.nist.gov/vuln/detail/CVE-2022-27387)|mariadb: assertion failures in decimal_bin_size|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27444](https://nvd.nist.gov/vuln/detail/CVE-2022-27444)|mariadb: crash when using HAVING with NOT EXIST predicate in an equality|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27445](https://nvd.nist.gov/vuln/detail/CVE-2022-27445)|mariadb: assertion failure in compare_order_elements|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27446](https://nvd.nist.gov/vuln/detail/CVE-2022-27446)|mariadb: crash when using HAVING with IS NULL predicate in an equality|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27447](https://nvd.nist.gov/vuln/detail/CVE-2022-27447)|mariadb: use-after-poison in Binary_string::free_buffer|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27448](https://nvd.nist.gov/vuln/detail/CVE-2022-27448)|mariadb: crash in multi-update and implicit grouping|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27449](https://nvd.nist.gov/vuln/detail/CVE-2022-27449)|mariadb: assertion failure in sql/item_func.cc|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27451](https://nvd.nist.gov/vuln/detail/CVE-2022-27451)|mariadb: crash via window function in expression in ORDER BY|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27452](https://nvd.nist.gov/vuln/detail/CVE-2022-27452)|mariadb: assertion failure in sql/item_cmpfunc.cc|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27455](https://nvd.nist.gov/vuln/detail/CVE-2022-27455)|mariadb: use-after-free when WHERE has subquery with an outer reference in HAVING|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)|mariadb: assertion failure in VDec::VDec at /sql/sql_type.cc|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27457](https://nvd.nist.gov/vuln/detail/CVE-2022-27457)|mariadb: incorrect key in "dup value" error after long unique|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)|mariadb: use-after-poison in Binary_string::free_buffer|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|mariadb: use-after-poison in prepare_inplace_add_virtual in handler0alter.cc|libmariadb3|1:10.3.34-0+deb10u1||
-|HIGH|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|mariadb: assertion failure at table->get_ref_count() == 0 in dict0dict.cc|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|mariadb: server crash at Item_subselect::init_expr_cache_tracker|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|mariadb: segmentation fault via the component sub_select|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|mariadb: server crash in Item_func_in::cleanup/Item::cleanup_processor|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|mariadb: server crash in Item_field::fix_outer_field for INSERT SELECT|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|mariadb: server crash in Item_args::walk_args|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|mariadb: segmentation fault in Exec_time_tracker::get_loops/Filesort_tracker::report_use/filesort|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|mariadb: server crash in st_select_lex_unit::exclude_level|libmariadb3|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|mariadb: server crash in JOIN_CACHE::free or in copy_fields|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libmpx2|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libmpx2|8.3.0-6||
@@ -523,33 +490,22 @@
 |HIGH|[CVE-2022-27379](https://nvd.nist.gov/vuln/detail/CVE-2022-27379)|mariadb: server crash in component arg_comparator::compare_real_fixed|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27380](https://nvd.nist.gov/vuln/detail/CVE-2022-27380)|mariadb: server crash at my_decimal::operator=|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27381](https://nvd.nist.gov/vuln/detail/CVE-2022-27381)|mariadb: server crash at Field::set_default via specially crafted SQL statements|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27382](https://nvd.nist.gov/vuln/detail/CVE-2022-27382)|mariadb: assertion failure via component Item_field::used_tables/update_depend_map_for_order|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27383](https://nvd.nist.gov/vuln/detail/CVE-2022-27383)|mariadb: use-after-poison in my_strcasecmp_8bit() of ctype-simple.c|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27384](https://nvd.nist.gov/vuln/detail/CVE-2022-27384)|mariadb: crash via component Item_subselect::init_expr_cache_tracker|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27385](https://nvd.nist.gov/vuln/detail/CVE-2022-27385)|mariadb: crash in Used_tables_and_const_cache::used_tables_and_const_cache_join|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27386](https://nvd.nist.gov/vuln/detail/CVE-2022-27386)|mariadb: server crashes in query_arena::set_query_arena upon SELECT from view|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27387](https://nvd.nist.gov/vuln/detail/CVE-2022-27387)|mariadb: assertion failures in decimal_bin_size|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27444](https://nvd.nist.gov/vuln/detail/CVE-2022-27444)|mariadb: crash when using HAVING with NOT EXIST predicate in an equality|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27445](https://nvd.nist.gov/vuln/detail/CVE-2022-27445)|mariadb: assertion failure in compare_order_elements|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27446](https://nvd.nist.gov/vuln/detail/CVE-2022-27446)|mariadb: crash when using HAVING with IS NULL predicate in an equality|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27447](https://nvd.nist.gov/vuln/detail/CVE-2022-27447)|mariadb: use-after-poison in Binary_string::free_buffer|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27448](https://nvd.nist.gov/vuln/detail/CVE-2022-27448)|mariadb: crash in multi-update and implicit grouping|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27449](https://nvd.nist.gov/vuln/detail/CVE-2022-27449)|mariadb: assertion failure in sql/item_func.cc|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27451](https://nvd.nist.gov/vuln/detail/CVE-2022-27451)|mariadb: crash via window function in expression in ORDER BY|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27452](https://nvd.nist.gov/vuln/detail/CVE-2022-27452)|mariadb: assertion failure in sql/item_cmpfunc.cc|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27455](https://nvd.nist.gov/vuln/detail/CVE-2022-27455)|mariadb: use-after-free when WHERE has subquery with an outer reference in HAVING|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27456](https://nvd.nist.gov/vuln/detail/CVE-2022-27456)|mariadb: assertion failure in VDec::VDec at /sql/sql_type.cc|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-27457](https://nvd.nist.gov/vuln/detail/CVE-2022-27457)|mariadb: incorrect key in "dup value" error after long unique|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-27458](https://nvd.nist.gov/vuln/detail/CVE-2022-27458)|mariadb: use-after-poison in Binary_string::free_buffer|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32081](https://nvd.nist.gov/vuln/detail/CVE-2022-32081)|mariadb: use-after-poison in prepare_inplace_add_virtual in handler0alter.cc|mariadb-common|1:10.3.34-0+deb10u1||
-|HIGH|[CVE-2022-32082](https://nvd.nist.gov/vuln/detail/CVE-2022-32082)|mariadb: assertion failure at table->get_ref_count() == 0 in dict0dict.cc|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32083](https://nvd.nist.gov/vuln/detail/CVE-2022-32083)|mariadb: server crash at Item_subselect::init_expr_cache_tracker|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32084](https://nvd.nist.gov/vuln/detail/CVE-2022-32084)|mariadb: segmentation fault via the component sub_select|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32085](https://nvd.nist.gov/vuln/detail/CVE-2022-32085)|mariadb: server crash in Item_func_in::cleanup/Item::cleanup_processor|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32086](https://nvd.nist.gov/vuln/detail/CVE-2022-32086)|mariadb: server crash in Item_field::fix_outer_field for INSERT SELECT|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32087](https://nvd.nist.gov/vuln/detail/CVE-2022-32087)|mariadb: server crash in Item_args::walk_args|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-32088](https://nvd.nist.gov/vuln/detail/CVE-2022-32088)|mariadb: segmentation fault in Exec_time_tracker::get_loops/Filesort_tracker::report_use/filesort|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|HIGH|[CVE-2022-32089](https://nvd.nist.gov/vuln/detail/CVE-2022-32089)|mariadb: server crash in st_select_lex_unit::exclude_level|mariadb-common|1:10.3.34-0+deb10u1||
 |HIGH|[CVE-2022-32091](https://nvd.nist.gov/vuln/detail/CVE-2022-32091)|mariadb: server crash in JOIN_CACHE::free or in copy_fields|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-base|6.1+20181013-2+deb10u2||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-bin|6.1+20181013-2+deb10u2||
@@ -889,11 +845,11 @@
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|In MariaDB before 10.9.2, compress_write in extra/mariabackup/ds_compr ...|libmariadb-dev|1:10.3.34-0+deb10u1||
+|MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|In MariaDB before 10.9.2, compress_write in extra/mariabackup/ds_compr ...|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
+|MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|In MariaDB before 10.9.2, compress_write in extra/mariabackup/ds_compr ...|libmariadb3|1:10.3.34-0+deb10u1||
+|MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2020-16587](https://nvd.nist.gov/vuln/detail/CVE-2020-16587)|OpenEXR: A heap-based buffer overflow in chunkOffsetReconstruction in ImfMultiPartInputFile.cpp coul|libopenexr-dev|2.2.1-4.1+deb10u1||
 |MEDIUM|[CVE-2020-16588](https://nvd.nist.gov/vuln/detail/CVE-2020-16588)|OpenEXR: A Null Pointer Deference in generatePreview in makePreview.cpp could result in a DOS via a |libopenexr-dev|2.2.1-4.1+deb10u1||
 |MEDIUM|[CVE-2020-16589](https://nvd.nist.gov/vuln/detail/CVE-2020-16589)|OpenEXR: A heap-based buffer overflow in writeTileData in ImfTiledOutputFile.cpp could result in a D|libopenexr-dev|2.2.1-4.1+deb10u1||
@@ -1062,14 +1018,15 @@
 |MEDIUM|[CVE-2022-29901](https://nvd.nist.gov/vuln/detail/CVE-2022-29901)|hw: cpu: Intel: RetBleed Arbitrary Speculative Code Execution with Return Instructions|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)|kernel: fbdev: i740fb: divide-by-zero in drivers/video/fbdev/i740fb.c could lead to DoS|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-3169](https://nvd.nist.gov/vuln/detail/CVE-2022-3169)|Kernel: Request to NVME_IOCTL_RESET and NVME_IOCTL_SUBSYS_RESET  may cause a DOS.|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-3303](https://nvd.nist.gov/vuln/detail/CVE-2022-3303)|kernel: race condition in snd_pcm_oss_sync leads to NULL pointer dereference|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)|Arm guests can cause Dom0 DoS via PV devices When mapping pages of gue ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)|kernel: xfrm_expand_policies() in net/xfrm/xfrm_policy.c can cause a refcount to be dropped twice|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)|An issue was discovered in include/asm-generic/tlb.h in the Linux kern ...|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)|Kernel: unmap_mapping_range() race with munmap() on VM_PFNMAP mappings leads to stale TLB entry|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-40307](https://nvd.nist.gov/vuln/detail/CVE-2022-40307)|kernel: use-after-free in efi_capsule_write in capsule-loader.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-40768](https://nvd.nist.gov/vuln/detail/CVE-2022-40768)|kernel: leak of sensitive information due to uninitialized data in stex_queuecommand_lck() in driver|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-41218](https://nvd.nist.gov/vuln/detail/CVE-2022-41218)|In drivers/media/dvb-core/dmxdev.c in the Linux kernel through 5.19.10 ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|In MariaDB before 10.9.2, compress_write in extra/mariabackup/ds_compr ...|mariadb-common|1:10.3.34-0+deb10u1||
+|MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python2.7|2.7.16-2+deb10u1||
@@ -2324,4 +2281,4 @@
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-1.0|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-dev|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 ***
-Date: 2022-09-27
+Date: 2022-09-28
