@@ -7,9 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 19 |
-| HIGH | 334 |
-| MEDIUM | 231 |
-| LOW | 599 |
+| HIGH | 333 |
+| MEDIUM | 234 |
+| LOW | 600 |
+| UNKNOWN | 1 |
 
 ***
 
@@ -25,8 +26,8 @@
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28+dfsg1-0.8||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3-dev|5.3.28+dfsg1-0.8||
 |CRITICAL|[CVE-2022-1253](https://nvd.nist.gov/vuln/detail/CVE-2022-1253)|Heap-based Buffer Overflow in GitHub repository strukturag/libde265 pr ...|libde265-0|1.0.8-1||
-|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1|2.2.10-2+deb11u3|2.2.10-2+deb11u4|
-|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|libexpat before 2.4.9 has a use-after-free in the doContent function i ...|libexpat1-dev|2.2.10-2+deb11u3|2.2.10-2+deb11u4|
+|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|expat: a use-after-free in the doContent function in xmlparse.c|libexpat1|2.2.10-2+deb11u3|2.2.10-2+deb11u4|
+|CRITICAL|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|expat: a use-after-free in the doContent function in xmlparse.c|libexpat1-dev|2.2.10-2+deb11u3|2.2.10-2+deb11u4|
 |CRITICAL|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python(mailcap): findmatch() function does not sanitise the second argument|libpython3.9-minimal|3.9.2-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|libpython3.9-minimal|3.9.2-1||
 |CRITICAL|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python(mailcap): findmatch() function does not sanitise the second argument|libpython3.9-stdlib|3.9.2-1||
@@ -317,7 +318,6 @@
 |HIGH|[CVE-2022-2978](https://nvd.nist.gov/vuln/detail/CVE-2022-2978)|kernel: use-after-free in nilfs_mdt_destroy|linux-libc-dev|5.10.140-1||
 |HIGH|[CVE-2022-3176](https://nvd.nist.gov/vuln/detail/CVE-2022-3176)|kernel: use-after-free in io_uring for POLLFREE notification with Signalfd_poll() and binder_poll()|linux-libc-dev|5.10.140-1||
 |HIGH|[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)|Kernel: TLB flush operations are mishandled in certain KVM_VCPU_PREEMPTED leading to guest malfuncti|linux-libc-dev|5.10.140-1||
-|HIGH|[CVE-2022-39842](https://nvd.nist.gov/vuln/detail/CVE-2022-39842)|Kernel: A type conflict of size_t versus int cause an integer overflow in pxa3xx_gcu_write|linux-libc-dev|5.10.140-1||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.5.15-0+deb11u1||
@@ -583,12 +583,15 @@
 |MEDIUM|[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)|kernel: fbdev: i740fb: divide-by-zero in drivers/video/fbdev/i740fb.c could lead to DoS|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-3169](https://nvd.nist.gov/vuln/detail/CVE-2022-3169)|Kernel: Request to NVME_IOCTL_RESET and NVME_IOCTL_SUBSYS_RESET  may cause a DOS.|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-3303](https://nvd.nist.gov/vuln/detail/CVE-2022-3303)|kernel: race condition in snd_pcm_oss_sync leads to NULL pointer dereference|linux-libc-dev|5.10.140-1||
+|MEDIUM|[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)|An out-of-bounds(OOB) memory access vulnerability was found in vmwgfx  ...|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-38096](https://nvd.nist.gov/vuln/detail/CVE-2022-38096)|A NULL pointer dereference vulnerability was found in vmwgfx driver in ...|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-38457](https://nvd.nist.gov/vuln/detail/CVE-2022-38457)|A use-after-free(UAF) vulnerability was found in function 'vmw_cmd_res ...|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-40133](https://nvd.nist.gov/vuln/detail/CVE-2022-40133)|A use-after-free(UAF) vulnerability was found in function 'vmw_execbuf ...|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-40307](https://nvd.nist.gov/vuln/detail/CVE-2022-40307)|kernel: use-after-free in efi_capsule_write in capsule-loader.c|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-40768](https://nvd.nist.gov/vuln/detail/CVE-2022-40768)|kernel: leak of sensitive information due to uninitialized data in stex_queuecommand_lck() in driver|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-41218](https://nvd.nist.gov/vuln/detail/CVE-2022-41218)|In drivers/media/dvb-core/dmxdev.c in the Linux kernel through 5.19.10 ...|linux-libc-dev|5.10.140-1||
+|MEDIUM|[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)|kernel: Race condition between mgslpc_ioctl and mgslpc_detach|linux-libc-dev|5.10.140-1||
+|MEDIUM|[CVE-2022-41850](https://nvd.nist.gov/vuln/detail/CVE-2022-41850)|kernel: Race condition in roccat_report_event in drivers/hid/hid-roccat.c|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|mariadb-common|1:10.5.15-0+deb11u1||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.1n-0+deb11u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9|3.9.2-1||
@@ -1161,6 +1164,7 @@
 |LOW|[CVE-2021-26934](https://nvd.nist.gov/vuln/detail/CVE-2021-26934)|An issue was discovered in the Linux kernel 4.18 through 5.10.16, as u ...|linux-libc-dev|5.10.140-1||
 |LOW|[CVE-2021-32078](https://nvd.nist.gov/vuln/detail/CVE-2021-32078)|kernel: out-of-bounds read in arch/arm/mach-footbridge/personal-pci.c due to improper input validati|linux-libc-dev|5.10.140-1||
 |LOW|[CVE-2022-25265](https://nvd.nist.gov/vuln/detail/CVE-2022-25265)|kernel: Executable Space Protection Bypass|linux-libc-dev|5.10.140-1||
+|LOW|[CVE-2022-39842](https://nvd.nist.gov/vuln/detail/CVE-2022-39842)|Kernel: A type conflict of size_t versus int cause an integer overflow in pxa3xx_gcu_write|linux-libc-dev|5.10.140-1||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.8.1-1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.8.1-1||
 |LOW|[CVE-2019-19882](https://nvd.nist.gov/vuln/detail/CVE-2019-19882)|shadow-utils: local users can obtain root access because setuid programs are misconfigured|login|1:4.8.1-1||
@@ -1200,5 +1204,6 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
+|UNKNOWN|[CVE-2022-41849](https://nvd.nist.gov/vuln/detail/CVE-2022-41849)|drivers/video/fbdev/smscufx.c in the Linux kernel through 5.19.12 has  ...|linux-libc-dev|5.10.140-1||
 ***
-Date: 2022-09-28
+Date: 2022-10-01
