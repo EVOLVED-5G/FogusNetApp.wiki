@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 19 |
 | HIGH | 333 |
-| MEDIUM | 234 |
+| MEDIUM | 235 |
 | LOW | 600 |
 | UNKNOWN | 1 |
 
@@ -591,6 +591,7 @@
 |MEDIUM|[CVE-2022-40768](https://nvd.nist.gov/vuln/detail/CVE-2022-40768)|kernel: leak of sensitive information due to uninitialized data in stex_queuecommand_lck() in driver|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-41218](https://nvd.nist.gov/vuln/detail/CVE-2022-41218)|In drivers/media/dvb-core/dmxdev.c in the Linux kernel through 5.19.10 ...|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)|kernel: Race condition between mgslpc_ioctl and mgslpc_detach|linux-libc-dev|5.10.140-1||
+|MEDIUM|[CVE-2022-41849](https://nvd.nist.gov/vuln/detail/CVE-2022-41849)|drivers/video/fbdev/smscufx.c in the Linux kernel through 5.19.12 has  ...|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-41850](https://nvd.nist.gov/vuln/detail/CVE-2022-41850)|kernel: Race condition in roccat_report_event in drivers/hid/hid-roccat.c|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|mariadb-common|1:10.5.15-0+deb11u1||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.1n-0+deb11u3||
@@ -1204,6 +1205,6 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
-|UNKNOWN|[CVE-2022-41849](https://nvd.nist.gov/vuln/detail/CVE-2022-41849)|drivers/video/fbdev/smscufx.c in the Linux kernel through 5.19.12 has  ...|linux-libc-dev|5.10.140-1||
+|UNKNOWN|[CVE-2022-20421](https://nvd.nist.gov/vuln/detail/CVE-2022-20421)||linux-libc-dev|5.10.140-1||
 ***
-Date: 2022-10-01
+Date: 2022-10-06
