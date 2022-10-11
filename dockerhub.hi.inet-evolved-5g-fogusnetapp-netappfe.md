@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 46 |
-| HIGH | 456 |
+| HIGH | 457 |
 | MEDIUM | 531 |
-| LOW | 1233 |
-| UNKNOWN | 11 |
+| LOW | 1237 |
+| UNKNOWN | 12 |
 
 ***
 
@@ -74,12 +74,12 @@
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|gcc-8|8.3.0-6||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|gcc-8-base|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|gcc-8-base|8.3.0-6||
-|HIGH|[CVE-2021-21300](https://nvd.nist.gov/vuln/detail/CVE-2021-21300)|git: remote code execution during clone operation on case-insensitive filesystems|git|1:2.20.1-2+deb10u3||
-|HIGH|[CVE-2021-40330](https://nvd.nist.gov/vuln/detail/CVE-2021-40330)|git: unexpected cross-protocol requests via a repository path containing a newline character|git|1:2.20.1-2+deb10u3||
+|HIGH|[CVE-2021-21300](https://nvd.nist.gov/vuln/detail/CVE-2021-21300)|git: remote code execution during clone operation on case-insensitive filesystems|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
+|HIGH|[CVE-2021-40330](https://nvd.nist.gov/vuln/detail/CVE-2021-40330)|git: unexpected cross-protocol requests via a repository path containing a newline character|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
 |HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|git: On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git|1:2.20.1-2+deb10u3||
 |HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|git:  Bypass of safe.directory protections|git|1:2.20.1-2+deb10u3||
-|HIGH|[CVE-2021-21300](https://nvd.nist.gov/vuln/detail/CVE-2021-21300)|git: remote code execution during clone operation on case-insensitive filesystems|git-man|1:2.20.1-2+deb10u3||
-|HIGH|[CVE-2021-40330](https://nvd.nist.gov/vuln/detail/CVE-2021-40330)|git: unexpected cross-protocol requests via a repository path containing a newline character|git-man|1:2.20.1-2+deb10u3||
+|HIGH|[CVE-2021-21300](https://nvd.nist.gov/vuln/detail/CVE-2021-21300)|git: remote code execution during clone operation on case-insensitive filesystems|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
+|HIGH|[CVE-2021-40330](https://nvd.nist.gov/vuln/detail/CVE-2021-40330)|git: unexpected cross-protocol requests via a repository path containing a newline character|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
 |HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|git: On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git-man|1:2.20.1-2+deb10u3||
 |HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|git:  Bypass of safe.directory protections|git-man|1:2.20.1-2+deb10u3||
 |HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -480,6 +480,7 @@
 |HIGH|[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)|Linux disk/nic frontends data leaks T[his CNA information record relat ...|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)|Linux disk/nic frontends data leaks T[his CNA information record relat ...|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-33743](https://nvd.nist.gov/vuln/detail/CVE-2022-33743)|kernel: network backend may cause Linux netfront to use freed SKBs (XSA-405)|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-3424](https://nvd.nist.gov/vuln/detail/CVE-2022-3424)|kernel: Use after Free in gru_set_context_option leading to kernel panic|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)|kernel: Dos in nfqnl_mangle in net/netfilter/nfnetlink_queue.c in the Linux kernel|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)|Kernel: TLB flush operations are mishandled in certain KVM_VCPU_PREEMPTED leading to guest malfuncti|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-39842](https://nvd.nist.gov/vuln/detail/CVE-2022-39842)|Kernel: A type conflict of size_t versus int cause an integer overflow in pxa3xx_gcu_write|linux-libc-dev|4.19.235-1|4.19.260-1|
@@ -1112,6 +1113,7 @@
 |LOW|[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)|binutils: Excessive debug section size can cause excessive memory consumption in bfd's dwarf2.c read|binutils|2.31.1-16||
 |LOW|[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)|binutils: stack memory exhaustion in demangle_path() in rust-demangle.c|binutils|2.31.1-16||
 |LOW|[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)|binutils: heap-based buffer overflow in avr_elf32_load_records_from_section() via large section para|binutils|2.31.1-16||
+|LOW|[CVE-2021-3826](https://nvd.nist.gov/vuln/detail/CVE-2021-3826)|libiberty: Heap/stack buffer overflow in the dlang_lname function in d-demangle.c|binutils|2.31.1-16||
 |LOW|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|binutils|2.31.1-16||
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils|2.31.1-16||
 |LOW|[CVE-2022-38126](https://nvd.nist.gov/vuln/detail/CVE-2022-38126)|binutils: Assertion fail in the display_debug_names() function in binutils/dwarf.c|binutils|2.31.1-16||
@@ -1177,6 +1179,7 @@
 |LOW|[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)|binutils: Excessive debug section size can cause excessive memory consumption in bfd's dwarf2.c read|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)|binutils: stack memory exhaustion in demangle_path() in rust-demangle.c|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)|binutils: heap-based buffer overflow in avr_elf32_load_records_from_section() via large section para|binutils-common|2.31.1-16||
+|LOW|[CVE-2021-3826](https://nvd.nist.gov/vuln/detail/CVE-2021-3826)|libiberty: Heap/stack buffer overflow in the dlang_lname function in d-demangle.c|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-common|2.31.1-16||
 |LOW|[CVE-2022-38126](https://nvd.nist.gov/vuln/detail/CVE-2022-38126)|binutils: Assertion fail in the display_debug_names() function in binutils/dwarf.c|binutils-common|2.31.1-16||
@@ -1242,6 +1245,7 @@
 |LOW|[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)|binutils: Excessive debug section size can cause excessive memory consumption in bfd's dwarf2.c read|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)|binutils: stack memory exhaustion in demangle_path() in rust-demangle.c|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)|binutils: heap-based buffer overflow in avr_elf32_load_records_from_section() via large section para|binutils-x86-64-linux-gnu|2.31.1-16||
+|LOW|[CVE-2021-3826](https://nvd.nist.gov/vuln/detail/CVE-2021-3826)|libiberty: Heap/stack buffer overflow in the dlang_lname function in d-demangle.c|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2022-38126](https://nvd.nist.gov/vuln/detail/CVE-2022-38126)|binutils: Assertion fail in the display_debug_names() function in binutils/dwarf.c|binutils-x86-64-linux-gnu|2.31.1-16||
@@ -1442,6 +1446,7 @@
 |LOW|[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)|binutils: Excessive debug section size can cause excessive memory consumption in bfd's dwarf2.c read|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)|binutils: stack memory exhaustion in demangle_path() in rust-demangle.c|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)|binutils: heap-based buffer overflow in avr_elf32_load_records_from_section() via large section para|libbinutils|2.31.1-16||
+|LOW|[CVE-2021-3826](https://nvd.nist.gov/vuln/detail/CVE-2021-3826)|libiberty: Heap/stack buffer overflow in the dlang_lname function in d-demangle.c|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|libbinutils|2.31.1-16||
 |LOW|[CVE-2022-38126](https://nvd.nist.gov/vuln/detail/CVE-2022-38126)|binutils: Assertion fail in the display_debug_names() function in binutils/dwarf.c|libbinutils|2.31.1-16||
@@ -2293,7 +2298,8 @@
 |UNKNOWN|[CVE-2022-20421](https://nvd.nist.gov/vuln/detail/CVE-2022-20421)||linux-libc-dev|4.19.235-1|4.19.260-1|
 |UNKNOWN|[CVE-2022-20422](https://nvd.nist.gov/vuln/detail/CVE-2022-20422)||linux-libc-dev|4.19.235-1|4.19.260-1|
 |UNKNOWN|[CVE-2022-20423](https://nvd.nist.gov/vuln/detail/CVE-2022-20423)||linux-libc-dev|4.19.235-1|4.19.249-1|
+|UNKNOWN|[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)|mm/rmap.c in the Linux kernel before 5.19.7 has a use-after-free relat ...|linux-libc-dev|4.19.235-1|4.19.260-1|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
 ***
-Date: 2022-10-06
+Date: 2022-10-11
