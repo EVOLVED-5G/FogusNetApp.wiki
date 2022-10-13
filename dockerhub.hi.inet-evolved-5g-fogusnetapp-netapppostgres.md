@@ -10,7 +10,7 @@
 | HIGH | 70 |
 | MEDIUM | 52 |
 | LOW | 195 |
-| UNKNOWN | 1 |
+| UNKNOWN | 3 |
 
 ***
 
@@ -382,6 +382,8 @@
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.29b-1.1+deb9u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
+|UNKNOWN|[CVE-2022-3358](https://nvd.nist.gov/vuln/detail/CVE-2022-3358)|OpenSSL supports creating a custom cipher via the legacy EVP_CIPHER_me ...|libssl1.1|1.1.0l-1~deb9u6||
+|UNKNOWN|[CVE-2022-3358](https://nvd.nist.gov/vuln/detail/CVE-2022-3358)|OpenSSL supports creating a custom cipher via the legacy EVP_CIPHER_me ...|openssl|1.1.0l-1~deb9u6||
 |UNKNOWN|[GHSA-v95c-p5hm-xq8f](https://nvd.nist.gov/vuln/detail/GHSA-v95c-p5hm-xq8f)||github.com/opencontainers/runc|v1.0.1|1.1.0|
 ***
-Date: 2022-10-11
+Date: 2022-10-13

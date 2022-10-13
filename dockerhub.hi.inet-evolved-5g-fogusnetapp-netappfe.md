@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 46 |
 | HIGH | 457 |
-| MEDIUM | 531 |
+| MEDIUM | 532 |
 | LOW | 1237 |
-| UNKNOWN | 12 |
+| UNKNOWN | 11 |
 
 ***
 
@@ -1033,6 +1033,7 @@
 |MEDIUM|[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)|kernel: Race condition between mgslpc_ioctl and mgslpc_detach|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-41849](https://nvd.nist.gov/vuln/detail/CVE-2022-41849)|drivers/video/fbdev/smscufx.c in the Linux kernel through 5.19.12 has  ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-41850](https://nvd.nist.gov/vuln/detail/CVE-2022-41850)|kernel: Race condition in roccat_report_event in drivers/hid/hid-roccat.c|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)|mm/rmap.c in the Linux kernel before 5.19.7 has a use-after-free relat ...|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.1n-0+deb10u2||
@@ -2295,11 +2296,10 @@
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
-|UNKNOWN|[CVE-2022-20421](https://nvd.nist.gov/vuln/detail/CVE-2022-20421)||linux-libc-dev|4.19.235-1|4.19.260-1|
-|UNKNOWN|[CVE-2022-20422](https://nvd.nist.gov/vuln/detail/CVE-2022-20422)||linux-libc-dev|4.19.235-1|4.19.260-1|
-|UNKNOWN|[CVE-2022-20423](https://nvd.nist.gov/vuln/detail/CVE-2022-20423)||linux-libc-dev|4.19.235-1|4.19.249-1|
-|UNKNOWN|[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)|mm/rmap.c in the Linux kernel before 5.19.7 has a use-after-free relat ...|linux-libc-dev|4.19.235-1|4.19.260-1|
+|UNKNOWN|[CVE-2022-20421](https://nvd.nist.gov/vuln/detail/CVE-2022-20421)|In binder_inc_ref_for_node of binder.c, there is a possible way to cor ...|linux-libc-dev|4.19.235-1|4.19.260-1|
+|UNKNOWN|[CVE-2022-20422](https://nvd.nist.gov/vuln/detail/CVE-2022-20422)|In emulation_proc_handler of armv8_deprecated.c, there is a possible w ...|linux-libc-dev|4.19.235-1|4.19.260-1|
+|UNKNOWN|[CVE-2022-20423](https://nvd.nist.gov/vuln/detail/CVE-2022-20423)|In rndis_set_response of rndis.c, there is a possible out of bounds wr ...|linux-libc-dev|4.19.235-1|4.19.249-1|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
 ***
-Date: 2022-10-11
+Date: 2022-10-13
