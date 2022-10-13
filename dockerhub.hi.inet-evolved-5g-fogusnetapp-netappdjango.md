@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 19 |
 | HIGH | 334 |
-| MEDIUM | 235 |
+| MEDIUM | 236 |
 | LOW | 606 |
-| UNKNOWN | 2 |
+| UNKNOWN | 1 |
 
 ***
 
@@ -584,6 +584,7 @@
 |MEDIUM|[CVE-2022-3061](https://nvd.nist.gov/vuln/detail/CVE-2022-3061)|kernel: fbdev: i740fb: divide-by-zero in drivers/video/fbdev/i740fb.c could lead to DoS|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-3169](https://nvd.nist.gov/vuln/detail/CVE-2022-3169)|Kernel: Request to NVME_IOCTL_RESET and NVME_IOCTL_SUBSYS_RESET  may cause a DOS.|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-3303](https://nvd.nist.gov/vuln/detail/CVE-2022-3303)|kernel: race condition in snd_pcm_oss_sync leads to NULL pointer dereference|linux-libc-dev|5.10.140-1||
+|MEDIUM|[CVE-2022-3435](https://nvd.nist.gov/vuln/detail/CVE-2022-3435)|A vulnerability classified as problematic has been found in Linux Kern ...|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)|An out-of-bounds(OOB) memory access vulnerability was found in vmwgfx  ...|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-38096](https://nvd.nist.gov/vuln/detail/CVE-2022-38096)|A NULL pointer dereference vulnerability was found in vmwgfx driver in ...|linux-libc-dev|5.10.140-1||
 |MEDIUM|[CVE-2022-38457](https://nvd.nist.gov/vuln/detail/CVE-2022-38457)|A use-after-free(UAF) vulnerability was found in function 'vmw_cmd_res ...|linux-libc-dev|5.10.140-1||
@@ -1212,7 +1213,6 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
-|UNKNOWN|[CVE-2022-20421](https://nvd.nist.gov/vuln/detail/CVE-2022-20421)||linux-libc-dev|5.10.140-1||
-|UNKNOWN|[CVE-2022-3435](https://nvd.nist.gov/vuln/detail/CVE-2022-3435)|A vulnerability classified as problematic has been found in Linux Kern ...|linux-libc-dev|5.10.140-1||
+|UNKNOWN|[CVE-2022-20421](https://nvd.nist.gov/vuln/detail/CVE-2022-20421)|In binder_inc_ref_for_node of binder.c, there is a possible way to cor ...|linux-libc-dev|5.10.140-1||
 ***
-Date: 2022-10-11
+Date: 2022-10-13
