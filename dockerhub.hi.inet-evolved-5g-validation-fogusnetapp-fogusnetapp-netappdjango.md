@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 17 |
-| HIGH | 361 |
-| MEDIUM | 296 |
+| HIGH | 356 |
+| MEDIUM | 303 |
 | LOW | 595 |
-| UNKNOWN | 2 |
+| UNKNOWN | 1 |
 
 ***
 
@@ -298,12 +298,6 @@
 |HIGH|[CVE-2022-42919](https://nvd.nist.gov/vuln/detail/CVE-2022-42919)|python: local privilege escalation via the multiprocessing forkserver start method|libpython3.9-stdlib|3.9.2-1||
 |HIGH|[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)|Python: CPU denial of service via inefficient IDNA decoder|libpython3.9-stdlib|3.9.2-1||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libss2|1.46.2-2||
-|HIGH|[CVE-2022-2867](https://nvd.nist.gov/vuln/detail/CVE-2022-2867)|libtiff: uint32_t underflow leads to out of bounds read and write in tiffcrop.c|libtiff-dev|4.2.0-1+deb11u1||
-|HIGH|[CVE-2022-2868](https://nvd.nist.gov/vuln/detail/CVE-2022-2868)|libtiff: Invalid crop_width and/or crop_length could cause an out-of-bounds read in reverseSamples16|libtiff-dev|4.2.0-1+deb11u1||
-|HIGH|[CVE-2022-2867](https://nvd.nist.gov/vuln/detail/CVE-2022-2867)|libtiff: uint32_t underflow leads to out of bounds read and write in tiffcrop.c|libtiff5|4.2.0-1+deb11u1||
-|HIGH|[CVE-2022-2868](https://nvd.nist.gov/vuln/detail/CVE-2022-2868)|libtiff: Invalid crop_width and/or crop_length could cause an out-of-bounds read in reverseSamples16|libtiff5|4.2.0-1+deb11u1||
-|HIGH|[CVE-2022-2867](https://nvd.nist.gov/vuln/detail/CVE-2022-2867)|libtiff: uint32_t underflow leads to out of bounds read and write in tiffcrop.c|libtiffxx5|4.2.0-1+deb11u1||
-|HIGH|[CVE-2022-2868](https://nvd.nist.gov/vuln/detail/CVE-2022-2868)|libtiff: Invalid crop_width and/or crop_length could cause an out-of-bounds read in reverseSamples16|libtiffxx5|4.2.0-1+deb11u1||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libtinfo6|6.2+20201114-2||
 |HIGH|[CVE-2013-7445](https://nvd.nist.gov/vuln/detail/CVE-2013-7445)|kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2019-19378](https://nvd.nist.gov/vuln/detail/CVE-2019-19378)|kernel: out-of-bounds write in index_rbio_pages in fs/btrfs/raid56.c|linux-libc-dev|5.10.149-2||
@@ -330,13 +324,14 @@
 |HIGH|[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)|A vulnerability was found in Linux Kernel. It has been declared as pro ...|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-3640](https://nvd.nist.gov/vuln/detail/CVE-2022-3640)|kernel: use after free flaw in l2cap_conn_del in net/bluetooth/l2cap_core.c|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)|Kernel: TLB flush operations are mishandled in certain KVM_VCPU_PREEMPTED leading to guest malfuncti|linux-libc-dev|5.10.149-2||
+|HIGH|[CVE-2022-4139](https://nvd.nist.gov/vuln/detail/CVE-2022-4139)|kernel: i915: Incorrect GPU TLB flush can lead to random memory access|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)|kernel: use-after-free in l2cap_connect and l2cap_le_connect_req in net/bluetooth/l2cap_core.c|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)|kernel: nfsd buffer overflow by RPC message over TCP with garbage data|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-45884](https://nvd.nist.gov/vuln/detail/CVE-2022-45884)|kernel: use-after-free due to race condition occurring in dvb_register_device()|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-45885](https://nvd.nist.gov/vuln/detail/CVE-2022-45885)|kernel: use-after-free due to race condition occurring in dvb_frontend.c|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-45886](https://nvd.nist.gov/vuln/detail/CVE-2022-45886)|kernel: use-after-free due to race condition occurring in dvb_net.c|linux-libc-dev|5.10.149-2||
-|HIGH|[CVE-2022-45888](https://nvd.nist.gov/vuln/detail/CVE-2022-45888)|kernel: use-after-free due to race condition in drivers/char/xillybus/xillyusb.c|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-45919](https://nvd.nist.gov/vuln/detail/CVE-2022-45919)|An issue was discovered in the Linux kernel through 6.0.10. In drivers ...|linux-libc-dev|5.10.149-2||
+|HIGH|[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)|An issue was discovered in the Linux kernel through 6.0.10. l2cap_conf ...|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.5.15-0+deb11u1||
@@ -598,6 +593,8 @@
 |MEDIUM|[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)|LibTiff: DoS from Divide By Zero Error|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2057](https://nvd.nist.gov/vuln/detail/CVE-2022-2057)|LibTiff: DoS from Divide By Zero Error|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2058](https://nvd.nist.gov/vuln/detail/CVE-2022-2058)|LibTiff: DoS from Divide By Zero Error|libtiff-dev|4.2.0-1+deb11u1||
+|MEDIUM|[CVE-2022-2867](https://nvd.nist.gov/vuln/detail/CVE-2022-2867)|libtiff: uint32_t underflow leads to out of bounds read and write in tiffcrop.c|libtiff-dev|4.2.0-1+deb11u1||
+|MEDIUM|[CVE-2022-2868](https://nvd.nist.gov/vuln/detail/CVE-2022-2868)|libtiff: Invalid crop_width and/or crop_length could cause an out-of-bounds read in reverseSamples16|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2869](https://nvd.nist.gov/vuln/detail/CVE-2022-2869)|libtiff: tiffcrop.c has uint32_t underflow which leads to out of bounds read and write in extractCon|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-34526](https://nvd.nist.gov/vuln/detail/CVE-2022-34526)|libtiff: A stack overflow was discovered in the _TIFFVGetField function of Tiffsplit|libtiff-dev|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)|libtiff: heap Buffer overflows in tiffcrop.c|libtiff-dev|4.2.0-1+deb11u1||
@@ -613,6 +610,8 @@
 |MEDIUM|[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)|LibTiff: DoS from Divide By Zero Error|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2057](https://nvd.nist.gov/vuln/detail/CVE-2022-2057)|LibTiff: DoS from Divide By Zero Error|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2058](https://nvd.nist.gov/vuln/detail/CVE-2022-2058)|LibTiff: DoS from Divide By Zero Error|libtiff5|4.2.0-1+deb11u1||
+|MEDIUM|[CVE-2022-2867](https://nvd.nist.gov/vuln/detail/CVE-2022-2867)|libtiff: uint32_t underflow leads to out of bounds read and write in tiffcrop.c|libtiff5|4.2.0-1+deb11u1||
+|MEDIUM|[CVE-2022-2868](https://nvd.nist.gov/vuln/detail/CVE-2022-2868)|libtiff: Invalid crop_width and/or crop_length could cause an out-of-bounds read in reverseSamples16|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2869](https://nvd.nist.gov/vuln/detail/CVE-2022-2869)|libtiff: tiffcrop.c has uint32_t underflow which leads to out of bounds read and write in extractCon|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-34526](https://nvd.nist.gov/vuln/detail/CVE-2022-34526)|libtiff: A stack overflow was discovered in the _TIFFVGetField function of Tiffsplit|libtiff5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)|libtiff: heap Buffer overflows in tiffcrop.c|libtiff5|4.2.0-1+deb11u1||
@@ -628,6 +627,8 @@
 |MEDIUM|[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)|LibTiff: DoS from Divide By Zero Error|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2057](https://nvd.nist.gov/vuln/detail/CVE-2022-2057)|LibTiff: DoS from Divide By Zero Error|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2058](https://nvd.nist.gov/vuln/detail/CVE-2022-2058)|LibTiff: DoS from Divide By Zero Error|libtiffxx5|4.2.0-1+deb11u1||
+|MEDIUM|[CVE-2022-2867](https://nvd.nist.gov/vuln/detail/CVE-2022-2867)|libtiff: uint32_t underflow leads to out of bounds read and write in tiffcrop.c|libtiffxx5|4.2.0-1+deb11u1||
+|MEDIUM|[CVE-2022-2868](https://nvd.nist.gov/vuln/detail/CVE-2022-2868)|libtiff: Invalid crop_width and/or crop_length could cause an out-of-bounds read in reverseSamples16|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-2869](https://nvd.nist.gov/vuln/detail/CVE-2022-2869)|libtiff: tiffcrop.c has uint32_t underflow which leads to out of bounds read and write in extractCon|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-34526](https://nvd.nist.gov/vuln/detail/CVE-2022-34526)|libtiff: A stack overflow was discovered in the _TIFFVGetField function of Tiffsplit|libtiffxx5|4.2.0-1+deb11u1||
 |MEDIUM|[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)|libtiff: heap Buffer overflows in tiffcrop.c|libtiffxx5|4.2.0-1+deb11u1||
@@ -680,6 +681,7 @@
 |MEDIUM|[CVE-2022-44033](https://nvd.nist.gov/vuln/detail/CVE-2022-44033)|An issue was discovered in the Linux kernel through 6.0.6. drivers/cha ...|linux-libc-dev|5.10.149-2||
 |MEDIUM|[CVE-2022-44034](https://nvd.nist.gov/vuln/detail/CVE-2022-44034)|An issue was discovered in the Linux kernel through 6.0.6. drivers/cha ...|linux-libc-dev|5.10.149-2||
 |MEDIUM|[CVE-2022-45887](https://nvd.nist.gov/vuln/detail/CVE-2022-45887)|kernel: memory leak in ttusb_dec_exit_dvb() in media/usb/ttusb-dec/ttusb_dec.c|linux-libc-dev|5.10.149-2||
+|MEDIUM|[CVE-2022-45888](https://nvd.nist.gov/vuln/detail/CVE-2022-45888)|kernel: use-after-free due to race condition in drivers/char/xillybus/xillyusb.c|linux-libc-dev|5.10.149-2||
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|mariadb-common|1:10.5.15-0+deb11u1||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.1n-0+deb11u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9|3.9.2-1||
@@ -1288,6 +1290,5 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
 |UNKNOWN|[CVE-2022-3628](https://nvd.nist.gov/vuln/detail/CVE-2022-3628)||linux-libc-dev|5.10.149-2||
-|UNKNOWN|[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)|An issue was discovered in the Linux kernel through 6.0.10. l2cap_conf ...|linux-libc-dev|5.10.149-2||
 ***
-Date: 2022-11-29
+Date: 2022-12-02
