@@ -184,10 +184,10 @@
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|232-25+deb9u13||
-|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function.|libsystemd0|232-25+deb9u13||
+|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-45873](https://nvd.nist.gov/vuln/detail/CVE-2022-45873)|systemd: deadlock in systemd-coredump via a crash with a long backtrace|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|232-25+deb9u13||
-|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function.|libudev1|232-25+deb9u13||
+|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2022-45873](https://nvd.nist.gov/vuln/detail/CVE-2022-45873)|systemd: deadlock in systemd-coredump via a crash with a long backtrace|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2|2.9.4+dfsg1-2.2+deb9u7||
 |MEDIUM|[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)|glibc: getaddrinfo should reject IP addresses with trailing characters|locales|2.24-11+deb9u4||
@@ -402,4 +402,4 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
 |UNKNOWN|[GHSA-v95c-p5hm-xq8f](https://nvd.nist.gov/vuln/detail/GHSA-v95c-p5hm-xq8f)||github.com/opencontainers/runc|v1.0.1|1.1.0|
 ***
-Date: 2022-12-02
+Date: 2022-12-08

@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 46 |
 | HIGH | 494 |
-| MEDIUM | 603 |
+| MEDIUM | 605 |
 | LOW | 1210 |
-| UNKNOWN | 12 |
+| UNKNOWN | 16 |
 
 ***
 
@@ -494,10 +494,10 @@
 |HIGH|[CVE-2022-33741](https://nvd.nist.gov/vuln/detail/CVE-2022-33741)|Linux disk/nic frontends data leaks T[his CNA information record relat ...|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-33742](https://nvd.nist.gov/vuln/detail/CVE-2022-33742)|Linux disk/nic frontends data leaks T[his CNA information record relat ...|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-3424](https://nvd.nist.gov/vuln/detail/CVE-2022-3424)|kernel: Use after Free in gru_set_context_option leading to kernel panic|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)|A vulnerability was found in Linux Kernel. It has been declared as pro ...|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)|kernel: memory leak in ipv6_renew_options()|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3545](https://nvd.nist.gov/vuln/detail/CVE-2022-3545)|A vulnerability has been found in Linux Kernel and classified as criti ...|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)|A vulnerability classified as critical was found in Linux Kernel. Affe ...|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-3565](https://nvd.nist.gov/vuln/detail/CVE-2022-3565)|A vulnerability, which was classified as critical, has been found in L ...|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)|kernel: use-after-free caused by l2cap_reassemble_sdu() in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-3565](https://nvd.nist.gov/vuln/detail/CVE-2022-3565)|kernel: use-after-free in l1oip timer handlers|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)|kernel: data races around icsk->icsk_af_ops in do_ipv6_setsockopt|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)|kernel: data races around sk->sk_prot|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3594](https://nvd.nist.gov/vuln/detail/CVE-2022-3594)|A vulnerability was found in Linux Kernel. It has been declared as pro ...|linux-libc-dev|4.19.235-1||
@@ -508,7 +508,7 @@
 |HIGH|[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)|kernel: DoS in nfqnl_mangle in net/netfilter/nfnetlink_queue.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)|Kernel: TLB flush operations are mishandled in certain KVM_VCPU_PREEMPTED leading to guest malfuncti|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)|kernel: use-after-free in l2cap_connect and l2cap_le_connect_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-43750](https://nvd.nist.gov/vuln/detail/CVE-2022-43750)|drivers/usb/mon/mon_bin.c in usbmon in the Linux kernel before 5.19.15 ...|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-43750](https://nvd.nist.gov/vuln/detail/CVE-2022-43750)|kernel: memory corruption in usbmon driver|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)|kernel: nfsd buffer overflow by RPC message over TCP with garbage data|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-45884](https://nvd.nist.gov/vuln/detail/CVE-2022-45884)|kernel: use-after-free due to race condition occurring in dvb_register_device()|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-45885](https://nvd.nist.gov/vuln/detail/CVE-2022-45885)|kernel: use-after-free due to race condition occurring in dvb_frontend.c|linux-libc-dev|4.19.235-1||
@@ -989,7 +989,7 @@
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl-dev|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|241-7~deb10u8||
-|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function.|libsystemd0|241-7~deb10u8||
+|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|241-7~deb10u8||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiff-dev|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2022-1622](https://nvd.nist.gov/vuln/detail/CVE-2022-1622)|libtiff: out-of-bounds read in LZWDecode|libtiff-dev|4.1.0+git191117-2~deb10u4||
@@ -1042,7 +1042,7 @@
 |MEDIUM|[CVE-2022-3626](https://nvd.nist.gov/vuln/detail/CVE-2022-3626)|libtiff: out-of-bounds write in _TIFFmemset in libtiff/tif_unix.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2022-3627](https://nvd.nist.gov/vuln/detail/CVE-2022-3627)|libtiff: out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|241-7~deb10u8||
-|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function.|libudev1|241-7~deb10u8||
+|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|241-7~deb10u8||
 |MEDIUM|[CVE-2020-28935](https://nvd.nist.gov/vuln/detail/CVE-2020-28935)|unbound: symbolic link traversal when writing PID file|libunbound8|1.9.0-2+deb10u2||
 |MEDIUM|[CVE-2022-30698](https://nvd.nist.gov/vuln/detail/CVE-2022-30698)|unbound: novel ghost domain attack that allows attackers to trigger continued resolvability of malic|libunbound8|1.9.0-2+deb10u2||
 |MEDIUM|[CVE-2022-30699](https://nvd.nist.gov/vuln/detail/CVE-2022-30699)|unbound: novel ghost domain attack that allows attackers to trigger continued resolvability of malic|libunbound8|1.9.0-2+deb10u2||
@@ -1116,6 +1116,7 @@
 |MEDIUM|[CVE-2022-3523](https://nvd.nist.gov/vuln/detail/CVE-2022-3523)|Kernel: race when faulting a device private page in memory manager|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-3542](https://nvd.nist.gov/vuln/detail/CVE-2022-3542)|A vulnerability classified as problematic was found in Linux Kernel. T ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-3586](https://nvd.nist.gov/vuln/detail/CVE-2022-3586)|kernel: net scheduler use-after-free information disclosure vulnerability|linux-libc-dev|4.19.235-1|4.19.260-1|
+|MEDIUM|[CVE-2022-3628](https://nvd.nist.gov/vuln/detail/CVE-2022-3628)|kernel: a USB-accessible buffer overflow in brcmfmac|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)|kernel: vmwgfx: out-of-bounds write in vmw_kms_cursor_snoop|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-3646](https://nvd.nist.gov/vuln/detail/CVE-2022-3646)|A vulnerability, which was classified as problematic, has been found i ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)|kernel: xfrm_expand_policies() in net/xfrm/xfrm_policy.c can cause a refcount to be dropped twice|linux-libc-dev|4.19.235-1|4.19.260-1|
@@ -1135,6 +1136,7 @@
 |MEDIUM|[CVE-2022-41849](https://nvd.nist.gov/vuln/detail/CVE-2022-41849)|Kernel: A race between ufx_ops_open() and ufx_usb_disconnect() may result in UAF|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-41850](https://nvd.nist.gov/vuln/detail/CVE-2022-41850)|kernel: Race condition in roccat_report_event in drivers/hid/hid-roccat.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-41858](https://nvd.nist.gov/vuln/detail/CVE-2022-41858)|kernel: null-ptr-deref vulnerabilities in sl_tx_timeout in drivers/net/slip|linux-libc-dev|4.19.235-1|4.19.249-1|
+|MEDIUM|[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)|kernel: net: CPU soft lockup in TC mirred egress-to-ingress action|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)|kernel: use-after-free related to leaf anon_vma double reuse|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)|kernel: Information leak in l2cap_parse_conf_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-44032](https://nvd.nist.gov/vuln/detail/CVE-2022-44032)|An issue was discovered in the Linux kernel through 6.0.6. drivers/cha ...|linux-libc-dev|4.19.235-1||
@@ -2297,11 +2299,11 @@
 |LOW|[CVE-2022-32296](https://nvd.nist.gov/vuln/detail/CVE-2022-32296)|kernel: insufficient TCP source port randomness leads to client identification|linux-libc-dev|4.19.235-1|4.19.249-2|
 |LOW|[CVE-2022-32981](https://nvd.nist.gov/vuln/detail/CVE-2022-32981)|kernel: Linux kernel for powerpc 32-bit buffer overflow in ptrace PEEKUSER/POKEUSER|linux-libc-dev|4.19.235-1|4.19.249-1|
 |LOW|[CVE-2022-33981](https://nvd.nist.gov/vuln/detail/CVE-2022-33981)|kernel: use-after-free in floppy driver may lead to a DoS|linux-libc-dev|4.19.235-1|4.19.249-2|
-|LOW|[CVE-2022-3521](https://nvd.nist.gov/vuln/detail/CVE-2022-3521)|A vulnerability has been found in Linux Kernel and classified as probl ...|linux-libc-dev|4.19.235-1||
+|LOW|[CVE-2022-3521](https://nvd.nist.gov/vuln/detail/CVE-2022-3521)|kernel: race condition in kcm_tx_work() in net/kcm/kcmsock.c|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-3531](https://nvd.nist.gov/vuln/detail/CVE-2022-3531)|A vulnerability was found in Linux Kernel. It has been classified as p ...|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-3532](https://nvd.nist.gov/vuln/detail/CVE-2022-3532)|A vulnerability was found in Linux Kernel. It has been declared as pro ...|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-3535](https://nvd.nist.gov/vuln/detail/CVE-2022-3535)|A vulnerability classified as problematic was found in Linux Kernel. A ...|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2022-3629](https://nvd.nist.gov/vuln/detail/CVE-2022-3629)|A vulnerability was found in Linux Kernel. It has been declared as pro ...|linux-libc-dev|4.19.235-1|4.19.260-1|
+|LOW|[CVE-2022-3629](https://nvd.nist.gov/vuln/detail/CVE-2022-3629)|kernel: memory leak in the function vsock_connect for IPsec|linux-libc-dev|4.19.235-1|4.19.260-1|
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.5-1.1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.5-1.1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|login|1:4.5-1.1||
@@ -2379,9 +2381,13 @@
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq-dev|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
-|UNKNOWN|[CVE-2022-3628](https://nvd.nist.gov/vuln/detail/CVE-2022-3628)||linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2022-20566](https://nvd.nist.gov/vuln/detail/CVE-2022-20566)||linux-libc-dev|4.19.235-1|4.19.260-1|
+|UNKNOWN|[CVE-2022-20572](https://nvd.nist.gov/vuln/detail/CVE-2022-20572)||linux-libc-dev|4.19.235-1|4.19.249-1|
+|UNKNOWN|[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)|Guests can trigger NIC interface reset/abort/crash via netback It is p ...|linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2022-42328](https://nvd.nist.gov/vuln/detail/CVE-2022-42328)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2022-42329](https://nvd.nist.gov/vuln/detail/CVE-2022-42329)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
 ***
-Date: 2022-12-02
+Date: 2022-12-08
