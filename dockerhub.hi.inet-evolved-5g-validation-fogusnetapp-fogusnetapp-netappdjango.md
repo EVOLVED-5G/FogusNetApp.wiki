@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 17 |
 | HIGH | 356 |
-| MEDIUM | 305 |
+| MEDIUM | 306 |
 | LOW | 595 |
 | UNKNOWN | 3 |
 
@@ -696,6 +696,7 @@
 |MEDIUM|[CVE-2021-28658](https://nvd.nist.gov/vuln/detail/CVE-2021-28658)|django: potential directory-traversal via uploaded files|Django|3.1.7|2.2.20, 3.0.14, 3.1.8|
 |MEDIUM|[CVE-2021-32052](https://nvd.nist.gov/vuln/detail/CVE-2021-32052)|django: header injection possibility since URLValidator accepted newlines in input on Python 3.9.5+|Django|3.1.7|2.2.22, 3.1.10, 3.2.2|
 |MEDIUM|[CVE-2021-33203](https://nvd.nist.gov/vuln/detail/CVE-2021-33203)|django: Potential directory traversal via ``admindocs``|Django|3.1.7|2.2.24, 3.1.12, 3.2.4|
+|MEDIUM|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|Certifi removing TrustCor root certificate|certifi|2021.10.8|2022.12.07|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|2.2.4||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils|2.35.2-2||
 |LOW|[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)|binutils: Uncontrolled Resource Consumption in remember_Ktype in cplus-dem.c|binutils|2.35.2-2||
