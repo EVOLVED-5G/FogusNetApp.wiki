@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 47 |
 | HIGH | 79 |
-| MEDIUM | 61 |
+| MEDIUM | 57 |
 | LOW | 195 |
 | UNKNOWN | 1 |
 
@@ -167,14 +167,10 @@
 |MEDIUM|[CVE-2019-13627](https://nvd.nist.gov/vuln/detail/CVE-2019-13627)|libgcrypt: ECDSA timing attack allowing private key leak|libgcrypt20|1.7.6-2+deb9u4||
 |MEDIUM|[CVE-2018-16868](https://nvd.nist.gov/vuln/detail/CVE-2018-16868)|gnutls: Bleichenbacher-like side channel leakage in PKCS#1 v1.5 verification and padding oracle veri|libgnutls30|3.5.8-5+deb9u6||
 |MEDIUM|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|GnuTLS: Null pointer dereference in MD_UPDATE|libgnutls30|3.5.8-5+deb9u6||
-|MEDIUM|[CVE-2018-5710](https://nvd.nist.gov/vuln/detail/CVE-2018-5710)|krb5: null pointer deference in strlen function in plugins/kdb/ldap/libkdb_ldap/ldap_principal2.c|libgssapi-krb5-2|1.15-1+deb9u3||
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libgssapi-krb5-2|1.15-1+deb9u3||
 |MEDIUM|[CVE-2018-16869](https://nvd.nist.gov/vuln/detail/CVE-2018-16869)|nettle: Leaky data conversion exposing a manager oracle|libhogweed4|3.3-1+deb9u1||
-|MEDIUM|[CVE-2018-5710](https://nvd.nist.gov/vuln/detail/CVE-2018-5710)|krb5: null pointer deference in strlen function in plugins/kdb/ldap/libkdb_ldap/ldap_principal2.c|libk5crypto3|1.15-1+deb9u3||
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libk5crypto3|1.15-1+deb9u3||
-|MEDIUM|[CVE-2018-5710](https://nvd.nist.gov/vuln/detail/CVE-2018-5710)|krb5: null pointer deference in strlen function in plugins/kdb/ldap/libkdb_ldap/ldap_principal2.c|libkrb5-3|1.15-1+deb9u3||
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libkrb5-3|1.15-1+deb9u3||
-|MEDIUM|[CVE-2018-5710](https://nvd.nist.gov/vuln/detail/CVE-2018-5710)|krb5: null pointer deference in strlen function in plugins/kdb/ldap/libkdb_ldap/ldap_principal2.c|libkrb5support0|1.15-1+deb9u3||
 |MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libkrb5support0|1.15-1+deb9u3||
 |MEDIUM|[CVE-2018-16869](https://nvd.nist.gov/vuln/detail/CVE-2018-16869)|nettle: Leaky data conversion exposing a manager oracle|libnettle6|3.3-1+deb9u1||
 |MEDIUM|[CVE-2020-14155](https://nvd.nist.gov/vuln/detail/CVE-2020-14155)|pcre: Integer overflow when parsing callout numeric arguments|libpcre3|2:8.39-3||
