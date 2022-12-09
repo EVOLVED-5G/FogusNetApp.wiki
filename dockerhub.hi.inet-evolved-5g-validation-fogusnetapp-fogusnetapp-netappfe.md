@@ -6,9 +6,9 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 46 |
+| CRITICAL | 50 |
 | HIGH | 494 |
-| MEDIUM | 605 |
+| MEDIUM | 601 |
 | LOW | 1210 |
 | UNKNOWN | 16 |
 
@@ -18,6 +18,7 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|curl|7.64.0-4+deb10u3||
 |CRITICAL|[CVE-2021-33574](https://nvd.nist.gov/vuln/detail/CVE-2021-33574)|glibc: mq_notify does not handle separately allocated thread attributes|libc-bin|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2021-35942](https://nvd.nist.gov/vuln/detail/CVE-2021-35942)|glibc: Arbitrary read in wordexp()|libc-bin|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|glibc: Stack-based buffer overflow in svcunix_create via long pathnames|libc-bin|2.28-10+deb10u1|2.28-10+deb10u2|
@@ -34,6 +35,9 @@
 |CRITICAL|[CVE-2021-35942](https://nvd.nist.gov/vuln/detail/CVE-2021-35942)|glibc: Arbitrary read in wordexp()|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|glibc: Stack-based buffer overflow in svcunix_create via long pathnames|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|glibc: Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl3-gnutls|7.64.0-4+deb10u2||
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4|7.64.0-4+deb10u3||
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4-openssl-dev|7.64.0-4+deb10u3||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28+dfsg1-0.5||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3-dev|5.3.28+dfsg1-0.5||
 |CRITICAL|[CVE-2022-1253](https://nvd.nist.gov/vuln/detail/CVE-2022-1253)|Heap-based Buffer Overflow in GitHub repository strukturag/libde265 pr ...|libde265-0|1.0.3-1||
@@ -560,7 +564,6 @@
 |HIGH|[CVE-2022-29244](https://nvd.nist.gov/vuln/detail/CVE-2022-29244)|nodejs: npm pack ignores root-level .gitignore and .npmignore file exclusion directives when run in |npm|8.5.5|8.11.0|
 |MEDIUM|[CVE-2022-3715](https://nvd.nist.gov/vuln/detail/CVE-2022-3715)|bash: a heap-buffer-overflow in valid_parameter_transform|bash|5.0-4||
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|curl|7.64.0-4+deb10u3||
-|MEDIUM|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|curl|7.64.0-4+deb10u3||
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|dirmngr|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2019-20446](https://nvd.nist.gov/vuln/detail/CVE-2019-20446)|librsvg: Resource exhaustion via crafted SVG file with nested patterns|gir1.2-rsvg-2.0|2.44.10-2.1|2.44.10-2.1+deb10u1|
 |MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git|1:2.20.1-2+deb10u3||
@@ -655,11 +658,8 @@
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|curl: HTTP compression denial of service|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
-|MEDIUM|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl3-gnutls|7.64.0-4+deb10u2||
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl4|7.64.0-4+deb10u3||
-|MEDIUM|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4|7.64.0-4+deb10u3||
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl4-openssl-dev|7.64.0-4+deb10u3||
-|MEDIUM|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4-openssl-dev|7.64.0-4+deb10u3||
 |MEDIUM|[CVE-2020-21594](https://nvd.nist.gov/vuln/detail/CVE-2020-21594)|libde265 v1.0.4 contains a heap buffer overflow in the put_epel_hv_fal ...|libde265-0|1.0.3-1||
 |MEDIUM|[CVE-2020-21595](https://nvd.nist.gov/vuln/detail/CVE-2020-21595)|libde265 v1.0.4 contains a heap buffer overflow in the mc_luma functio ...|libde265-0|1.0.3-1||
 |MEDIUM|[CVE-2020-21596](https://nvd.nist.gov/vuln/detail/CVE-2020-21596)|libde265 v1.0.4 contains a global buffer overflow in the decode_CABAC_ ...|libde265-0|1.0.3-1||
@@ -2390,4 +2390,4 @@
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
 ***
-Date: 2022-12-08
+Date: 2022-12-09

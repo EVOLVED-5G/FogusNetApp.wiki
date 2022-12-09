@@ -6,9 +6,9 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 17 |
+| CRITICAL | 21 |
 | HIGH | 356 |
-| MEDIUM | 306 |
+| MEDIUM | 302 |
 | LOW | 595 |
 | UNKNOWN | 3 |
 
@@ -18,11 +18,15 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|curl|7.74.0-1.3+deb11u3||
 |CRITICAL|[CVE-2021-30473](https://nvd.nist.gov/vuln/detail/CVE-2021-30473)|aom_image.c in libaom in AOMedia before 2021-04-07 frees memory that i ...|libaom0|1.0.0.errata1-3||
 |CRITICAL|[CVE-2021-30474](https://nvd.nist.gov/vuln/detail/CVE-2021-30474)|aom_dsp/grain_table.c in libaom in AOMedia before 2021-03-30 has a use ...|libaom0|1.0.0.errata1-3||
 |CRITICAL|[CVE-2021-30475](https://nvd.nist.gov/vuln/detail/CVE-2021-30475)|aom_dsp/noise_model.c in libaom in AOMedia before 2021-03-24 has a buf ...|libaom0|1.0.0.errata1-3||
 |CRITICAL|[CVE-2021-43400](https://nvd.nist.gov/vuln/detail/CVE-2021-43400)|bluez: use-after-free in gatt-database.c|libbluetooth-dev|5.55-3.1||
 |CRITICAL|[CVE-2021-43400](https://nvd.nist.gov/vuln/detail/CVE-2021-43400)|bluez: use-after-free in gatt-database.c|libbluetooth3|5.55-3.1||
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl3-gnutls|7.74.0-1.3+deb11u3||
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4|7.74.0-1.3+deb11u3||
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4-openssl-dev|7.74.0-1.3+deb11u3||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28+dfsg1-0.8||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3-dev|5.3.28+dfsg1-0.8||
 |CRITICAL|[CVE-2022-1253](https://nvd.nist.gov/vuln/detail/CVE-2022-1253)|Heap-based Buffer Overflow in GitHub repository strukturag/libde265 pr ...|libde265-0|1.0.8-1||
@@ -392,7 +396,6 @@
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
 |HIGH|[CVE-2021-32839](https://nvd.nist.gov/vuln/detail/CVE-2021-32839)|python-sqlparse: ReDoS via regular expression in StripComments filter|sqlparse|0.4.1|0.4.2|
 |MEDIUM|[CVE-2022-3715](https://nvd.nist.gov/vuln/detail/CVE-2022-3715)|bash: a heap-buffer-overflow in valid_parameter_transform|bash|5.1-2+deb11u1||
-|MEDIUM|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|curl|7.74.0-1.3+deb11u3||
 |MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git|1:2.30.2-1||
 |MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git-man|1:2.30.2-1||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|imagemagick|8:6.9.11.60+dfsg-1.3||
@@ -426,9 +429,6 @@
 |MEDIUM|[CVE-2021-41229](https://nvd.nist.gov/vuln/detail/CVE-2021-41229)|bluez: memory leak in the SDP protocol|libbluetooth-dev|5.55-3.1||
 |MEDIUM|[CVE-2021-3658](https://nvd.nist.gov/vuln/detail/CVE-2021-3658)|bluez: adapter incorrectly restores Discoverable state after powered down|libbluetooth3|5.55-3.1||
 |MEDIUM|[CVE-2021-41229](https://nvd.nist.gov/vuln/detail/CVE-2021-41229)|bluez: memory leak in the SDP protocol|libbluetooth3|5.55-3.1||
-|MEDIUM|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl3-gnutls|7.74.0-1.3+deb11u3||
-|MEDIUM|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4|7.74.0-1.3+deb11u3||
-|MEDIUM|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4-openssl-dev|7.74.0-1.3+deb11u3||
 |MEDIUM|[CVE-2020-21594](https://nvd.nist.gov/vuln/detail/CVE-2020-21594)|libde265 v1.0.4 contains a heap buffer overflow in the put_epel_hv_fal ...|libde265-0|1.0.8-1||
 |MEDIUM|[CVE-2020-21595](https://nvd.nist.gov/vuln/detail/CVE-2020-21595)|libde265 v1.0.4 contains a heap buffer overflow in the mc_luma functio ...|libde265-0|1.0.8-1||
 |MEDIUM|[CVE-2020-21596](https://nvd.nist.gov/vuln/detail/CVE-2020-21596)|libde265 v1.0.4 contains a global buffer overflow in the decode_CABAC_ ...|libde265-0|1.0.8-1||
@@ -1296,4 +1296,4 @@
 |UNKNOWN|[CVE-2022-42328](https://nvd.nist.gov/vuln/detail/CVE-2022-42328)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|5.10.149-2||
 |UNKNOWN|[CVE-2022-42329](https://nvd.nist.gov/vuln/detail/CVE-2022-42329)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|5.10.149-2||
 ***
-Date: 2022-12-08
+Date: 2022-12-09
