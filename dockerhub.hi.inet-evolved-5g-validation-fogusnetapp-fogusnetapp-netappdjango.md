@@ -334,8 +334,8 @@
 |HIGH|[CVE-2022-45884](https://nvd.nist.gov/vuln/detail/CVE-2022-45884)|kernel: use-after-free due to race condition occurring in dvb_register_device()|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-45885](https://nvd.nist.gov/vuln/detail/CVE-2022-45885)|kernel: use-after-free due to race condition occurring in dvb_frontend.c|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-45886](https://nvd.nist.gov/vuln/detail/CVE-2022-45886)|kernel: use-after-free due to race condition occurring in dvb_net.c|linux-libc-dev|5.10.149-2||
-|HIGH|[CVE-2022-45919](https://nvd.nist.gov/vuln/detail/CVE-2022-45919)|An issue was discovered in the Linux kernel through 6.0.10. In drivers ...|linux-libc-dev|5.10.149-2||
-|HIGH|[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)|An issue was discovered in the Linux kernel through 6.0.10. l2cap_conf ...|linux-libc-dev|5.10.149-2||
+|HIGH|[CVE-2022-45919](https://nvd.nist.gov/vuln/detail/CVE-2022-45919)|kernel: use-after-free due to race condition occurring in dvb_ca_en50221.c|linux-libc-dev|5.10.149-2||
+|HIGH|[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)|kernel: integer overflow in l2cap_config_req() in net/bluetooth/l2cap_core.c|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.5.15-0+deb11u1||
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.5.15-0+deb11u1||
