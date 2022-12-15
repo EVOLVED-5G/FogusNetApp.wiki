@@ -6,11 +6,11 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 21 |
-| HIGH | 356 |
-| MEDIUM | 302 |
+| CRITICAL | 24 |
+| HIGH | 357 |
+| MEDIUM | 304 |
 | LOW | 595 |
-| UNKNOWN | 3 |
+| UNKNOWN | 2 |
 
 ***
 
@@ -32,10 +32,13 @@
 |CRITICAL|[CVE-2022-1253](https://nvd.nist.gov/vuln/detail/CVE-2022-1253)|Heap-based Buffer Overflow in GitHub repository strukturag/libde265 pr ...|libde265-0|1.0.8-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|libpython3.9-minimal|3.9.2-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|libpython3.9-stdlib|3.9.2-1||
+|CRITICAL|[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)|sqlite: safe mode authorizer callback allows disallowed UDFs|libsqlite3-0|3.34.1-3||
+|CRITICAL|[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)|sqlite: safe mode authorizer callback allows disallowed UDFs|libsqlite3-dev|3.34.1-3||
 |CRITICAL|[CVE-2021-46848](https://nvd.nist.gov/vuln/detail/CVE-2021-46848)|libtasn1: Out-of-bound access in ETYPE_OK|libtasn1-6|4.16.0-2||
 |CRITICAL|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiff-dev|4.2.0-1+deb11u1||
 |CRITICAL|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiff5|4.2.0-1+deb11u1||
 |CRITICAL|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiffxx5|4.2.0-1+deb11u1||
+|CRITICAL|[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)|Guests can trigger NIC interface reset/abort/crash via netback It is p ...|linux-libc-dev|5.10.149-2||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|python3.9|3.9.2-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|python3.9-minimal|3.9.2-1||
 |CRITICAL|[CVE-2021-35042](https://nvd.nist.gov/vuln/detail/CVE-2021-35042)|django: potential SQL injection via unsanitized QuerySet.order_by() input|Django|3.1.7|3.1.13, 3.2.5|
@@ -324,12 +327,13 @@
 |HIGH|[CVE-2022-3565](https://nvd.nist.gov/vuln/detail/CVE-2022-3565)|kernel: use-after-free in l1oip timer handlers|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)|kernel: data races around icsk->icsk_af_ops in do_ipv6_setsockopt|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)|kernel: data races around sk->sk_prot|linux-libc-dev|5.10.149-2||
-|HIGH|[CVE-2022-3594](https://nvd.nist.gov/vuln/detail/CVE-2022-3594)|A vulnerability was found in Linux Kernel. It has been declared as pro ...|linux-libc-dev|5.10.149-2||
+|HIGH|[CVE-2022-3594](https://nvd.nist.gov/vuln/detail/CVE-2022-3594)|kernel: Rate limit overflow messages in r8152 in intr_callback|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)|A vulnerability was found in Linux Kernel. It has been declared as pro ...|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-3640](https://nvd.nist.gov/vuln/detail/CVE-2022-3640)|kernel: use after free flaw in l2cap_conn_del in net/bluetooth/l2cap_core.c|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)|Kernel: TLB flush operations are mishandled in certain KVM_VCPU_PREEMPTED leading to guest malfuncti|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-4139](https://nvd.nist.gov/vuln/detail/CVE-2022-4139)|kernel: i915: Incorrect GPU TLB flush can lead to random memory access|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)|kernel: use-after-free in l2cap_connect and l2cap_le_connect_req in net/bluetooth/l2cap_core.c|linux-libc-dev|5.10.149-2||
+|HIGH|[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)|kernel: a stack overflow in do_proc_dointvec and proc_skip_spaces|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)|kernel: nfsd buffer overflow by RPC message over TCP with garbage data|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-45884](https://nvd.nist.gov/vuln/detail/CVE-2022-45884)|kernel: use-after-free due to race condition occurring in dvb_register_device()|linux-libc-dev|5.10.149-2||
 |HIGH|[CVE-2022-45885](https://nvd.nist.gov/vuln/detail/CVE-2022-45885)|kernel: use-after-free due to race condition occurring in dvb_frontend.c|linux-libc-dev|5.10.149-2||
@@ -557,20 +561,20 @@
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb-dev|1:10.5.15-0+deb11u1||
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb-dev-compat|1:10.5.15-0+deb11u1||
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb3|1:10.5.15-0+deb11u1||
-|MEDIUM|[CVE-2021-23215](https://nvd.nist.gov/vuln/detail/CVE-2021-23215)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr-dev|2.5.4-2||
-|MEDIUM|[CVE-2021-26260](https://nvd.nist.gov/vuln/detail/CVE-2021-26260)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr-dev|2.5.4-2||
-|MEDIUM|[CVE-2021-3598](https://nvd.nist.gov/vuln/detail/CVE-2021-3598)|OpenEXR: Heap buffer overflow in Imf_3_1::CharPtrIO::readChars|libopenexr-dev|2.5.4-2||
-|MEDIUM|[CVE-2021-3605](https://nvd.nist.gov/vuln/detail/CVE-2021-3605)|OpenEXR: Heap buffer overflow in the rleUncompress function|libopenexr-dev|2.5.4-2||
-|MEDIUM|[CVE-2021-3933](https://nvd.nist.gov/vuln/detail/CVE-2021-3933)|openexr: Integer-overflow in Imf_3_1::bytesPerDeepLineTable|libopenexr-dev|2.5.4-2||
-|MEDIUM|[CVE-2021-3941](https://nvd.nist.gov/vuln/detail/CVE-2021-3941)|openexr: Divide-by-zero in Imf_3_1::RGBtoXYZ|libopenexr-dev|2.5.4-2||
-|MEDIUM|[CVE-2021-45942](https://nvd.nist.gov/vuln/detail/CVE-2021-45942)|OpenEXR: heap-based buffer overflow in Imf_3_1:LineCompositeTask:execute|libopenexr-dev|2.5.4-2||
-|MEDIUM|[CVE-2021-23215](https://nvd.nist.gov/vuln/detail/CVE-2021-23215)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr25|2.5.4-2||
-|MEDIUM|[CVE-2021-26260](https://nvd.nist.gov/vuln/detail/CVE-2021-26260)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr25|2.5.4-2||
-|MEDIUM|[CVE-2021-3598](https://nvd.nist.gov/vuln/detail/CVE-2021-3598)|OpenEXR: Heap buffer overflow in Imf_3_1::CharPtrIO::readChars|libopenexr25|2.5.4-2||
-|MEDIUM|[CVE-2021-3605](https://nvd.nist.gov/vuln/detail/CVE-2021-3605)|OpenEXR: Heap buffer overflow in the rleUncompress function|libopenexr25|2.5.4-2||
-|MEDIUM|[CVE-2021-3933](https://nvd.nist.gov/vuln/detail/CVE-2021-3933)|openexr: Integer-overflow in Imf_3_1::bytesPerDeepLineTable|libopenexr25|2.5.4-2||
-|MEDIUM|[CVE-2021-3941](https://nvd.nist.gov/vuln/detail/CVE-2021-3941)|openexr: Divide-by-zero in Imf_3_1::RGBtoXYZ|libopenexr25|2.5.4-2||
-|MEDIUM|[CVE-2021-45942](https://nvd.nist.gov/vuln/detail/CVE-2021-45942)|OpenEXR: heap-based buffer overflow in Imf_3_1:LineCompositeTask:execute|libopenexr25|2.5.4-2||
+|MEDIUM|[CVE-2021-23215](https://nvd.nist.gov/vuln/detail/CVE-2021-23215)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr-dev|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-26260](https://nvd.nist.gov/vuln/detail/CVE-2021-26260)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr-dev|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-3598](https://nvd.nist.gov/vuln/detail/CVE-2021-3598)|OpenEXR: Heap buffer overflow in Imf_3_1::CharPtrIO::readChars|libopenexr-dev|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-3605](https://nvd.nist.gov/vuln/detail/CVE-2021-3605)|OpenEXR: Heap buffer overflow in the rleUncompress function|libopenexr-dev|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-3933](https://nvd.nist.gov/vuln/detail/CVE-2021-3933)|openexr: Integer-overflow in Imf_3_1::bytesPerDeepLineTable|libopenexr-dev|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-3941](https://nvd.nist.gov/vuln/detail/CVE-2021-3941)|openexr: Divide-by-zero in Imf_3_1::RGBtoXYZ|libopenexr-dev|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-45942](https://nvd.nist.gov/vuln/detail/CVE-2021-45942)|OpenEXR: heap-based buffer overflow in Imf_3_1:LineCompositeTask:execute|libopenexr-dev|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-23215](https://nvd.nist.gov/vuln/detail/CVE-2021-23215)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr25|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-26260](https://nvd.nist.gov/vuln/detail/CVE-2021-26260)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr25|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-3598](https://nvd.nist.gov/vuln/detail/CVE-2021-3598)|OpenEXR: Heap buffer overflow in Imf_3_1::CharPtrIO::readChars|libopenexr25|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-3605](https://nvd.nist.gov/vuln/detail/CVE-2021-3605)|OpenEXR: Heap buffer overflow in the rleUncompress function|libopenexr25|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-3933](https://nvd.nist.gov/vuln/detail/CVE-2021-3933)|openexr: Integer-overflow in Imf_3_1::bytesPerDeepLineTable|libopenexr25|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-3941](https://nvd.nist.gov/vuln/detail/CVE-2021-3941)|openexr: Divide-by-zero in Imf_3_1::RGBtoXYZ|libopenexr25|2.5.4-2|2.5.4-2+deb11u1|
+|MEDIUM|[CVE-2021-45942](https://nvd.nist.gov/vuln/detail/CVE-2021-45942)|OpenEXR: heap-based buffer overflow in Imf_3_1:LineCompositeTask:execute|libopenexr25|2.5.4-2|2.5.4-2+deb11u1|
 |MEDIUM|[CVE-2021-29338](https://nvd.nist.gov/vuln/detail/CVE-2021-29338)|openjpeg: out-of-bounds write due to an integer overflow in opj_compress.c|libopenjp2-7|2.4.0-3||
 |MEDIUM|[CVE-2022-1122](https://nvd.nist.gov/vuln/detail/CVE-2022-1122)|openjpeg: segmentation fault in opj2_decompress due to uninitialized pointer|libopenjp2-7|2.4.0-3||
 |MEDIUM|[CVE-2021-29338](https://nvd.nist.gov/vuln/detail/CVE-2021-29338)|openjpeg: out-of-bounds write due to an integer overflow in opj_compress.c|libopenjp2-7-dev|2.4.0-3||
@@ -677,6 +681,8 @@
 |MEDIUM|[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)|kernel: Race condition between mgslpc_ioctl and mgslpc_detach|linux-libc-dev|5.10.149-2||
 |MEDIUM|[CVE-2022-41849](https://nvd.nist.gov/vuln/detail/CVE-2022-41849)|Kernel: A race between ufx_ops_open() and ufx_usb_disconnect() may result in UAF|linux-libc-dev|5.10.149-2||
 |MEDIUM|[CVE-2022-41850](https://nvd.nist.gov/vuln/detail/CVE-2022-41850)|kernel: Race condition in roccat_report_event in drivers/hid/hid-roccat.c|linux-libc-dev|5.10.149-2||
+|MEDIUM|[CVE-2022-42328](https://nvd.nist.gov/vuln/detail/CVE-2022-42328)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|5.10.149-2||
+|MEDIUM|[CVE-2022-42329](https://nvd.nist.gov/vuln/detail/CVE-2022-42329)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|5.10.149-2||
 |MEDIUM|[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)|kernel: net: CPU soft lockup in TC mirred egress-to-ingress action|linux-libc-dev|5.10.149-2||
 |MEDIUM|[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)|kernel: Information leak in l2cap_parse_conf_req in net/bluetooth/l2cap_core.c|linux-libc-dev|5.10.149-2||
 |MEDIUM|[CVE-2022-44032](https://nvd.nist.gov/vuln/detail/CVE-2022-44032)|An issue was discovered in the Linux kernel through 6.0.6. drivers/cha ...|linux-libc-dev|5.10.149-2||
@@ -1292,8 +1298,7 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
-|UNKNOWN|[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)|Guests can trigger NIC interface reset/abort/crash via netback It is p ...|linux-libc-dev|5.10.149-2||
-|UNKNOWN|[CVE-2022-42328](https://nvd.nist.gov/vuln/detail/CVE-2022-42328)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|5.10.149-2||
-|UNKNOWN|[CVE-2022-42329](https://nvd.nist.gov/vuln/detail/CVE-2022-42329)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|5.10.149-2||
+|UNKNOWN|[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)||linux-libc-dev|5.10.149-2||
+|UNKNOWN|[CVE-2022-4382](https://nvd.nist.gov/vuln/detail/CVE-2022-4382)||linux-libc-dev|5.10.149-2||
 ***
-Date: 2022-12-09
+Date: 2022-12-15

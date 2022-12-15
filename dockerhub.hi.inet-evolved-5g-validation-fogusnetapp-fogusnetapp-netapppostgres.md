@@ -6,11 +6,10 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 47 |
+| CRITICAL | 48 |
 | HIGH | 79 |
-| MEDIUM | 57 |
+| MEDIUM | 59 |
 | LOW | 195 |
-| UNKNOWN | 1 |
 
 ***
 
@@ -43,6 +42,7 @@
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28-12+deb9u1||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libsqlite3-0|3.16.2-5+deb9u3||
 |CRITICAL|[CVE-2020-35527](https://nvd.nist.gov/vuln/detail/CVE-2020-35527)|sqlite: Out of bounds access during table rename|libsqlite3-0|3.16.2-5+deb9u3||
+|CRITICAL|[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)|sqlite: safe mode authorizer callback allows disallowed UDFs|libsqlite3-0|3.16.2-5+deb9u3||
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.0l-1~deb9u6||
 |CRITICAL|[CVE-2022-2274](https://nvd.nist.gov/vuln/detail/CVE-2022-2274)|openssl: AVX-512-specific heap buffer overflow|libssl1.1|1.1.0l-1~deb9u6||
 |CRITICAL|[CVE-2022-2526](https://nvd.nist.gov/vuln/detail/CVE-2022-2526)|systemd-resolved: use-after-free when dealing with DnsStream in resolved-dns-stream.c|libsystemd0|232-25+deb9u13||
@@ -179,6 +179,7 @@
 |MEDIUM|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-0|3.16.2-5+deb9u3||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2022-3996](https://nvd.nist.gov/vuln/detail/CVE-2022-3996)|openssl: double locking leads to denial of service|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-45873](https://nvd.nist.gov/vuln/detail/CVE-2022-45873)|systemd: deadlock in systemd-coredump via a crash with a long backtrace|libsystemd0|232-25+deb9u13||
@@ -198,6 +199,7 @@
 |MEDIUM|[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)|glibc: iconv when processing invalid multi-byte input sequences fails to advance the input state, wh|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2022-3996](https://nvd.nist.gov/vuln/detail/CVE-2022-3996)|openssl: double locking leads to denial of service|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|1.1.0|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|golang: syscall: faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210817142637-7d9622a276b7|0.0.0-20220412211240-33da011f77ad|
@@ -396,6 +398,5 @@
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.29b-1.1+deb9u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
-|UNKNOWN|[GHSA-v95c-p5hm-xq8f](https://nvd.nist.gov/vuln/detail/GHSA-v95c-p5hm-xq8f)||github.com/opencontainers/runc|v1.0.1|1.1.0|
 ***
-Date: 2022-12-09
+Date: 2022-12-15

@@ -6,11 +6,11 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 50 |
-| HIGH | 494 |
-| MEDIUM | 601 |
+| CRITICAL | 53 |
+| HIGH | 495 |
+| MEDIUM | 603 |
 | LOW | 1210 |
-| UNKNOWN | 16 |
+| UNKNOWN | 17 |
 
 ***
 
@@ -52,7 +52,9 @@
 |CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|libpython3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
 |CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|libpython3.7-stdlib|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
 |CRITICAL|[CVE-2020-35527](https://nvd.nist.gov/vuln/detail/CVE-2020-35527)|sqlite: Out of bounds access during table rename|libsqlite3-0|3.27.2-3+deb10u1|3.27.2-3+deb10u2|
+|CRITICAL|[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)|sqlite: safe mode authorizer callback allows disallowed UDFs|libsqlite3-0|3.27.2-3+deb10u1||
 |CRITICAL|[CVE-2020-35527](https://nvd.nist.gov/vuln/detail/CVE-2020-35527)|sqlite: Out of bounds access during table rename|libsqlite3-dev|3.27.2-3+deb10u1|3.27.2-3+deb10u2|
+|CRITICAL|[CVE-2022-46908](https://nvd.nist.gov/vuln/detail/CVE-2022-46908)|sqlite: safe mode authorizer callback allows disallowed UDFs|libsqlite3-dev|3.27.2-3+deb10u1||
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u3|
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u3|
 |CRITICAL|[CVE-2021-46848](https://nvd.nist.gov/vuln/detail/CVE-2021-46848)|libtasn1: Out-of-bound access in ETYPE_OK|libtasn1-6|4.13-3||
@@ -60,6 +62,7 @@
 |CRITICAL|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiff-dev|4.1.0+git191117-2~deb10u4||
 |CRITICAL|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiff5|4.1.0+git191117-2~deb10u4||
 |CRITICAL|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiffxx5|4.1.0+git191117-2~deb10u4||
+|CRITICAL|[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)|Guests can trigger NIC interface reset/abort/crash via netback It is p ...|linux-libc-dev|4.19.235-1||
 |CRITICAL|[CVE-2022-3649](https://nvd.nist.gov/vuln/detail/CVE-2022-3649)|kernel: nilfs2: use-after-free in nilfs_new_inode of fs/nilfs2/inode.c|linux-libc-dev|4.19.235-1||
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u3|
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|python2.7|2.7.16-2+deb10u1||
@@ -80,14 +83,14 @@
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|gcc-8-base|8.3.0-6||
 |HIGH|[CVE-2021-21300](https://nvd.nist.gov/vuln/detail/CVE-2021-21300)|git: remote code execution during clone operation on case-insensitive filesystems|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
 |HIGH|[CVE-2021-40330](https://nvd.nist.gov/vuln/detail/CVE-2021-40330)|git: unexpected cross-protocol requests via a repository path containing a newline character|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
-|HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|git: On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git|1:2.20.1-2+deb10u3||
-|HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|git:  Bypass of safe.directory protections|git|1:2.20.1-2+deb10u3||
-|HIGH|[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)|git: git shell function that splits command arguments can lead to arbitrary heap writes.|git|1:2.20.1-2+deb10u3||
+|HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|git: On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|git:  Bypass of safe.directory protections|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)|git: git shell function that splits command arguments can lead to arbitrary heap writes.|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |HIGH|[CVE-2021-21300](https://nvd.nist.gov/vuln/detail/CVE-2021-21300)|git: remote code execution during clone operation on case-insensitive filesystems|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
 |HIGH|[CVE-2021-40330](https://nvd.nist.gov/vuln/detail/CVE-2021-40330)|git: unexpected cross-protocol requests via a repository path containing a newline character|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
-|HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|git: On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git-man|1:2.20.1-2+deb10u3||
-|HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|git:  Bypass of safe.directory protections|git-man|1:2.20.1-2+deb10u3||
-|HIGH|[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)|git: git shell function that splits command arguments can lead to arbitrary heap writes.|git-man|1:2.20.1-2+deb10u3||
+|HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|git: On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|git:  Bypass of safe.directory protections|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)|git: git shell function that splits command arguments can lead to arbitrary heap writes.|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -392,10 +395,10 @@
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncursesw5-dev|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u3|
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncursesw6|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u3|
 |HIGH|[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)|nghttp2: overly large SETTINGS frames can lead to DoS|libnghttp2-14|1.36.0-2+deb10u1||
-|HIGH|[CVE-2021-20298](https://nvd.nist.gov/vuln/detail/CVE-2021-20298)|OpenEXR: Out-of-memory in B44Compressor|libopenexr-dev|2.2.1-4.1+deb10u1||
-|HIGH|[CVE-2021-20299](https://nvd.nist.gov/vuln/detail/CVE-2021-20299)|OpenEXR: Null-dereference READ in Imf_2_5::Header::operator|libopenexr-dev|2.2.1-4.1+deb10u1||
-|HIGH|[CVE-2021-20298](https://nvd.nist.gov/vuln/detail/CVE-2021-20298)|OpenEXR: Out-of-memory in B44Compressor|libopenexr23|2.2.1-4.1+deb10u1||
-|HIGH|[CVE-2021-20299](https://nvd.nist.gov/vuln/detail/CVE-2021-20299)|OpenEXR: Null-dereference READ in Imf_2_5::Header::operator|libopenexr23|2.2.1-4.1+deb10u1||
+|HIGH|[CVE-2021-20298](https://nvd.nist.gov/vuln/detail/CVE-2021-20298)|OpenEXR: Out-of-memory in B44Compressor|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|HIGH|[CVE-2021-20299](https://nvd.nist.gov/vuln/detail/CVE-2021-20299)|OpenEXR: Null-dereference READ in Imf_2_5::Header::operator|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|HIGH|[CVE-2021-20298](https://nvd.nist.gov/vuln/detail/CVE-2021-20298)|OpenEXR: Out-of-memory in B44Compressor|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|HIGH|[CVE-2021-20299](https://nvd.nist.gov/vuln/detail/CVE-2021-20299)|OpenEXR: Null-dereference READ in Imf_2_5::Header::operator|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7|2.3.0-2+deb10u2||
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7-dev|2.3.0-2+deb10u2||
 |HIGH|[CVE-2019-20454](https://nvd.nist.gov/vuln/detail/CVE-2019-20454)|pcre: Out of bounds read in JIT mode when \X is used in non-UTF mode|libpcre2-8-0|10.32-5||
@@ -504,7 +507,7 @@
 |HIGH|[CVE-2022-3565](https://nvd.nist.gov/vuln/detail/CVE-2022-3565)|kernel: use-after-free in l1oip timer handlers|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)|kernel: data races around icsk->icsk_af_ops in do_ipv6_setsockopt|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)|kernel: data races around sk->sk_prot|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-3594](https://nvd.nist.gov/vuln/detail/CVE-2022-3594)|A vulnerability was found in Linux Kernel. It has been declared as pro ...|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-3594](https://nvd.nist.gov/vuln/detail/CVE-2022-3594)|kernel: Rate limit overflow messages in r8152 in intr_callback|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3621](https://nvd.nist.gov/vuln/detail/CVE-2022-3621)|kernel: nilfs2: NULL pointer dereference in nilfs_bmap_lookup_at_level in fs/nilfs2/inode.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3623](https://nvd.nist.gov/vuln/detail/CVE-2022-3623)|A vulnerability was found in Linux Kernel. It has been declared as pro ...|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3635](https://nvd.nist.gov/vuln/detail/CVE-2022-3635)|kernel: use after in tst_timer in drivers/atm/idt77252.c|linux-libc-dev|4.19.235-1|4.19.260-1|
@@ -513,6 +516,7 @@
 |HIGH|[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)|Kernel: TLB flush operations are mishandled in certain KVM_VCPU_PREEMPTED leading to guest malfuncti|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)|kernel: use-after-free in l2cap_connect and l2cap_le_connect_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-43750](https://nvd.nist.gov/vuln/detail/CVE-2022-43750)|kernel: memory corruption in usbmon driver|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)|kernel: a stack overflow in do_proc_dointvec and proc_skip_spaces|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)|kernel: nfsd buffer overflow by RPC message over TCP with garbage data|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-45884](https://nvd.nist.gov/vuln/detail/CVE-2022-45884)|kernel: use-after-free due to race condition occurring in dvb_register_device()|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-45885](https://nvd.nist.gov/vuln/detail/CVE-2022-45885)|kernel: use-after-free due to race condition occurring in dvb_frontend.c|linux-libc-dev|4.19.235-1||
@@ -566,8 +570,8 @@
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|curl|7.64.0-4+deb10u3||
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|dirmngr|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2019-20446](https://nvd.nist.gov/vuln/detail/CVE-2019-20446)|librsvg: Resource exhaustion via crafted SVG file with nested patterns|gir1.2-rsvg-2.0|2.44.10-2.1|2.44.10-2.1+deb10u1|
-|MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git|1:2.20.1-2+deb10u3||
-|MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git-man|1:2.20.1-2+deb10u3||
+|MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-l10n|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-utils|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
@@ -912,46 +916,46 @@
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|MEDIUM|[CVE-2020-16587](https://nvd.nist.gov/vuln/detail/CVE-2020-16587)|OpenEXR: A heap-based buffer overflow in chunkOffsetReconstruction in ImfMultiPartInputFile.cpp coul|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2020-16588](https://nvd.nist.gov/vuln/detail/CVE-2020-16588)|OpenEXR: A Null Pointer Deference in generatePreview in makePreview.cpp could result in a DOS via a |libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2020-16589](https://nvd.nist.gov/vuln/detail/CVE-2020-16589)|OpenEXR: A heap-based buffer overflow in writeTileData in ImfTiledOutputFile.cpp could result in a D|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-20296](https://nvd.nist.gov/vuln/detail/CVE-2021-20296)|OpenEXR: Segv on unknown address in Imf_2_5::hufUncompress - Null Pointer dereference|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-20300](https://nvd.nist.gov/vuln/detail/CVE-2021-20300)|OpenEXR: Integer-overflow in Imf_2_5::hufUncompress|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-20302](https://nvd.nist.gov/vuln/detail/CVE-2021-20302)|OpenEXR: Floating-point-exception in Imf_2_5::precalculateTileInfot|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-20303](https://nvd.nist.gov/vuln/detail/CVE-2021-20303)|OpenEXR: Heap-buffer-overflow in Imf_2_5::copyIntoFrameBuffer|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-23215](https://nvd.nist.gov/vuln/detail/CVE-2021-23215)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-26260](https://nvd.nist.gov/vuln/detail/CVE-2021-26260)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3474](https://nvd.nist.gov/vuln/detail/CVE-2021-3474)|OpenEXR: Undefined-shift in Imf_2_5::FastHufDecoder::FastHufDecoder|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3475](https://nvd.nist.gov/vuln/detail/CVE-2021-3475)|OpenEXR: Integer-overflow in Imf_2_5::calculateNumTiles|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3476](https://nvd.nist.gov/vuln/detail/CVE-2021-3476)|OpenEXR: Undefined-shift in Imf_2_5::unpack14|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3477](https://nvd.nist.gov/vuln/detail/CVE-2021-3477)|OpenEXR: Heap-buffer-overflow in Imf_2_5::DeepTiledInputFile::readPixelSampleCounts|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3478](https://nvd.nist.gov/vuln/detail/CVE-2021-3478)|OpenEXR: Out-of-memory in ScanLineInputFile|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3479](https://nvd.nist.gov/vuln/detail/CVE-2021-3479)|OpenEXR: Out-of-memory caused by allocation of a very large buffer|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3598](https://nvd.nist.gov/vuln/detail/CVE-2021-3598)|OpenEXR: Heap buffer overflow in Imf_3_1::CharPtrIO::readChars|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3605](https://nvd.nist.gov/vuln/detail/CVE-2021-3605)|OpenEXR: Heap buffer overflow in the rleUncompress function|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3933](https://nvd.nist.gov/vuln/detail/CVE-2021-3933)|openexr: Integer-overflow in Imf_3_1::bytesPerDeepLineTable|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3941](https://nvd.nist.gov/vuln/detail/CVE-2021-3941)|openexr: Divide-by-zero in Imf_3_1::RGBtoXYZ|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-45942](https://nvd.nist.gov/vuln/detail/CVE-2021-45942)|OpenEXR: heap-based buffer overflow in Imf_3_1:LineCompositeTask:execute|libopenexr-dev|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2020-16587](https://nvd.nist.gov/vuln/detail/CVE-2020-16587)|OpenEXR: A heap-based buffer overflow in chunkOffsetReconstruction in ImfMultiPartInputFile.cpp coul|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2020-16588](https://nvd.nist.gov/vuln/detail/CVE-2020-16588)|OpenEXR: A Null Pointer Deference in generatePreview in makePreview.cpp could result in a DOS via a |libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2020-16589](https://nvd.nist.gov/vuln/detail/CVE-2020-16589)|OpenEXR: A heap-based buffer overflow in writeTileData in ImfTiledOutputFile.cpp could result in a D|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-20296](https://nvd.nist.gov/vuln/detail/CVE-2021-20296)|OpenEXR: Segv on unknown address in Imf_2_5::hufUncompress - Null Pointer dereference|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-20300](https://nvd.nist.gov/vuln/detail/CVE-2021-20300)|OpenEXR: Integer-overflow in Imf_2_5::hufUncompress|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-20302](https://nvd.nist.gov/vuln/detail/CVE-2021-20302)|OpenEXR: Floating-point-exception in Imf_2_5::precalculateTileInfot|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-20303](https://nvd.nist.gov/vuln/detail/CVE-2021-20303)|OpenEXR: Heap-buffer-overflow in Imf_2_5::copyIntoFrameBuffer|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-23215](https://nvd.nist.gov/vuln/detail/CVE-2021-23215)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-26260](https://nvd.nist.gov/vuln/detail/CVE-2021-26260)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3474](https://nvd.nist.gov/vuln/detail/CVE-2021-3474)|OpenEXR: Undefined-shift in Imf_2_5::FastHufDecoder::FastHufDecoder|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3475](https://nvd.nist.gov/vuln/detail/CVE-2021-3475)|OpenEXR: Integer-overflow in Imf_2_5::calculateNumTiles|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3476](https://nvd.nist.gov/vuln/detail/CVE-2021-3476)|OpenEXR: Undefined-shift in Imf_2_5::unpack14|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3477](https://nvd.nist.gov/vuln/detail/CVE-2021-3477)|OpenEXR: Heap-buffer-overflow in Imf_2_5::DeepTiledInputFile::readPixelSampleCounts|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3478](https://nvd.nist.gov/vuln/detail/CVE-2021-3478)|OpenEXR: Out-of-memory in ScanLineInputFile|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3479](https://nvd.nist.gov/vuln/detail/CVE-2021-3479)|OpenEXR: Out-of-memory caused by allocation of a very large buffer|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3598](https://nvd.nist.gov/vuln/detail/CVE-2021-3598)|OpenEXR: Heap buffer overflow in Imf_3_1::CharPtrIO::readChars|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3605](https://nvd.nist.gov/vuln/detail/CVE-2021-3605)|OpenEXR: Heap buffer overflow in the rleUncompress function|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3933](https://nvd.nist.gov/vuln/detail/CVE-2021-3933)|openexr: Integer-overflow in Imf_3_1::bytesPerDeepLineTable|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-3941](https://nvd.nist.gov/vuln/detail/CVE-2021-3941)|openexr: Divide-by-zero in Imf_3_1::RGBtoXYZ|libopenexr23|2.2.1-4.1+deb10u1||
-|MEDIUM|[CVE-2021-45942](https://nvd.nist.gov/vuln/detail/CVE-2021-45942)|OpenEXR: heap-based buffer overflow in Imf_3_1:LineCompositeTask:execute|libopenexr23|2.2.1-4.1+deb10u1||
+|MEDIUM|[CVE-2020-16587](https://nvd.nist.gov/vuln/detail/CVE-2020-16587)|OpenEXR: A heap-based buffer overflow in chunkOffsetReconstruction in ImfMultiPartInputFile.cpp coul|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2020-16588](https://nvd.nist.gov/vuln/detail/CVE-2020-16588)|OpenEXR: A Null Pointer Deference in generatePreview in makePreview.cpp could result in a DOS via a |libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2020-16589](https://nvd.nist.gov/vuln/detail/CVE-2020-16589)|OpenEXR: A heap-based buffer overflow in writeTileData in ImfTiledOutputFile.cpp could result in a D|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-20296](https://nvd.nist.gov/vuln/detail/CVE-2021-20296)|OpenEXR: Segv on unknown address in Imf_2_5::hufUncompress - Null Pointer dereference|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-20300](https://nvd.nist.gov/vuln/detail/CVE-2021-20300)|OpenEXR: Integer-overflow in Imf_2_5::hufUncompress|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-20302](https://nvd.nist.gov/vuln/detail/CVE-2021-20302)|OpenEXR: Floating-point-exception in Imf_2_5::precalculateTileInfot|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-20303](https://nvd.nist.gov/vuln/detail/CVE-2021-20303)|OpenEXR: Heap-buffer-overflow in Imf_2_5::copyIntoFrameBuffer|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-23215](https://nvd.nist.gov/vuln/detail/CVE-2021-23215)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-26260](https://nvd.nist.gov/vuln/detail/CVE-2021-26260)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3474](https://nvd.nist.gov/vuln/detail/CVE-2021-3474)|OpenEXR: Undefined-shift in Imf_2_5::FastHufDecoder::FastHufDecoder|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3475](https://nvd.nist.gov/vuln/detail/CVE-2021-3475)|OpenEXR: Integer-overflow in Imf_2_5::calculateNumTiles|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3476](https://nvd.nist.gov/vuln/detail/CVE-2021-3476)|OpenEXR: Undefined-shift in Imf_2_5::unpack14|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3477](https://nvd.nist.gov/vuln/detail/CVE-2021-3477)|OpenEXR: Heap-buffer-overflow in Imf_2_5::DeepTiledInputFile::readPixelSampleCounts|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3478](https://nvd.nist.gov/vuln/detail/CVE-2021-3478)|OpenEXR: Out-of-memory in ScanLineInputFile|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3479](https://nvd.nist.gov/vuln/detail/CVE-2021-3479)|OpenEXR: Out-of-memory caused by allocation of a very large buffer|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3598](https://nvd.nist.gov/vuln/detail/CVE-2021-3598)|OpenEXR: Heap buffer overflow in Imf_3_1::CharPtrIO::readChars|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3605](https://nvd.nist.gov/vuln/detail/CVE-2021-3605)|OpenEXR: Heap buffer overflow in the rleUncompress function|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3933](https://nvd.nist.gov/vuln/detail/CVE-2021-3933)|openexr: Integer-overflow in Imf_3_1::bytesPerDeepLineTable|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3941](https://nvd.nist.gov/vuln/detail/CVE-2021-3941)|openexr: Divide-by-zero in Imf_3_1::RGBtoXYZ|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-45942](https://nvd.nist.gov/vuln/detail/CVE-2021-45942)|OpenEXR: heap-based buffer overflow in Imf_3_1:LineCompositeTask:execute|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2020-16587](https://nvd.nist.gov/vuln/detail/CVE-2020-16587)|OpenEXR: A heap-based buffer overflow in chunkOffsetReconstruction in ImfMultiPartInputFile.cpp coul|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2020-16588](https://nvd.nist.gov/vuln/detail/CVE-2020-16588)|OpenEXR: A Null Pointer Deference in generatePreview in makePreview.cpp could result in a DOS via a |libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2020-16589](https://nvd.nist.gov/vuln/detail/CVE-2020-16589)|OpenEXR: A heap-based buffer overflow in writeTileData in ImfTiledOutputFile.cpp could result in a D|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-20296](https://nvd.nist.gov/vuln/detail/CVE-2021-20296)|OpenEXR: Segv on unknown address in Imf_2_5::hufUncompress - Null Pointer dereference|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-20300](https://nvd.nist.gov/vuln/detail/CVE-2021-20300)|OpenEXR: Integer-overflow in Imf_2_5::hufUncompress|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-20302](https://nvd.nist.gov/vuln/detail/CVE-2021-20302)|OpenEXR: Floating-point-exception in Imf_2_5::precalculateTileInfot|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-20303](https://nvd.nist.gov/vuln/detail/CVE-2021-20303)|OpenEXR: Heap-buffer-overflow in Imf_2_5::copyIntoFrameBuffer|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-23215](https://nvd.nist.gov/vuln/detail/CVE-2021-23215)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-26260](https://nvd.nist.gov/vuln/detail/CVE-2021-26260)|OpenEXR: Integer-overflow in Imf_2_5::DwaCompressor::initializeBuffers|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3474](https://nvd.nist.gov/vuln/detail/CVE-2021-3474)|OpenEXR: Undefined-shift in Imf_2_5::FastHufDecoder::FastHufDecoder|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3475](https://nvd.nist.gov/vuln/detail/CVE-2021-3475)|OpenEXR: Integer-overflow in Imf_2_5::calculateNumTiles|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3476](https://nvd.nist.gov/vuln/detail/CVE-2021-3476)|OpenEXR: Undefined-shift in Imf_2_5::unpack14|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3477](https://nvd.nist.gov/vuln/detail/CVE-2021-3477)|OpenEXR: Heap-buffer-overflow in Imf_2_5::DeepTiledInputFile::readPixelSampleCounts|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3478](https://nvd.nist.gov/vuln/detail/CVE-2021-3478)|OpenEXR: Out-of-memory in ScanLineInputFile|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3479](https://nvd.nist.gov/vuln/detail/CVE-2021-3479)|OpenEXR: Out-of-memory caused by allocation of a very large buffer|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3598](https://nvd.nist.gov/vuln/detail/CVE-2021-3598)|OpenEXR: Heap buffer overflow in Imf_3_1::CharPtrIO::readChars|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3605](https://nvd.nist.gov/vuln/detail/CVE-2021-3605)|OpenEXR: Heap buffer overflow in the rleUncompress function|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3933](https://nvd.nist.gov/vuln/detail/CVE-2021-3933)|openexr: Integer-overflow in Imf_3_1::bytesPerDeepLineTable|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-3941](https://nvd.nist.gov/vuln/detail/CVE-2021-3941)|openexr: Divide-by-zero in Imf_3_1::RGBtoXYZ|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
+|MEDIUM|[CVE-2021-45942](https://nvd.nist.gov/vuln/detail/CVE-2021-45942)|OpenEXR: heap-based buffer overflow in Imf_3_1:LineCompositeTask:execute|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
 |MEDIUM|[CVE-2019-12973](https://nvd.nist.gov/vuln/detail/CVE-2019-12973)|openjpeg: denial of service in function opj_t1_encode_cblks in openjp2/t1.c|libopenjp2-7|2.3.0-2+deb10u2||
 |MEDIUM|[CVE-2021-29338](https://nvd.nist.gov/vuln/detail/CVE-2021-29338)|openjpeg: out-of-bounds write due to an integer overflow in opj_compress.c|libopenjp2-7|2.3.0-2+deb10u2||
 |MEDIUM|[CVE-2022-1122](https://nvd.nist.gov/vuln/detail/CVE-2022-1122)|openjpeg: segmentation fault in opj2_decompress due to uninitialized pointer|libopenjp2-7|2.3.0-2+deb10u2||
@@ -1136,6 +1140,8 @@
 |MEDIUM|[CVE-2022-41849](https://nvd.nist.gov/vuln/detail/CVE-2022-41849)|Kernel: A race between ufx_ops_open() and ufx_usb_disconnect() may result in UAF|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-41850](https://nvd.nist.gov/vuln/detail/CVE-2022-41850)|kernel: Race condition in roccat_report_event in drivers/hid/hid-roccat.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-41858](https://nvd.nist.gov/vuln/detail/CVE-2022-41858)|kernel: null-ptr-deref vulnerabilities in sl_tx_timeout in drivers/net/slip|linux-libc-dev|4.19.235-1|4.19.249-1|
+|MEDIUM|[CVE-2022-42328](https://nvd.nist.gov/vuln/detail/CVE-2022-42328)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-42329](https://nvd.nist.gov/vuln/detail/CVE-2022-42329)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)|kernel: net: CPU soft lockup in TC mirred egress-to-ingress action|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)|kernel: use-after-free related to leaf anon_vma double reuse|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)|kernel: Information leak in l2cap_parse_conf_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1||
@@ -2374,6 +2380,8 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.33.1-0.1||
 |LOW|[CVE-2022-38900](https://nvd.nist.gov/vuln/detail/CVE-2022-38900)|decode-uri-component vulnerable to Denial of Service (DoS)|decode-uri-component|0.2.0|0.2.1|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|bzip2|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
+|UNKNOWN|[DLA-3239-2](https://nvd.nist.gov/vuln/detail/DLA-3239-2)|git - regression update|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u6|
+|UNKNOWN|[DLA-3239-2](https://nvd.nist.gov/vuln/detail/DLA-3239-2)|git - regression update|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u6|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-1.0|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-dev|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
@@ -2383,11 +2391,10 @@
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[CVE-2022-20566](https://nvd.nist.gov/vuln/detail/CVE-2022-20566)||linux-libc-dev|4.19.235-1|4.19.260-1|
 |UNKNOWN|[CVE-2022-20572](https://nvd.nist.gov/vuln/detail/CVE-2022-20572)||linux-libc-dev|4.19.235-1|4.19.249-1|
-|UNKNOWN|[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)|Guests can trigger NIC interface reset/abort/crash via netback It is p ...|linux-libc-dev|4.19.235-1||
-|UNKNOWN|[CVE-2022-42328](https://nvd.nist.gov/vuln/detail/CVE-2022-42328)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|4.19.235-1||
-|UNKNOWN|[CVE-2022-42329](https://nvd.nist.gov/vuln/detail/CVE-2022-42329)|Guests can trigger deadlock in Linux netback driver T[his CNA informat ...|linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)||linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2022-4382](https://nvd.nist.gov/vuln/detail/CVE-2022-4382)||linux-libc-dev|4.19.235-1||
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
 ***
-Date: 2022-12-09
+Date: 2022-12-15
