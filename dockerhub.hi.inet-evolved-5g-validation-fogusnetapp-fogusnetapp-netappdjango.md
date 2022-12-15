@@ -7,8 +7,8 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 24 |
-| HIGH | 357 |
-| MEDIUM | 304 |
+| HIGH | 358 |
+| MEDIUM | 294 |
 | LOW | 595 |
 | UNKNOWN | 2 |
 
@@ -397,6 +397,7 @@
 |HIGH|[CVE-2021-31542](https://nvd.nist.gov/vuln/detail/CVE-2021-31542)|django: Potential directory-traversal via uploaded files|Django|3.1.7|2.2.21, 3.1.9, 3.2.1|
 |HIGH|[CVE-2021-33571](https://nvd.nist.gov/vuln/detail/CVE-2021-33571)|django: Possible indeterminate SSRF, RFI, and LFI attacks since validators accepted leading zeros in|Django|3.1.7|2.2.24, 3.1.12, 3.2.4|
 |HIGH|[CVE-2021-44420](https://nvd.nist.gov/vuln/detail/CVE-2021-44420)|django: potential bypass of an upstream access control based on URL paths|Django|3.1.7|2.2.25, 3.1.14, 3.2.10|
+|HIGH|[CVE-2022-29217](https://nvd.nist.gov/vuln/detail/CVE-2022-29217)|python-jwt: Key confusion through non-blocklisted public key formats|PyJWT|1.7.1|2.4.0|
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
 |HIGH|[CVE-2021-32839](https://nvd.nist.gov/vuln/detail/CVE-2021-32839)|python-sqlparse: ReDoS via regular expression in StripComments filter|sqlparse|0.4.1|0.4.2|
 |MEDIUM|[CVE-2022-3715](https://nvd.nist.gov/vuln/detail/CVE-2022-3715)|bash: a heap-buffer-overflow in valid_parameter_transform|bash|5.1-2+deb11u1||
@@ -426,7 +427,6 @@
 |MEDIUM|[CVE-2021-4219](https://nvd.nist.gov/vuln/detail/CVE-2021-4219)|imagemagick: remote DoS in MagicCore/draw.c via crafted SVG file|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3||
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|krb5-multidev|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
 |MEDIUM|[CVE-2020-36130](https://nvd.nist.gov/vuln/detail/CVE-2020-36130)|AOM v2.0.1 was discovered to contain a NULL pointer dereference via th ...|libaom0|1.0.0.errata1-3||
 |MEDIUM|[CVE-2020-36135](https://nvd.nist.gov/vuln/detail/CVE-2020-36135)|AOM v2.0.1 was discovered to contain a NULL pointer dereference via th ...|libaom0|1.0.0.errata1-3||
 |MEDIUM|[CVE-2021-3658](https://nvd.nist.gov/vuln/detail/CVE-2021-3658)|bluez: adapter incorrectly restores Discoverable state after powered down|libbluetooth-dev|5.55-3.1||
@@ -465,19 +465,10 @@
 |MEDIUM|[CVE-2022-43250](https://nvd.nist.gov/vuln/detail/CVE-2022-43250)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.8-1||
 |MEDIUM|[CVE-2022-43252](https://nvd.nist.gov/vuln/detail/CVE-2022-43252)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.8-1||
 |MEDIUM|[CVE-2022-43253](https://nvd.nist.gov/vuln/detail/CVE-2022-43253)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.8-1||
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libgssapi-krb5-2|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libgssrpc4|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
 |MEDIUM|[CVE-2022-33068](https://nvd.nist.gov/vuln/detail/CVE-2022-33068)|harfbuzz: integer overflow in the component hb-ot-shape-fallback.cc|libharfbuzz0b|2.7.4-1||
 |MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg-dev|1:2.0.6-4||
 |MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo|1:2.0.6-4||
 |MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo-dev|1:2.0.6-4||
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libk5crypto3|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libkadm5clnt-mit12|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libkadm5srv-mit12|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libkdb5-10|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libkrb5-3|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libkrb5-dev|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
-|MEDIUM|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libkrb5support0|1.18.3-6+deb11u2|1.18.3-6+deb11u3|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.3||
@@ -797,8 +788,8 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3||
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|imagemagick-6.q16|8:6.9.11.60+dfsg-1.3||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|krb5-multidev|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|krb5-multidev|1.18.3-6+deb11u2||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|krb5-multidev|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|krb5-multidev|1.18.3-6+deb11u3||
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|libapt-pkg6.0|2.2.4||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|libbinutils|2.35.2-2||
 |LOW|[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)|binutils: Uncontrolled Resource Consumption in remember_Ktype in cplus-dem.c|libbinutils|2.35.2-2||
@@ -938,26 +929,26 @@
 |LOW|[CVE-2012-0039](https://nvd.nist.gov/vuln/detail/CVE-2012-0039)|glib2: hash table collisions CPU usage DoS|libglib2.0-dev|2.66.8-1||
 |LOW|[CVE-2012-0039](https://nvd.nist.gov/vuln/detail/CVE-2012-0039)|glib2: hash table collisions CPU usage DoS|libglib2.0-dev-bin|2.66.8-1||
 |LOW|[CVE-2011-3389](https://nvd.nist.gov/vuln/detail/CVE-2011-3389)|HTTPS: block-wise chosen-plaintext attack against SSL/TLS (BEAST)|libgnutls30|3.7.1-5+deb11u2||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libgssapi-krb5-2|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libgssapi-krb5-2|1.18.3-6+deb11u2||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libgssrpc4|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libgssrpc4|1.18.3-6+deb11u2||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libgssapi-krb5-2|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libgssapi-krb5-2|1.18.3-6+deb11u3||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libgssrpc4|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libgssrpc4|1.18.3-6+deb11u3||
 |LOW|[CVE-2017-9937](https://nvd.nist.gov/vuln/detail/CVE-2017-9937)|libtiff: memory malloc failure in tif_jbig.c could cause DOS.|libjbig-dev|2.1-3.1||
 |LOW|[CVE-2017-9937](https://nvd.nist.gov/vuln/detail/CVE-2017-9937)|libtiff: memory malloc failure in tif_jbig.c could cause DOS.|libjbig0|2.1-3.1||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libk5crypto3|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libk5crypto3|1.18.3-6+deb11u2||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkadm5clnt-mit12|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkadm5clnt-mit12|1.18.3-6+deb11u2||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkadm5srv-mit12|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkadm5srv-mit12|1.18.3-6+deb11u2||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkdb5-10|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkdb5-10|1.18.3-6+deb11u2||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkrb5-3|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkrb5-3|1.18.3-6+deb11u2||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkrb5-dev|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkrb5-dev|1.18.3-6+deb11u2||
-|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkrb5support0|1.18.3-6+deb11u2||
-|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkrb5support0|1.18.3-6+deb11u2||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libk5crypto3|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libk5crypto3|1.18.3-6+deb11u3||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkadm5clnt-mit12|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkadm5clnt-mit12|1.18.3-6+deb11u3||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkadm5srv-mit12|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkadm5srv-mit12|1.18.3-6+deb11u3||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkdb5-10|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkdb5-10|1.18.3-6+deb11u3||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkrb5-3|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkrb5-3|1.18.3-6+deb11u3||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkrb5-dev|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkrb5-dev|1.18.3-6+deb11u3||
+|LOW|[CVE-2004-0971](https://nvd.nist.gov/vuln/detail/CVE-2004-0971)|security flaw|libkrb5support0|1.18.3-6+deb11u3||
+|LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libkrb5support0|1.18.3-6+deb11u3||
 |LOW|[CVE-2015-3276](https://nvd.nist.gov/vuln/detail/CVE-2015-3276)|openldap: incorrect multi-keyword mode cipherstring parsing|libldap-2.4-2|2.4.57+dfsg-3+deb11u1||
 |LOW|[CVE-2017-14159](https://nvd.nist.gov/vuln/detail/CVE-2017-14159)|openldap: Privilege escalation via PID file manipulation|libldap-2.4-2|2.4.57+dfsg-3+deb11u1||
 |LOW|[CVE-2017-17740](https://nvd.nist.gov/vuln/detail/CVE-2017-17740)|openldap: contrib/slapd-modules/nops/nops.c attempts to free stack buffer allowing remote attackers |libldap-2.4-2|2.4.57+dfsg-3+deb11u1||
