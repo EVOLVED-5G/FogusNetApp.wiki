@@ -26,4 +26,4 @@
 |MEDIUM|[CVE-2021-32052](https://nvd.nist.gov/vuln/detail/CVE-2021-32052)|django: header injection possibility since URLValidator accepted newlines in input on Python 3.9.5+|Django|3.1.7|2.2.22, 3.1.10, 3.2.2|
 |MEDIUM|[CVE-2021-33203](https://nvd.nist.gov/vuln/detail/CVE-2021-33203)|django: Potential directory traversal via ``admindocs``|Django|3.1.7|2.2.24, 3.1.12, 3.2.4|
 ***
-Date: 2022-12-15
+Date: 2023-03-10
