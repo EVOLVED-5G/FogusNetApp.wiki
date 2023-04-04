@@ -6,10 +6,10 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 51 |
-| HIGH | 99 |
-| MEDIUM | 57 |
-| LOW | 197 |
+| CRITICAL | 49 |
+| HIGH | 104 |
+| MEDIUM | 59 |
+| LOW | 201 |
 
 ***
 
@@ -46,7 +46,6 @@
 |CRITICAL|[CVE-2020-35527](https://nvd.nist.gov/vuln/detail/CVE-2020-35527)|sqlite: Out of bounds access during table rename|libsqlite3-0|3.16.2-5+deb9u3||
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.0l-1~deb9u6||
 |CRITICAL|[CVE-2022-2274](https://nvd.nist.gov/vuln/detail/CVE-2022-2274)|openssl: AVX-512-specific heap buffer overflow|libssl1.1|1.1.0l-1~deb9u6||
-|CRITICAL|[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)|openssl: read buffer overflow in X.509 certificate verification|libssl1.1|1.1.0l-1~deb9u6||
 |CRITICAL|[CVE-2022-2526](https://nvd.nist.gov/vuln/detail/CVE-2022-2526)|systemd-resolved: use-after-free when dealing with DnsStream in resolved-dns-stream.c|libsystemd0|232-25+deb9u13||
 |CRITICAL|[CVE-2021-46848](https://nvd.nist.gov/vuln/detail/CVE-2021-46848)|libtasn1: Out-of-bound access in ETYPE_OK|libtasn1-6|4.10-1.1+deb9u1||
 |CRITICAL|[CVE-2022-2526](https://nvd.nist.gov/vuln/detail/CVE-2022-2526)|systemd-resolved: use-after-free when dealing with DnsStream in resolved-dns-stream.c|libudev1|232-25+deb9u13||
@@ -66,7 +65,6 @@
 |CRITICAL|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|glibc: Stack-based buffer overflow in sunrpc clnt_create via a long pathname|multiarch-support|2.24-11+deb9u4||
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.0l-1~deb9u6||
 |CRITICAL|[CVE-2022-2274](https://nvd.nist.gov/vuln/detail/CVE-2022-2274)|openssl: AVX-512-specific heap buffer overflow|openssl|1.1.0l-1~deb9u6||
-|CRITICAL|[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)|openssl: read buffer overflow in X.509 certificate verification|openssl|1.1.0l-1~deb9u6||
 |CRITICAL|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|zlib: heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header ext|zlib1g|1:1.2.8.dfsg-5+deb9u1||
 |HIGH|[CVE-2022-3715](https://nvd.nist.gov/vuln/detail/CVE-2022-3715)|bash: a heap-buffer-overflow in valid_parameter_transform|bash|4.4-5||
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|bsdutils|2.29.2-1+deb9u1||
@@ -124,14 +122,17 @@
 |HIGH|[CVE-2023-0217](https://nvd.nist.gov/vuln/detail/CVE-2023-0217)|openssl: NULL dereference validating DSA public key|libssl1.1|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|openssl: X.400 address type confusion in X.509 GeneralName|libssl1.1|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0401](https://nvd.nist.gov/vuln/detail/CVE-2023-0401)|openssl: NULL dereference during PKCS7 data verification|libssl1.1|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|openssl: Denial of service by excessive resource usage in verifying X509 policy constraints|libssl1.1|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libstdc++6|6.3.0-18+deb9u1||
 |HIGH|[CVE-2019-3843](https://nvd.nist.gov/vuln/detail/CVE-2019-3843)|systemd: services with DynamicUser can create SUID/SGID binaries|libsystemd0|232-25+deb9u13||
 |HIGH|[CVE-2019-3844](https://nvd.nist.gov/vuln/detail/CVE-2019-3844)|systemd: services with DynamicUser can get new privileges and create SGID binaries|libsystemd0|232-25+deb9u13||
 |HIGH|[CVE-2020-1712](https://nvd.nist.gov/vuln/detail/CVE-2020-1712)|systemd: use-after-free when asynchronous polkit queries are performed|libsystemd0|232-25+deb9u13|232-25+deb9u14|
+|HIGH|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libsystemd0|232-25+deb9u13||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libtinfo5|6.0+20161126-1+deb9u2||
 |HIGH|[CVE-2019-3843](https://nvd.nist.gov/vuln/detail/CVE-2019-3843)|systemd: services with DynamicUser can create SUID/SGID binaries|libudev1|232-25+deb9u13||
 |HIGH|[CVE-2019-3844](https://nvd.nist.gov/vuln/detail/CVE-2019-3844)|systemd: services with DynamicUser can get new privileges and create SGID binaries|libudev1|232-25+deb9u13||
 |HIGH|[CVE-2020-1712](https://nvd.nist.gov/vuln/detail/CVE-2020-1712)|systemd: use-after-free when asynchronous polkit queries are performed|libudev1|232-25+deb9u13|232-25+deb9u14|
+|HIGH|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libudev1|232-25+deb9u13||
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|libuuid1|2.29.2-1+deb9u1||
 |HIGH|[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)|libxml2: integer overflows with XML_PARSE_HUGE|libxml2|2.9.4+dfsg1-2.2+deb9u7||
 |HIGH|[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)|libxml2: dict corruption caused by entity reference cycles|libxml2|2.9.4+dfsg1-2.2+deb9u7||
@@ -162,11 +163,13 @@
 |HIGH|[CVE-2023-0217](https://nvd.nist.gov/vuln/detail/CVE-2023-0217)|openssl: NULL dereference validating DSA public key|openssl|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|openssl: X.400 address type confusion in X.509 GeneralName|openssl|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0401](https://nvd.nist.gov/vuln/detail/CVE-2023-0401)|openssl: NULL dereference during PKCS7 data verification|openssl|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|openssl: Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl|5.24.1-3+deb9u7||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-base|5.24.1-3+deb9u7||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-modules-5.24|5.24.1-3+deb9u7||
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|util-linux|2.29.2-1+deb9u1||
 |HIGH|[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)|runc: incorrect handling of inheritable capabilities|github.com/opencontainers/runc|v1.0.1|v1.1.2|
+|HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|runc: volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.0.1||
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|dirmngr|2.1.18-8~deb9u4||
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg|2.1.18-8~deb9u4||
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-agent|2.1.18-8~deb9u4||
@@ -196,18 +199,18 @@
 |MEDIUM|[CVE-2020-13631](https://nvd.nist.gov/vuln/detail/CVE-2020-13631)|sqlite: Virtual table can be renamed into the name of one of its shadow tables|libsqlite3-0|3.16.2-5+deb9u3||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)|openssl: read buffer overflow in X.509 certificate verification|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-45873](https://nvd.nist.gov/vuln/detail/CVE-2022-45873)|systemd: deadlock in systemd-coredump via a crash with a long backtrace|libsystemd0|232-25+deb9u13||
-|MEDIUM|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2022-45873](https://nvd.nist.gov/vuln/detail/CVE-2022-45873)|systemd: deadlock in systemd-coredump via a crash with a long backtrace|libudev1|232-25+deb9u13||
-|MEDIUM|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2|2.9.4+dfsg1-2.2+deb9u7||
+|MEDIUM|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|zstd: buffer overrun in util.c|libzstd1|1.1.2-1+deb9u1||
 |MEDIUM|[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)|glibc: getaddrinfo should reject IP addresses with trailing characters|locales|2.24-11+deb9u4||
 |MEDIUM|[CVE-2017-12132](https://nvd.nist.gov/vuln/detail/CVE-2017-12132)|glibc: Fragmentation attacks possible when EDNS0 is enabled|locales|2.24-11+deb9u4||
 |MEDIUM|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|locales|2.24-11+deb9u4||
@@ -220,7 +223,9 @@
 |MEDIUM|[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)|glibc: iconv when processing invalid multi-byte input sequences fails to advance the input state, wh|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)|openssl: read buffer overflow in X.509 certificate verification|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|zstd: buffer overrun in util.c|zstd|1.1.2-1+deb9u1||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|1.1.0|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|golang: syscall: faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210817142637-7d9622a276b7|0.0.0-20220412211240-33da011f77ad|
@@ -340,6 +345,8 @@
 |LOW|[CVE-2022-35737](https://nvd.nist.gov/vuln/detail/CVE-2022-35737)|sqlite: an array-bounds overflow if billions of bytes are used in a string argument to a C API|libsqlite3-0|3.16.2-5+deb9u3||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.0l-1~deb9u6||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.0l-1~deb9u6||
+|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.0l-1~deb9u6||
+|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl1.1|1.1.0l-1~deb9u6||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|232-25+deb9u13||
 |LOW|[CVE-2017-1000082](https://nvd.nist.gov/vuln/detail/CVE-2017-1000082)|systemd: fails to parse usernames that start with digits|libsystemd0|232-25+deb9u13||
 |LOW|[CVE-2017-18078](https://nvd.nist.gov/vuln/detail/CVE-2017-18078)|systemd: Unsafe handling of hard links allowing privilege escalation|libsystemd0|232-25+deb9u13||
@@ -408,6 +415,8 @@
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-bin|6.0+20161126-1+deb9u2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|openssl|1.1.0l-1~deb9u6||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|openssl|1.1.0l-1~deb9u6||
+|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.0l-1~deb9u6||
+|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|openssl|1.1.0l-1~deb9u6||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|passwd|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|passwd|1:4.4-4.1+deb9u1||
@@ -422,4 +431,4 @@
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
 ***
-Date: 2023-03-09
+Date: 2023-04-04

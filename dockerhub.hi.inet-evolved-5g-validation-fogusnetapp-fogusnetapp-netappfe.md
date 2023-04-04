@@ -6,11 +6,11 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 51 |
-| HIGH | 545 |
-| MEDIUM | 682 |
-| LOW | 1235 |
-| UNKNOWN | 30 |
+| CRITICAL | 48 |
+| HIGH | 556 |
+| MEDIUM | 712 |
+| LOW | 1238 |
+| UNKNOWN | 33 |
 
 ***
 
@@ -18,7 +18,6 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
-|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|curl|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
 |CRITICAL|[CVE-2022-23521](https://nvd.nist.gov/vuln/detail/CVE-2022-23521)|git: gitattributes parsing integer overflow|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u7|
 |CRITICAL|[CVE-2022-41903](https://nvd.nist.gov/vuln/detail/CVE-2022-41903)|git: Heap overflow in `git archive`, `git log --format` leading to RCE|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u7|
 |CRITICAL|[CVE-2022-23521](https://nvd.nist.gov/vuln/detail/CVE-2022-23521)|git: gitattributes parsing integer overflow|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u7|
@@ -41,16 +40,14 @@
 |CRITICAL|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|glibc: Stack-based buffer overflow in svcunix_create via long pathnames|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|glibc: Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
-|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
-|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl4-openssl-dev|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28+dfsg1-0.5||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3-dev|5.3.28+dfsg1-0.5||
 |CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer overflow in sfnt_init_face|libfreetype6|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
 |CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer overflow in sfnt_init_face|libfreetype6-dev|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
 |CRITICAL|[CVE-2022-3515](https://nvd.nist.gov/vuln/detail/CVE-2022-3515)|libksba: integer overflow may lead to remote code execution|libksba8|1.3.5-2|1.3.5-2+deb10u1|
 |CRITICAL|[CVE-2022-47629](https://nvd.nist.gov/vuln/detail/CVE-2022-47629)|libksba: integer overflow to code execution|libksba8|1.3.5-2|1.3.5-2+deb10u2|
-|CRITICAL|[CVE-2022-1586](https://nvd.nist.gov/vuln/detail/CVE-2022-1586)|pcre2: Out-of-bounds read in compile_xclass_matchingpath in pcre2_jit_compile.c|libpcre2-8-0|10.32-5||
-|CRITICAL|[CVE-2022-1587](https://nvd.nist.gov/vuln/detail/CVE-2022-1587)|pcre2: Out-of-bounds read in get_recurse_data_length in pcre2_jit_compile.c|libpcre2-8-0|10.32-5||
+|CRITICAL|[CVE-2022-1586](https://nvd.nist.gov/vuln/detail/CVE-2022-1586)|pcre2: Out-of-bounds read in compile_xclass_matchingpath in pcre2_jit_compile.c|libpcre2-8-0|10.32-5|10.32-5+deb10u1|
+|CRITICAL|[CVE-2022-1587](https://nvd.nist.gov/vuln/detail/CVE-2022-1587)|pcre2: Out-of-bounds read in get_recurse_data_length in pcre2_jit_compile.c|libpcre2-8-0|10.32-5|10.32-5+deb10u1|
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|libpython2.7-minimal|2.7.16-2+deb10u1||
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|libpython2.7-stdlib|2.7.16-2+deb10u1||
 |CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|libpython3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
@@ -73,7 +70,6 @@
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|comerr-dev|1.44.5-1+deb10u3||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|cpp-8|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|cpp-8|8.3.0-6||
-|HIGH|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|curl: HTTP multi-header compression denial of service|curl|7.64.0-4+deb10u3|7.64.0-4+deb10u5|
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|e2fsprogs|1.44.5-1+deb10u3||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|g++-8|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|g++-8|8.3.0-6||
@@ -93,10 +89,10 @@
 |HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|git: Bypass of safe.directory protections|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |HIGH|[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)|git: git shell function that splits command arguments can lead to arbitrary heap writes.|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |HIGH|[CVE-2023-23946](https://nvd.nist.gov/vuln/detail/CVE-2023-23946)|git: git apply: a path outside the working tree can be overwritten with crafted input|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u8|
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -105,10 +101,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -117,10 +113,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -162,11 +158,13 @@
 |HIGH|[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)|curl: CERTINFO never-ending busy-loop|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |HIGH|[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)|curl: TLS and SSH connection too eager reuse|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |HIGH|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|curl: HTTP multi-header compression denial of service|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u5|
-|HIGH|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|curl: HTTP multi-header compression denial of service|libcurl4|7.64.0-4+deb10u3|7.64.0-4+deb10u5|
-|HIGH|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|curl: HTTP multi-header compression denial of service|libcurl4-openssl-dev|7.64.0-4+deb10u3|7.64.0-4+deb10u5|
 |HIGH|[CVE-2020-21598](https://nvd.nist.gov/vuln/detail/CVE-2020-21598)|libde265 v1.0.4 contains a heap buffer overflow in the ff_hevc_put_unw ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
 |HIGH|[CVE-2021-36409](https://nvd.nist.gov/vuln/detail/CVE-2021-36409)|There is an Assertion `scaling_list_pred_matrix_id_delta==1' failed at ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
 |HIGH|[CVE-2022-47655](https://nvd.nist.gov/vuln/detail/CVE-2022-47655)|Libde265 1.0.9 is vulnerable to Buffer Overflow in function void put_q ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
+|HIGH|[CVE-2022-47664](https://nvd.nist.gov/vuln/detail/CVE-2022-47664)|Libde265 1.0.9 is vulnerable to Buffer Overflow in ff_hevc_put_hevc_qp ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|HIGH|[CVE-2022-47665](https://nvd.nist.gov/vuln/detail/CVE-2022-47665)|Libde265 1.0.9 has a heap buffer overflow vulnerability in de265_image ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|HIGH|[CVE-2023-25221](https://nvd.nist.gov/vuln/detail/CVE-2023-25221)|Libde265 v1.0.10 was discovered to contain a heap-buffer-overflow vuln ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|HIGH|[CVE-2023-27103](https://nvd.nist.gov/vuln/detail/CVE-2023-27103)|Libde265 v1.0.11 was discovered to contain a heap buffer overflow via  ...|libde265-0|1.0.3-1||
 |HIGH|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|expat: a use-after-free in the doContent function in xmlparse.c|libexpat1|2.2.6-2+deb10u4|2.2.6-2+deb10u5|
 |HIGH|[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)|expat: use-after free caused by overeager destruction of a shared DTD in XML_ExternalEntityParserCre|libexpat1|2.2.6-2+deb10u4|2.2.6-2+deb10u6|
 |HIGH|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|expat: a use-after-free in the doContent function in xmlparse.c|libexpat1-dev|2.2.6-2+deb10u4|2.2.6-2+deb10u5|
@@ -219,10 +217,10 @@
 |HIGH|[CVE-2022-42898](https://nvd.nist.gov/vuln/detail/CVE-2022-42898)|krb5: integer overflow vulnerabilities in PAC parsing|libkrb5support0|1.17-3+deb10u3|1.17-3+deb10u5|
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|liblsan0|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|liblsan0|8.3.0-6||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -231,10 +229,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -243,10 +241,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -255,10 +253,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -267,10 +265,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -279,10 +277,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -291,10 +289,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -303,10 +301,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -315,10 +313,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -327,10 +325,10 @@
 |HIGH|[CVE-2022-32545](https://nvd.nist.gov/vuln/detail/CVE-2022-32545)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/psd.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32546](https://nvd.nist.gov/vuln/detail/CVE-2022-32546)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/pcl.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2022-32547](https://nvd.nist.gov/vuln/detail/CVE-2022-32547)|ImageMagick: load of misaligned address at MagickCore/property.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-19667](https://nvd.nist.gov/vuln/detail/CVE-2020-19667)|ImageMagick: Stack buffer overflow in XPM coder could result in a crash|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2020-27752](https://nvd.nist.gov/vuln/detail/CVE-2020-27752)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|HIGH|[CVE-2020-27766](https://nvd.nist.gov/vuln/detail/CVE-2020-27766)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|HIGH|[CVE-2020-29599](https://nvd.nist.gov/vuln/detail/CVE-2020-29599)|ImageMagick: Shell injection via PDF password could result in arbitrary code execution|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -425,7 +423,7 @@
 |HIGH|[CVE-2021-20299](https://nvd.nist.gov/vuln/detail/CVE-2021-20299)|OpenEXR: Null-dereference READ in Imf_2_5::Header::operator|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7|2.3.0-2+deb10u2||
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7-dev|2.3.0-2+deb10u2||
-|HIGH|[CVE-2019-20454](https://nvd.nist.gov/vuln/detail/CVE-2019-20454)|pcre: Out of bounds read in JIT mode when \X is used in non-UTF mode|libpcre2-8-0|10.32-5||
+|HIGH|[CVE-2019-20454](https://nvd.nist.gov/vuln/detail/CVE-2019-20454)|pcre: Out of bounds read in JIT mode when \X is used in non-UTF mode|libpcre2-8-0|10.32-5|10.32-5+deb10u1|
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|libperl5.28|5.28.1-6+deb10u1||
 |HIGH|[CVE-2022-44638](https://nvd.nist.gov/vuln/detail/CVE-2022-44638)|pixman: Integer overflow in pixman_sample_floor_y leading to heap out-of-bounds write|libpixman-1-0|0.36.0-1|0.36.0-1+deb10u1|
 |HIGH|[CVE-2022-44638](https://nvd.nist.gov/vuln/detail/CVE-2022-44638)|pixman: Integer overflow in pixman_sample_floor_y leading to heap out-of-bounds write|libpixman-1-dev|0.36.0-1|0.36.0-1+deb10u1|
@@ -456,15 +454,18 @@
 |HIGH|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|openssl: double free after calling PEM_read_bio_ex|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|openssl: use-after-free following BIO_new_NDEF|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|openssl: X.400 address type confusion in X.509 GeneralName|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
+|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|openssl: Denial of service by excessive resource usage in verifying X509 policy constraints|libssl-dev|1.1.1n-0+deb10u2||
 |HIGH|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|openssl: double free after calling PEM_read_bio_ex|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|openssl: use-after-free following BIO_new_NDEF|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|openssl: X.400 address type confusion in X.509 GeneralName|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
+|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|openssl: Denial of service by excessive resource usage in verifying X509 policy constraints|libssl1.1|1.1.1n-0+deb10u2||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libstdc++-8-dev|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libstdc++-8-dev|8.3.0-6||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libstdc++6|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libstdc++6|8.3.0-6||
 |HIGH|[CVE-2019-3843](https://nvd.nist.gov/vuln/detail/CVE-2019-3843)|systemd: services with DynamicUser can create SUID/SGID binaries|libsystemd0|241-7~deb10u8||
 |HIGH|[CVE-2019-3844](https://nvd.nist.gov/vuln/detail/CVE-2019-3844)|systemd: services with DynamicUser can get new privileges and create SGID binaries|libsystemd0|241-7~deb10u8||
+|HIGH|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libsystemd0|241-7~deb10u8|241-7~deb10u9|
 |HIGH|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |HIGH|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |HIGH|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
@@ -475,7 +476,8 @@
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libubsan1|8.3.0-6||
 |HIGH|[CVE-2019-3843](https://nvd.nist.gov/vuln/detail/CVE-2019-3843)|systemd: services with DynamicUser can create SUID/SGID binaries|libudev1|241-7~deb10u8||
 |HIGH|[CVE-2019-3844](https://nvd.nist.gov/vuln/detail/CVE-2019-3844)|systemd: services with DynamicUser can get new privileges and create SGID binaries|libudev1|241-7~deb10u8||
-|HIGH|[CVE-2022-3204](https://nvd.nist.gov/vuln/detail/CVE-2022-3204)|unbound: NRDelegation attack leads to uncontrolled resource consumption (Non-Responsive Delegation A|libunbound8|1.9.0-2+deb10u2||
+|HIGH|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libudev1|241-7~deb10u8|241-7~deb10u9|
+|HIGH|[CVE-2022-3204](https://nvd.nist.gov/vuln/detail/CVE-2022-3204)|unbound: NRDelegation attack leads to uncontrolled resource consumption (Non-Responsive Delegation A|libunbound8|1.9.0-2+deb10u2|1.9.0-2+deb10u3|
 |HIGH|[CVE-2017-16932](https://nvd.nist.gov/vuln/detail/CVE-2017-16932)|libxml2: Infinite recursion in parameter entities|libxml2|2.9.4+dfsg1-7+deb10u4||
 |HIGH|[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)|libxml2: integer overflows with XML_PARSE_HUGE|libxml2|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
 |HIGH|[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)|libxml2: dict corruption caused by entity reference cycles|libxml2|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
@@ -539,28 +541,37 @@
 |HIGH|[CVE-2022-3649](https://nvd.nist.gov/vuln/detail/CVE-2022-3649)|kernel: nilfs2: use-after-free in nilfs_new_inode of fs/nilfs2/inode.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |HIGH|[CVE-2022-36946](https://nvd.nist.gov/vuln/detail/CVE-2022-36946)|kernel: DoS in nfqnl_mangle in net/netfilter/nfnetlink_queue.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)|Kernel: TLB flush operations are mishandled in certain KVM_VCPU_PREEMPTED leading to guest malfuncti|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-4095](https://nvd.nist.gov/vuln/detail/CVE-2022-4095)|kernel: Use-after-Free/Double-Free bug in read_bbreg_hdl in drivers/staging/rtl8712/rtl8712_cmd.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-41858](https://nvd.nist.gov/vuln/detail/CVE-2022-41858)|kernel: null-ptr-deref vulnerabilities in sl_tx_timeout in drivers/net/slip|linux-libc-dev|4.19.235-1|4.19.249-1|
 |HIGH|[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)|kernel: use-after-free in l2cap_connect and l2cap_le_connect_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |HIGH|[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)|kernel: stack overflow in do_proc_dointvec and proc_skip_spaces|linux-libc-dev|4.19.235-1|4.19.269-1|
 |HIGH|[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)|kernel: nfsd buffer overflow by RPC message over TCP with garbage data|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)|kernel: integer overflow in l2cap_config_req() in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-4744](https://nvd.nist.gov/vuln/detail/CVE-2022-4744)|kernel: tun: avoid double free in tun_free_netdev|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-47518](https://nvd.nist.gov/vuln/detail/CVE-2022-47518)|kernel: a heap-based buffer overflow in drivers/net/wireless/microchip/wilc1000/cfg80211.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-47519](https://nvd.nist.gov/vuln/detail/CVE-2022-47519)|kernel: an out-of-bounds write in drivers/net/wireless/microchip/wilc1000/cfg80211.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-47520](https://nvd.nist.gov/vuln/detail/CVE-2022-47520)|kernel: an out-of-bounds read in drivers/net/wireless/microchip/wilc1000/hif.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-47521](https://nvd.nist.gov/vuln/detail/CVE-2022-47521)|kernel: a heap-based buffer overflow in drivers/net/wireless/microchip/wilc1000/cfg80211.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0030](https://nvd.nist.gov/vuln/detail/CVE-2023-0030)|kernel: Use after Free in nvkm_vmm_pfn_map|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0266](https://nvd.nist.gov/vuln/detail/CVE-2023-0266)|ALSA: pcm: Move rwsem lock inside snd_ctl_elem_read to prevent UAF|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-0386](https://nvd.nist.gov/vuln/detail/CVE-2023-0386)|kernel: FUSE filesystem low-privileged user privileges escalation|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0461](https://nvd.nist.gov/vuln/detail/CVE-2023-0461)|kernel: net/ulp: use-after-free in listening ULP sockets|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-0590](https://nvd.nist.gov/vuln/detail/CVE-2023-0590)|Kernel: use-after-free due to race condition in qdisc_graft()|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-1077](https://nvd.nist.gov/vuln/detail/CVE-2023-1077)|kernel: Type confusion in pick_next_rt_entity()|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)|kernel: Heap OOB Write in rds_rm_zerocopy_callback()|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-1118](https://nvd.nist.gov/vuln/detail/CVE-2023-1118)|kernel: use-after-free in drivers/media/rc/ene_ir.c due to race condition|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-1194](https://nvd.nist.gov/vuln/detail/CVE-2023-1194)|kernel: use-after-free in parse_lease_state()|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)|Kernel:  Use After Free vulnerability in traffic control index filter (tcindex) allows Privilege Esc|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)|Kernel: a USB-accessible slab-out-of-bounds read in brcmfmac|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)|kernel: KVM: information leak in KVM_GET_DEBUGREGS ioctl on 32-bit systems|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)|Kernel: race between quota disable and quota assign ioctls in fs/btrfs/ioctl.c|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-1670](https://nvd.nist.gov/vuln/detail/CVE-2023-1670)|kernel: use after free bug in xirc2ps_detach|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-20938](https://nvd.nist.gov/vuln/detail/CVE-2023-20938)|In binder_transaction_buffer_release of binder.c, there is a possible  ...|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)|kernel: missing platform_device_put() and kfree() calls in an error path in dwc3_qcom_acpi_register_|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|In the Linux kernel before 5.17, drivers/phy/tegra/xusb.c mishandles t ...|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-23003](https://nvd.nist.gov/vuln/detail/CVE-2023-23003)|kernel: missing check for return value of hashmap__new() in the function expr__ctx_new|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)|kernel: Integer overflow in function rndis_query_oid of rndis_wlan.c|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)|In the Linux kernel before 6.1.13, there is a double free in net/mpls/ ...|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)|kernel: Double free in net/mpls/af_mpls.c|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)|Kernel: double free in hci_conn_cleanup of the bluetooth subsystem|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|kernel: a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NU|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)|mariadb: use-after-poison when complex conversion is involved in blob|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
@@ -591,6 +602,7 @@
 |HIGH|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|openssl: double free after calling PEM_read_bio_ex|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|openssl: use-after-free following BIO_new_NDEF|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|openssl: X.400 address type confusion in X.509 GeneralName|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
+|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|openssl: Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.1n-0+deb10u2||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl|5.28.1-6+deb10u1||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-base|5.28.1-6+deb10u1||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-modules-5.28|5.28.1-6+deb10u1||
@@ -609,13 +621,10 @@
 |HIGH|[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)|Python: CPU denial of service via inefficient IDNA decoder|python3.7-minimal|3.7.3-2+deb10u3||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|python: urllib.parse url blocklisting bypass|python3.7-minimal|3.7.3-2+deb10u3||
 |HIGH|[CVE-2022-25881](https://nvd.nist.gov/vuln/detail/CVE-2022-25881)|http-cache-semantics: Regular Expression Denial of Service (ReDoS) vulnerability|http-cache-semantics|4.1.0|4.1.1|
-|HIGH|[CVE-2022-25881](https://nvd.nist.gov/vuln/detail/CVE-2022-25881)|http-cache-semantics: Regular Expression Denial of Service (ReDoS) vulnerability|http-cache-semantics|4.1.0|4.1.1|
-|HIGH|[CVE-2022-25881](https://nvd.nist.gov/vuln/detail/CVE-2022-25881)|http-cache-semantics: Regular Expression Denial of Service (ReDoS) vulnerability|http-cache-semantics|4.1.0|4.1.1|
-|HIGH|[CVE-2022-46175](https://nvd.nist.gov/vuln/detail/CVE-2022-46175)|json5: Prototype Pollution in JSON5 via Parse Method|json5|2.2.1|1.0.2, 2.2.2|
 |HIGH|[CVE-2022-29244](https://nvd.nist.gov/vuln/detail/CVE-2022-29244)|nodejs: npm pack ignores root-level .gitignore and .npmignore file exclusion directives when run in |npm|8.5.5|8.11.0|
-|HIGH|[CVE-2022-25927](https://nvd.nist.gov/vuln/detail/CVE-2022-25927)|ua-parser-js: ReDoS vulnerability via the trim() function|ua-parser-js|0.7.32|1.0.33, 0.7.33|
-|MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|curl|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
-|MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|curl: Use-after-free triggered by an HTTP proxy deny response|curl|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
+|MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|curl: FTP too eager connection reuse|curl|7.64.0-4+deb10u5||
+|MEDIUM|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|curl: GSS delegation too eager connection re-use|curl|7.64.0-4+deb10u5||
+|MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|curl|7.64.0-4+deb10u5||
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|dirmngr|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2019-20446](https://nvd.nist.gov/vuln/detail/CVE-2019-20446)|librsvg: Resource exhaustion via crafted SVG file with nested patterns|gir1.2-rsvg-2.0|2.44.10-2.1|2.44.10-2.1+deb10u1|
 |MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
@@ -633,68 +642,71 @@
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpgsm|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpgv|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2019-20795](https://nvd.nist.gov/vuln/detail/CVE-2019-20795)|iproute: use-after-free in get_netnsid_from_name in ip/ipnetns.c|iproute2|4.20.0-2+deb10u1||
 |MEDIUM|[CVE-2016-10228](https://nvd.nist.gov/vuln/detail/CVE-2016-10228)|glibc: iconv program can hang when invoked with the -c option|libc-bin|2.28-10+deb10u1|2.28-10+deb10u2|
 |MEDIUM|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|libc-bin|2.28-10+deb10u1|2.28-10+deb10u2|
@@ -718,10 +730,15 @@
 |MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|curl: HTTP compression denial of service|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|curl: Use-after-free triggered by an HTTP proxy deny response|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
-|MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl4|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
-|MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|curl: Use-after-free triggered by an HTTP proxy deny response|libcurl4|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
-|MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl4-openssl-dev|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
-|MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|curl: Use-after-free triggered by an HTTP proxy deny response|libcurl4-openssl-dev|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
+|MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|curl: FTP too eager connection reuse|libcurl3-gnutls|7.64.0-4+deb10u2||
+|MEDIUM|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|curl: GSS delegation too eager connection re-use|libcurl3-gnutls|7.64.0-4+deb10u2||
+|MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|libcurl3-gnutls|7.64.0-4+deb10u2||
+|MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|curl: FTP too eager connection reuse|libcurl4|7.64.0-4+deb10u5||
+|MEDIUM|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|curl: GSS delegation too eager connection re-use|libcurl4|7.64.0-4+deb10u5||
+|MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|libcurl4|7.64.0-4+deb10u5||
+|MEDIUM|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|curl: FTP too eager connection reuse|libcurl4-openssl-dev|7.64.0-4+deb10u5||
+|MEDIUM|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|curl: GSS delegation too eager connection re-use|libcurl4-openssl-dev|7.64.0-4+deb10u5||
+|MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|libcurl4-openssl-dev|7.64.0-4+deb10u5||
 |MEDIUM|[CVE-2020-21595](https://nvd.nist.gov/vuln/detail/CVE-2020-21595)|libde265 v1.0.4 contains a heap buffer overflow in the mc_luma functio ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
 |MEDIUM|[CVE-2020-21596](https://nvd.nist.gov/vuln/detail/CVE-2020-21596)|libde265 v1.0.4 contains a global buffer overflow in the decode_CABAC_ ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
 |MEDIUM|[CVE-2020-21597](https://nvd.nist.gov/vuln/detail/CVE-2020-21597)|libde265 v1.0.4 contains a heap buffer overflow in the mc_chroma funct ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
@@ -753,6 +770,14 @@
 |MEDIUM|[CVE-2022-43250](https://nvd.nist.gov/vuln/detail/CVE-2022-43250)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
 |MEDIUM|[CVE-2022-43252](https://nvd.nist.gov/vuln/detail/CVE-2022-43252)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
 |MEDIUM|[CVE-2022-43253](https://nvd.nist.gov/vuln/detail/CVE-2022-43253)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2023-24751](https://nvd.nist.gov/vuln/detail/CVE-2023-24751)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24752](https://nvd.nist.gov/vuln/detail/CVE-2023-24752)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24754](https://nvd.nist.gov/vuln/detail/CVE-2023-24754)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24755](https://nvd.nist.gov/vuln/detail/CVE-2023-24755)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24756](https://nvd.nist.gov/vuln/detail/CVE-2023-24756)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24757](https://nvd.nist.gov/vuln/detail/CVE-2023-24757)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24758](https://nvd.nist.gov/vuln/detail/CVE-2023-24758)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-27102](https://nvd.nist.gov/vuln/detail/CVE-2023-27102)|Libde265 v1.0.11 was discovered to contain a segmentation violation vi ...|libde265-0|1.0.3-1||
 |MEDIUM|[CVE-2022-25309](https://nvd.nist.gov/vuln/detail/CVE-2022-25309)|fribidi: Heap-buffer-overflow in fribidi_cap_rtl_to_unicode|libfribidi0|1.0.5-3.1+deb10u1|1.0.5-3.1+deb10u2|
 |MEDIUM|[CVE-2022-25310](https://nvd.nist.gov/vuln/detail/CVE-2022-25310)|fribidi: SEGV in fribidi_remove_bidi_marks|libfribidi0|1.0.5-3.1+deb10u1|1.0.5-3.1+deb10u2|
 |MEDIUM|[CVE-2019-13627](https://nvd.nist.gov/vuln/detail/CVE-2019-13627)|libgcrypt: ECDSA timing attack allowing private key leak|libgcrypt20|1.8.4-5+deb10u1||
@@ -769,215 +794,225 @@
 |MEDIUM|[CVE-2020-35538](https://nvd.nist.gov/vuln/detail/CVE-2020-35538)|libjpeg-turbo: Null pointer dereference in jcopy_sample_rows() function|libjpeg62-turbo-dev|1:1.5.2-2+deb10u1||
 |MEDIUM|[CVE-2021-46822](https://nvd.nist.gov/vuln/detail/CVE-2021-46822)|libjpeg-turbo: heap buffer overflow in get_word_rgb_row() in rdppm.c|libjpeg62-turbo-dev|1:1.5.2-2+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-25676](https://nvd.nist.gov/vuln/detail/CVE-2020-25676)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27750](https://nvd.nist.gov/vuln/detail/CVE-2020-27750)|ImageMagick: division by zero in MagickCore/colorspace-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27756](https://nvd.nist.gov/vuln/detail/CVE-2020-27756)|ImageMagick: division by zero at MagickCore/geometry.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27760](https://nvd.nist.gov/vuln/detail/CVE-2020-27760)|ImageMagick: division by zero at MagickCore/enhance.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27762](https://nvd.nist.gov/vuln/detail/CVE-2020-27762)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/hdr.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2020-27770](https://nvd.nist.gov/vuln/detail/CVE-2020-27770)|ImageMagick: unsigned offset overflowed at MagickCore/string.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20176](https://nvd.nist.gov/vuln/detail/CVE-2021-20176)|ImageMagick: processing crafted file leads to division by zero|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-20224](https://nvd.nist.gov/vuln/detail/CVE-2021-20224)|ImageMagick: integer overflow in ExportIndexQuantum() in MagickCore/quantum-export.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20245](https://nvd.nist.gov/vuln/detail/CVE-2021-20245)|ImageMagick: Division by zero in WriteAnimatedWEBPImage() in coders/webp.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2021-20246](https://nvd.nist.gov/vuln/detail/CVE-2021-20246)|ImageMagick: Division by zero in ScaleResampleFilter in MagickCore/resample.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2021-3596](https://nvd.nist.gov/vuln/detail/CVE-2021-3596)|ImageMagick: NULL pointer dereference in ReadSVGImage() in coders/svg.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2022-44267](https://nvd.nist.gov/vuln/detail/CVE-2022-44267)|ImageMagick: Denial of Service when it parses a PNG image|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2022-44268](https://nvd.nist.gov/vuln/detail/CVE-2022-44268)|ImageMagick: vulnerable to Information Disclosure when it parses a PNG image|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|mariadb: NULL pointer dereference in spider_db_mbase::print_warnings()|libmariadb-dev|1:10.3.34-0+deb10u1||
@@ -1066,7 +1101,6 @@
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|241-7~deb10u8||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|241-7~deb10u8||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|241-7~deb10u8||
-|MEDIUM|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libsystemd0|241-7~deb10u8||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)|LibTiff: DoS from Divide By Zero Error|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
@@ -1151,14 +1185,14 @@
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|241-7~deb10u8||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|241-7~deb10u8||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|241-7~deb10u8||
-|MEDIUM|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libudev1|241-7~deb10u8||
-|MEDIUM|[CVE-2020-28935](https://nvd.nist.gov/vuln/detail/CVE-2020-28935)|unbound: symbolic link traversal when writing PID file|libunbound8|1.9.0-2+deb10u2||
-|MEDIUM|[CVE-2022-30698](https://nvd.nist.gov/vuln/detail/CVE-2022-30698)|unbound: novel ghost domain attack that allows attackers to trigger continued resolvability of malic|libunbound8|1.9.0-2+deb10u2||
-|MEDIUM|[CVE-2022-30699](https://nvd.nist.gov/vuln/detail/CVE-2022-30699)|unbound: novel ghost domain attack that allows attackers to trigger continued resolvability of malic|libunbound8|1.9.0-2+deb10u2||
+|MEDIUM|[CVE-2020-28935](https://nvd.nist.gov/vuln/detail/CVE-2020-28935)|unbound: symbolic link traversal when writing PID file|libunbound8|1.9.0-2+deb10u2|1.9.0-2+deb10u3|
+|MEDIUM|[CVE-2022-30698](https://nvd.nist.gov/vuln/detail/CVE-2022-30698)|unbound: novel ghost domain attack that allows attackers to trigger continued resolvability of malic|libunbound8|1.9.0-2+deb10u2|1.9.0-2+deb10u3|
+|MEDIUM|[CVE-2022-30699](https://nvd.nist.gov/vuln/detail/CVE-2022-30699)|unbound: novel ghost domain attack that allows attackers to trigger continued resolvability of malic|libunbound8|1.9.0-2+deb10u2|1.9.0-2+deb10u3|
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2|2.9.4+dfsg1-7+deb10u4||
 |MEDIUM|[CVE-2016-9318](https://nvd.nist.gov/vuln/detail/CVE-2016-9318)|libxml2: XML External Entity vulnerability|libxml2|2.9.4+dfsg1-7+deb10u4||
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2-dev|2.9.4+dfsg1-7+deb10u4||
 |MEDIUM|[CVE-2016-9318](https://nvd.nist.gov/vuln/detail/CVE-2016-9318)|libxml2: XML External Entity vulnerability|libxml2-dev|2.9.4+dfsg1-7+deb10u4||
+|MEDIUM|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|zstd: buffer overrun in util.c|libzstd1|1.3.8+dfsg-3+deb10u2||
 |MEDIUM|[CVE-2019-15213](https://nvd.nist.gov/vuln/detail/CVE-2019-15213)|kernel: use-after-free caused by malicious USB device in drivers/media/usb/dvb-usb/dvb-usb-init.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2019-15794](https://nvd.nist.gov/vuln/detail/CVE-2019-15794)|kernel: Overlayfs in the Linux kernel and shiftfs  not restoring original value on error leading to |linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2019-16089](https://nvd.nist.gov/vuln/detail/CVE-2019-16089)|kernel: Improper return check in nbd_genl_status function in drivers/block/nbd.c|linux-libc-dev|4.19.235-1||
@@ -1166,14 +1200,13 @@
 |MEDIUM|[CVE-2020-12363](https://nvd.nist.gov/vuln/detail/CVE-2020-12363)|kernel: Improper input validation in some Intel(R) Graphics Drivers|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2020-12364](https://nvd.nist.gov/vuln/detail/CVE-2020-12364)|kernel: Null pointer dereference in some Intel(R) Graphics Drivers|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2020-14304](https://nvd.nist.gov/vuln/detail/CVE-2020-14304)|kernel: ethtool when reading eeprom of device could lead to memory leak|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2020-15802](https://nvd.nist.gov/vuln/detail/CVE-2020-15802)|hardware: BLURtooth: "Dual mode" hardware using CTKD are vulnerable to key overwrite|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2020-16120](https://nvd.nist.gov/vuln/detail/CVE-2020-16120)|kernel: incorrect unprivileged overlayfs permission checking may lead to information disclosure|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2020-26141](https://nvd.nist.gov/vuln/detail/CVE-2020-26141)|kernel: not verifying TKIP MIC of fragmented frames|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2020-26145](https://nvd.nist.gov/vuln/detail/CVE-2020-26145)|kernel: accepting plaintext broadcast fragments as full frames|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2020-26541](https://nvd.nist.gov/vuln/detail/CVE-2020-26541)|kernel: security bypass in certs/blacklist.c and certs/system_keyring.c|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2020-26555](https://nvd.nist.gov/vuln/detail/CVE-2020-26555)|kernel: Bluetooth BR/EDR PIN Pairing procedure is vulnerable to an impersonation attack|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2020-27835](https://nvd.nist.gov/vuln/detail/CVE-2020-27835)|kernel: child process is able to access parent mm through hfi dev file handle|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2020-36310](https://nvd.nist.gov/vuln/detail/CVE-2020-36310)|kernel: infinite loop in set_memory_region_test in arch/x86/kvm/svm/svm.c for certain nested page fa|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2020-36691](https://nvd.nist.gov/vuln/detail/CVE-2020-36691)|kernel: lib/nlattr.c allows attackers to cause a denial of service|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2021-33061](https://nvd.nist.gov/vuln/detail/CVE-2021-33061)|kernel: insufficient control flow management for the Intel(R) 82599 Ethernet Controllers and Adapter|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2021-33655](https://nvd.nist.gov/vuln/detail/CVE-2021-33655)|kernel: sending malicous data to kernel by ioctl FBIOPUT_VSCREENINFO may cause out of bounds write m|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2021-33656](https://nvd.nist.gov/vuln/detail/CVE-2021-33656)|kernel: when setting font with malicious data by ioctl PIO_FONT, kernel will write memory out of bou|linux-libc-dev|4.19.235-1|4.19.260-1|
@@ -1207,7 +1240,7 @@
 |MEDIUM|[CVE-2022-2318](https://nvd.nist.gov/vuln/detail/CVE-2022-2318)|Kernel: A use-after-free vulnerabilities caused by timer handler in net/rose/rose_timer.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-2380](https://nvd.nist.gov/vuln/detail/CVE-2022-2380)|kernel: vulnerability in sm712fb driver|linux-libc-dev|4.19.235-1|4.19.249-1|
 |MEDIUM|[CVE-2022-23960](https://nvd.nist.gov/vuln/detail/CVE-2022-23960)|hw: cpu: arm64: Spectre-BHB|linux-libc-dev|4.19.235-1|4.19.249-2|
-|MEDIUM|[CVE-2022-2503](https://nvd.nist.gov/vuln/detail/CVE-2022-2503)|Dm-verity is used for extending root-of-trust to root filesystems. Loa ...|linux-libc-dev|4.19.235-1|4.19.249-1|
+|MEDIUM|[CVE-2022-2503](https://nvd.nist.gov/vuln/detail/CVE-2022-2503)|kernel: LoadPin bypass via dm-verity table reload|linux-libc-dev|4.19.235-1|4.19.249-1|
 |MEDIUM|[CVE-2022-2586](https://nvd.nist.gov/vuln/detail/CVE-2022-2586)|kernel: nf_tables cross-table potential use-after-free may lead to local privilege escalation|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-26373](https://nvd.nist.gov/vuln/detail/CVE-2022-26373)|hw: cpu: Intel: Post-barrier Return Stack Buffer Predictions|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-2663](https://nvd.nist.gov/vuln/detail/CVE-2022-2663)|kernel/netfilter: nf_conntrack_irc message handling issue|linux-libc-dev|4.19.235-1|4.19.260-1|
@@ -1237,13 +1270,11 @@
 |MEDIUM|[CVE-2022-3646](https://nvd.nist.gov/vuln/detail/CVE-2022-3646)|kernel: nilfs2: memory leak in nilfs_attach_log_writer in fs/nilfs2/segment.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)|kernel: xfrm_expand_policies() in net/xfrm/xfrm_policy.c can cause a refcount to be dropped twice|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)|kernel: Double-free in split_2MB_gtt_entry when function intel_gvt_dma_map_guest_page failed|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-38096](https://nvd.nist.gov/vuln/detail/CVE-2022-38096)|kernel: vmwgfx: NULL pointer dereference in vmw_cmd_dx_define_query|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-3903](https://nvd.nist.gov/vuln/detail/CVE-2022-3903)|kernel: An invalid pipe direction in the mceusb driver cause the kernel to DOS|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)|Kernel: unmap_mapping_range() race with munmap() on VM_PFNMAP mappings leads to stale TLB entry|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-39842](https://nvd.nist.gov/vuln/detail/CVE-2022-39842)|Kernel: A type conflict of size_t versus int cause an integer overflow in pxa3xx_gcu_write|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-40307](https://nvd.nist.gov/vuln/detail/CVE-2022-40307)|kernel: use-after-free in efi_capsule_write in capsule-loader.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-40768](https://nvd.nist.gov/vuln/detail/CVE-2022-40768)|kernel: leak of sensitive information due to uninitialized data in stex_queuecommand_lck() in driver|linux-libc-dev|4.19.235-1|4.19.269-1|
-|MEDIUM|[CVE-2022-4095](https://nvd.nist.gov/vuln/detail/CVE-2022-4095)|kernel: Use-after-Free/Double-Free bug in read_bbreg_hdl in drivers/staging/rtl8712/rtl8712_cmd.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-41218](https://nvd.nist.gov/vuln/detail/CVE-2022-41218)|kernel: Report vmalloc UAF in dvb-core/dmxdev|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-4129](https://nvd.nist.gov/vuln/detail/CVE-2022-4129)|kernel: l2tp: missing lock when clearing sk_user_data can lead to NULL pointer dereference|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-41849](https://nvd.nist.gov/vuln/detail/CVE-2022-41849)|Kernel: A race between ufx_ops_open() and ufx_usb_disconnect() may result in UAF|linux-libc-dev|4.19.235-1|4.19.269-1|
@@ -1254,11 +1285,13 @@
 |MEDIUM|[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)|kernel: use-after-free related to leaf anon_vma double reuse|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)|kernel: Information leak in l2cap_parse_conf_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-43750](https://nvd.nist.gov/vuln/detail/CVE-2022-43750)|kernel: memory corruption in usbmon driver|linux-libc-dev|4.19.235-1|4.19.269-1|
-|MEDIUM|[CVE-2022-4382](https://nvd.nist.gov/vuln/detail/CVE-2022-4382)|A use-after-free flaw caused by a race among the superblock operations ...|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-4382](https://nvd.nist.gov/vuln/detail/CVE-2022-4382)|kernel: usb: use-after-free write in put_dev|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-4543](https://nvd.nist.gov/vuln/detail/CVE-2022-4543)|kernel: KASLR Prefetch Bypass Breaks KPTI|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-4662](https://nvd.nist.gov/vuln/detail/CVE-2022-4662)|kernel: Recursive locking violation in usb-storage that can cause the kernel to deadlock|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-47929](https://nvd.nist.gov/vuln/detail/CVE-2022-47929)|Kernel: NULL pointer dereference in traffic control subsystem|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-0160](https://nvd.nist.gov/vuln/detail/CVE-2023-0160)|kernel: possibility of deadlock in libbpf function sock_hash_delete_elem|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0394](https://nvd.nist.gov/vuln/detail/CVE-2023-0394)|Kernel: Null pointer deference in rawv6_push_pending_frames|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-0590](https://nvd.nist.gov/vuln/detail/CVE-2023-0590)|Kernel: use-after-free due to race condition in qdisc_graft()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)|kernel: x86/mm: Randomize per-cpu entry area|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)|kernel: multiple issues for the Video for Linux version 2 test driver|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)|kernel: HID: check empty report_list in hid_validate_values()|linux-libc-dev|4.19.235-1||
@@ -1268,13 +1301,18 @@
 |MEDIUM|[CVE-2023-1095](https://nvd.nist.gov/vuln/detail/CVE-2023-1095)|kernel: netfilter: NULL pointer dereference in nf_tables due to zeroed list head|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)|kernel: use-after-free in smb2_is_status_io_timeout()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1249](https://nvd.nist.gov/vuln/detail/CVE-2023-1249)|kernel: missing mmap_lock in file_files_note that could possibly lead to a use after free in the cor|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-22998](https://nvd.nist.gov/vuln/detail/CVE-2023-22998)|In the Linux kernel before 6.0.3, drivers/gpu/drm/virtio/virtgpu_objec ...|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-22999](https://nvd.nist.gov/vuln/detail/CVE-2023-22999)|In the Linux kernel before 5.16.3, drivers/usb/dwc3/dwc3-qcom.c misint ...|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-23004](https://nvd.nist.gov/vuln/detail/CVE-2023-23004)|In the Linux kernel before 5.19, drivers/gpu/drm/arm/malidp_planes.c m ...|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-23006](https://nvd.nist.gov/vuln/detail/CVE-2023-23006)|In the Linux kernel before 5.15.13, drivers/net/ethernet/mellanox/mlx5 ...|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-1382](https://nvd.nist.gov/vuln/detail/CVE-2023-1382)|Kernel: denial of service in tipc_conn_close|linux-libc-dev|4.19.235-1|4.19.269-1|
+|MEDIUM|[CVE-2023-1582](https://nvd.nist.gov/vuln/detail/CVE-2023-1582)|Kernel: Soft lockup occurred during __page_mapcount|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-1637](https://nvd.nist.gov/vuln/detail/CVE-2023-1637)|kernel: save/restore speculative MSRs during S3 suspend/resume|linux-libc-dev|4.19.235-1|4.19.249-1|
+|MEDIUM|[CVE-2023-22998](https://nvd.nist.gov/vuln/detail/CVE-2023-22998)|kernel: drm/virtio: improper return value check in virtio_gpu_object_shmem_init()|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-22999](https://nvd.nist.gov/vuln/detail/CVE-2023-22999)|kernel: usb: dwc3: qcom: improper return value check in dwc3_qcom_probe()|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-23004](https://nvd.nist.gov/vuln/detail/CVE-2023-23004)|kernel: incorrect check for error case in the malidp_check_pages_threshold|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-23006](https://nvd.nist.gov/vuln/detail/CVE-2023-23006)|kernel: incorrect check for error case in the mlx5_get_uars_page|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23039](https://nvd.nist.gov/vuln/detail/CVE-2023-23039)|kernel: tty: vcc: race condition leading to use-after-free in vcc_open()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)|kernel: slab-out-of-bounds read vulnerabilities in cbq_classify|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)|Kernel: denial of service in atm_tc_enqueue in net/sched/sch_atm.c due to type confusion|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)|Kernel: A denial of service issue in  az6027 driver in drivers/media/usb/dev-usb/az6027.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|mariadb: NULL pointer dereference in spider_db_mbase::print_warnings()|mariadb-common|1:10.3.34-0+deb10u1||
@@ -1362,8 +1400,6 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils|2.31.1-16||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |binutils|2.31.1-16||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils|2.31.1-16||
-|LOW|[CVE-2023-22608](https://nvd.nist.gov/vuln/detail/CVE-2023-22608)|binutils: objdump SEGV in concat_filename() at dwarf2.c:2060|binutils|2.31.1-16||
-|LOW|[CVE-2023-25587](https://nvd.nist.gov/vuln/detail/CVE-2023-25587)|binutils: NULL pointer segmentation fault when accessing field `the_bfd` in function `compare_symbol|binutils|2.31.1-16||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-common|2.31.1-16||
 |LOW|[CVE-2018-1000876](https://nvd.nist.gov/vuln/detail/CVE-2018-1000876)|binutils: integer overflow leads to heap-based buffer overflow in objdump|binutils-common|2.31.1-16||
 |LOW|[CVE-2018-12697](https://nvd.nist.gov/vuln/detail/CVE-2018-12697)|binutils: NULL pointer dereference in work_stuff_copy_to_from in cplus-dem.c.|binutils-common|2.31.1-16||
@@ -1428,8 +1464,6 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-common|2.31.1-16||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |binutils-common|2.31.1-16||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils-common|2.31.1-16||
-|LOW|[CVE-2023-22608](https://nvd.nist.gov/vuln/detail/CVE-2023-22608)|binutils: objdump SEGV in concat_filename() at dwarf2.c:2060|binutils-common|2.31.1-16||
-|LOW|[CVE-2023-25587](https://nvd.nist.gov/vuln/detail/CVE-2023-25587)|binutils: NULL pointer segmentation fault when accessing field `the_bfd` in function `compare_symbol|binutils-common|2.31.1-16||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2018-1000876](https://nvd.nist.gov/vuln/detail/CVE-2018-1000876)|binutils: integer overflow leads to heap-based buffer overflow in objdump|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2018-12697](https://nvd.nist.gov/vuln/detail/CVE-2018-12697)|binutils: NULL pointer dereference in work_stuff_copy_to_from in cplus-dem.c.|binutils-x86-64-linux-gnu|2.31.1-16||
@@ -1494,15 +1528,14 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils-x86-64-linux-gnu|2.31.1-16||
-|LOW|[CVE-2023-22608](https://nvd.nist.gov/vuln/detail/CVE-2023-22608)|binutils: objdump SEGV in concat_filename() at dwarf2.c:2060|binutils-x86-64-linux-gnu|2.31.1-16||
-|LOW|[CVE-2023-25587](https://nvd.nist.gov/vuln/detail/CVE-2023-25587)|binutils: NULL pointer segmentation fault when accessing field `the_bfd` in function `compare_symbol|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|bsdutils|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|bsdutils|2.33.1-0.1||
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.30-3||
 |LOW|[CVE-2017-18018](https://nvd.nist.gov/vuln/detail/CVE-2017-18018)|coreutils: race condition vulnerability in chown and chgrp|coreutils|8.30-3||
-|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|curl|7.64.0-4+deb10u3||
-|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|curl|7.64.0-4+deb10u3||
-|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|curl: Incorrect handling of control code characters in cookies|curl|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
+|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|curl|7.64.0-4+deb10u5||
+|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|curl|7.64.0-4+deb10u5||
+|LOW|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|curl: TELNET option IAC injection|curl|7.64.0-4+deb10u5||
+|LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|curl|7.64.0-4+deb10u5||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|dirmngr|2.2.12-1+deb10u1||
 |LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|dirmngr|2.2.12-1+deb10u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|fdisk|2.33.1-0.1||
@@ -1540,31 +1573,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -1575,31 +1608,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -1610,31 +1643,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|krb5-multidev|1.17-3+deb10u3||
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|libapt-pkg5.0|1.8.2.3||
@@ -1702,8 +1735,6 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|libbinutils|2.31.1-16||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |libbinutils|2.31.1-16||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|libbinutils|2.31.1-16||
-|LOW|[CVE-2023-22608](https://nvd.nist.gov/vuln/detail/CVE-2023-22608)|binutils: objdump SEGV in concat_filename() at dwarf2.c:2060|libbinutils|2.31.1-16||
-|LOW|[CVE-2023-25587](https://nvd.nist.gov/vuln/detail/CVE-2023-25587)|binutils: NULL pointer segmentation fault when accessing field `the_bfd` in function `compare_symbol|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libblkid-dev|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid-dev|2.33.1-0.1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libblkid1|2.33.1-0.1||
@@ -1768,12 +1799,16 @@
 |LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl3-gnutls|7.64.0-4+deb10u2||
 |LOW|[CVE-2021-22924](https://nvd.nist.gov/vuln/detail/CVE-2021-22924)|curl: Bad connection reuse due to flawed path name checks|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|curl: Incorrect handling of control code characters in cookies|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
-|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl4|7.64.0-4+deb10u3||
-|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl4|7.64.0-4+deb10u3||
-|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|curl: Incorrect handling of control code characters in cookies|libcurl4|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
-|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl4-openssl-dev|7.64.0-4+deb10u3||
-|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl4-openssl-dev|7.64.0-4+deb10u3||
-|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|curl: Incorrect handling of control code characters in cookies|libcurl4-openssl-dev|7.64.0-4+deb10u3|7.64.0-4+deb10u4|
+|LOW|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|curl: TELNET option IAC injection|libcurl3-gnutls|7.64.0-4+deb10u2||
+|LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl3-gnutls|7.64.0-4+deb10u2||
+|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl4|7.64.0-4+deb10u5||
+|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl4|7.64.0-4+deb10u5||
+|LOW|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|curl: TELNET option IAC injection|libcurl4|7.64.0-4+deb10u5||
+|LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl4|7.64.0-4+deb10u5||
+|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl4-openssl-dev|7.64.0-4+deb10u5||
+|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl4-openssl-dev|7.64.0-4+deb10u5||
+|LOW|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|curl: TELNET option IAC injection|libcurl4-openssl-dev|7.64.0-4+deb10u5||
+|LOW|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl4-openssl-dev|7.64.0-4+deb10u5||
 |LOW|[CVE-2013-0340](https://nvd.nist.gov/vuln/detail/CVE-2013-0340)|expat: internal entity expansion|libexpat1|2.2.6-2+deb10u4||
 |LOW|[CVE-2013-0340](https://nvd.nist.gov/vuln/detail/CVE-2013-0340)|expat: internal entity expansion|libexpat1-dev|2.2.6-2+deb10u4||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libfdisk1|2.33.1-0.1||
@@ -1834,31 +1869,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -1869,31 +1904,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -1904,31 +1939,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -1939,31 +1974,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -1974,31 +2009,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2009,31 +2044,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2044,31 +2079,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2079,31 +2114,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2114,31 +2149,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2149,31 +2184,31 @@
 |LOW|[CVE-2018-15607](https://nvd.nist.gov/vuln/detail/CVE-2018-15607)|ImageMagick: CPU Exhaustion via crafted input file|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-13310](https://nvd.nist.gov/vuln/detail/CVE-2019-13310)|ImageMagick: memory leaks at AcquireMagickMemory because of an error in MagickWand/mogrify.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2019-16709](https://nvd.nist.gov/vuln/detail/CVE-2019-16709)|ImageMagick: memory leak in coders/dps.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-25666](https://nvd.nist.gov/vuln/detail/CVE-2020-25666)|ImageMagick: outside the range of representable values of type int and signed integer overflow in Ma|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-25675](https://nvd.nist.gov/vuln/detail/CVE-2020-25675)|ImageMagick: outside the range of representable values of type 'long' and integer overflow at Magick|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27560](https://nvd.nist.gov/vuln/detail/CVE-2020-27560)|ImageMagick: division by zero in OptimizeLayerFrames function in MagickCore/layer.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27751](https://nvd.nist.gov/vuln/detail/CVE-2020-27751)|ImageMagick: integer overflow in MagickCore/quantum-export.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27753](https://nvd.nist.gov/vuln/detail/CVE-2020-27753)|ImageMagick: memory leaks in AcquireMagickMemory function|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27754](https://nvd.nist.gov/vuln/detail/CVE-2020-27754)|ImageMagick: outside the range of representable values of type 'long' and signed integer overflow at|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27755](https://nvd.nist.gov/vuln/detail/CVE-2020-27755)|ImageMagick: memory leaks in ResizeMagickMemory function in ImageMagick/MagickCore/memory.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2020-27757](https://nvd.nist.gov/vuln/detail/CVE-2020-27757)|ImageMagick: outside the range of representable values of type 'unsigned long long' at MagickCore/qu|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27758](https://nvd.nist.gov/vuln/detail/CVE-2020-27758)|ImageMagick: outside the range of representable values of type 'unsigned long long' at coders/txt.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27769](https://nvd.nist.gov/vuln/detail/CVE-2020-27769)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantize.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27771](https://nvd.nist.gov/vuln/detail/CVE-2020-27771)|ImageMagick: outside the range of representable values of type 'unsigned char' at coders/pdf.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27772](https://nvd.nist.gov/vuln/detail/CVE-2020-27772)|ImageMagick: outside the range of representable values of type 'unsigned int' at coders/bmp.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27773](https://nvd.nist.gov/vuln/detail/CVE-2020-27773)|ImageMagick: division by zero at MagickCore/gem-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27774](https://nvd.nist.gov/vuln/detail/CVE-2020-27774)|ImageMagick: integer overflow at MagickCore/statistic.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27775](https://nvd.nist.gov/vuln/detail/CVE-2020-27775)|ImageMagick: outside the range of representable values of type 'unsigned char' at MagickCore/quantum|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27776](https://nvd.nist.gov/vuln/detail/CVE-2020-27776)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
-|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libmount-dev|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount-dev|2.33.1-0.1||
@@ -2308,8 +2343,12 @@
 |LOW|[CVE-2019-17498](https://nvd.nist.gov/vuln/detail/CVE-2019-17498)|libssh2: integer overflow in SSH_MSG_DISCONNECT logic in packet.c|libssh2-1|1.8.0-2.1||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl-dev|1.1.1n-0+deb10u2||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl-dev|1.1.1n-0+deb10u2||
+|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl-dev|1.1.1n-0+deb10u2||
+|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl-dev|1.1.1n-0+deb10u2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.1n-0+deb10u2||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.1n-0+deb10u2||
+|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.1n-0+deb10u2||
+|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl1.1|1.1.1n-0+deb10u2||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|241-7~deb10u8||
 |LOW|[CVE-2019-20386](https://nvd.nist.gov/vuln/detail/CVE-2019-20386)|systemd: memory leak in button_open() in login/logind-button.c when udev events are received|libsystemd0|241-7~deb10u8||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libsystemd0|241-7~deb10u8||
@@ -2485,6 +2524,8 @@
 |LOW|[CVE-2021-36368](https://nvd.nist.gov/vuln/detail/CVE-2021-36368)|openssh: possible bypass of fido 2 devices and ssh-askpass|openssh-client|1:7.9p1-10+deb10u2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|openssl|1.1.1n-0+deb10u2||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|openssl|1.1.1n-0+deb10u2||
+|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.1n-0+deb10u2||
+|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|openssl|1.1.1n-0+deb10u2||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|passwd|1:4.5-1.1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.5-1.1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|passwd|1:4.5-1.1||
@@ -2534,18 +2575,21 @@
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|bzip2|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3239-2](https://nvd.nist.gov/vuln/detail/DLA-3239-2)|git - regression update|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u6|
 |UNKNOWN|[DLA-3239-2](https://nvd.nist.gov/vuln/detail/DLA-3239-2)|git - regression update|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u6|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-1.0|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-dev|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
-|UNKNOWN|[CVE-2022-47664](https://nvd.nist.gov/vuln/detail/CVE-2022-47664)|Libde265 1.0.9 is vulnerable to Buffer Overflow in ff_hevc_put_hevc_qp ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|UNKNOWN|[CVE-2022-47665](https://nvd.nist.gov/vuln/detail/CVE-2022-47665)|Libde265 1.0.9 has a heap buffer overflow vulnerability in de265_image ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|UNKNOWN|[CVE-2023-24751](https://nvd.nist.gov/vuln/detail/CVE-2023-24751)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|UNKNOWN|[CVE-2023-24752](https://nvd.nist.gov/vuln/detail/CVE-2023-24752)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|UNKNOWN|[CVE-2023-24754](https://nvd.nist.gov/vuln/detail/CVE-2023-24754)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|UNKNOWN|[CVE-2023-24755](https://nvd.nist.gov/vuln/detail/CVE-2023-24755)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|UNKNOWN|[CVE-2023-24756](https://nvd.nist.gov/vuln/detail/CVE-2023-24756)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|UNKNOWN|[CVE-2023-24757](https://nvd.nist.gov/vuln/detail/CVE-2023-24757)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|UNKNOWN|[CVE-2023-24758](https://nvd.nist.gov/vuln/detail/CVE-2023-24758)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|UNKNOWN|[CVE-2023-25221](https://nvd.nist.gov/vuln/detail/CVE-2023-25221)|Libde265 v1.0.10 was discovered to contain a heap-buffer-overflow vuln ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
+|UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
@@ -2556,10 +2600,10 @@
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
-|UNKNOWN|[CVE-2023-23003](https://nvd.nist.gov/vuln/detail/CVE-2023-23003)|In the Linux kernel before 5.16, tools/perf/util/expr.c lacks a check  ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
+|UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 ***
-Date: 2023-03-09
+Date: 2023-04-04
