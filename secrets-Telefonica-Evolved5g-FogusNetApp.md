@@ -25,9 +25,9 @@
 |low|Dominios expuestos|lved-5g/dummy-netapp dockerhub.hi.inet|[pac/Jenkins-build.groovy](https://github.com/Telefonica/Evolved5g-FogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/pac/Jenkins-build.groovy#L44-L44)|[copying code](https://github.com/Telefonica/Evolved5g-FogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
 |low|Dominios expuestos|lved-5g/dummy-netapp dockerhub.hi.inet|[pac/Jenkins-build.groovy](https://github.com/Telefonica/Evolved5g-FogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/pac/Jenkins-build.groovy#L45-L45)|[copying code](https://github.com/Telefonica/Evolved5g-FogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
 |low|Dominios expuestos|mage push --all-tags dockerhub.hi.inet|[pac/Jenkins-build.groovy](https://github.com/Telefonica/Evolved5g-FogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/pac/Jenkins-build.groovy#L46-L46)|[copying code](https://github.com/Telefonica/Evolved5g-FogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
-|low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-destroy.groovy](https://github.com/Telefonica/Evolved5g-FogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/pac/Jenkins-destroy.groovy#L13-L13)|[copying code](https://github.com/Telefonica/Evolved5g-FogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-deploy.groovy](https://github.com/Telefonica/Evolved5g-FogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/pac/Jenkins-deploy.groovy#L13-L13)|[copying code](https://github.com/Telefonica/Evolved5g-FogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
+|low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-destroy.groovy](https://github.com/Telefonica/Evolved5g-FogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/pac/Jenkins-destroy.groovy#L13-L13)|[copying code](https://github.com/Telefonica/Evolved5g-FogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
 ***
-Date: 2023-04-03
+Date: 2023-04-04
 
 
