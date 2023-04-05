@@ -8,8 +8,8 @@
 |---|---|
 | CRITICAL | 49 |
 | HIGH | 104 |
-| MEDIUM | 59 |
-| LOW | 201 |
+| MEDIUM | 63 |
+| LOW | 197 |
 
 ***
 
@@ -201,6 +201,8 @@
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)|openssl: read buffer overflow in X.509 certificate verification|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|libssl1.1|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|232-25+deb9u13||
@@ -225,6 +227,8 @@
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)|openssl: read buffer overflow in X.509 certificate verification|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|zstd: buffer overrun in util.c|zstd|1.1.2-1+deb9u1||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|1.1.0|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
@@ -345,8 +349,6 @@
 |LOW|[CVE-2022-35737](https://nvd.nist.gov/vuln/detail/CVE-2022-35737)|sqlite: an array-bounds overflow if billions of bytes are used in a string argument to a C API|libsqlite3-0|3.16.2-5+deb9u3||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.0l-1~deb9u6||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.0l-1~deb9u6||
-|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.0l-1~deb9u6||
-|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl1.1|1.1.0l-1~deb9u6||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|232-25+deb9u13||
 |LOW|[CVE-2017-1000082](https://nvd.nist.gov/vuln/detail/CVE-2017-1000082)|systemd: fails to parse usernames that start with digits|libsystemd0|232-25+deb9u13||
 |LOW|[CVE-2017-18078](https://nvd.nist.gov/vuln/detail/CVE-2017-18078)|systemd: Unsafe handling of hard links allowing privilege escalation|libsystemd0|232-25+deb9u13||
@@ -415,8 +417,6 @@
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-bin|6.0+20161126-1+deb9u2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|openssl|1.1.0l-1~deb9u6||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|openssl|1.1.0l-1~deb9u6||
-|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.0l-1~deb9u6||
-|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|openssl|1.1.0l-1~deb9u6||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|passwd|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|passwd|1:4.4-4.1+deb9u1||
@@ -431,4 +431,4 @@
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
 ***
-Date: 2023-04-04
+Date: 2023-04-05
