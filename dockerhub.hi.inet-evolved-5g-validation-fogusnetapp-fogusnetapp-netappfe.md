@@ -8,8 +8,8 @@
 |---|---|
 | CRITICAL | 48 |
 | HIGH | 556 |
-| MEDIUM | 712 |
-| LOW | 1238 |
+| MEDIUM | 718 |
+| LOW | 1232 |
 | UNKNOWN | 33 |
 
 ***
@@ -1096,8 +1096,12 @@
 |MEDIUM|[CVE-2020-13631](https://nvd.nist.gov/vuln/detail/CVE-2020-13631)|sqlite: Virtual table can be renamed into the name of one of its shadow tables|libsqlite3-dev|3.27.2-3+deb10u1||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
+|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl-dev|1.1.1n-0+deb10u2||
+|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl-dev|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
+|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.1n-0+deb10u2||
+|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl1.1|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|241-7~deb10u8||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|241-7~deb10u8||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|241-7~deb10u8||
@@ -1318,6 +1322,8 @@
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|mariadb: NULL pointer dereference in spider_db_mbase::print_warnings()|mariadb-common|1:10.3.34-0+deb10u1||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
+|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.1n-0+deb10u2||
+|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|openssl|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python2.7-minimal|2.7.16-2+deb10u1||
@@ -2343,12 +2349,8 @@
 |LOW|[CVE-2019-17498](https://nvd.nist.gov/vuln/detail/CVE-2019-17498)|libssh2: integer overflow in SSH_MSG_DISCONNECT logic in packet.c|libssh2-1|1.8.0-2.1||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl-dev|1.1.1n-0+deb10u2||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl-dev|1.1.1n-0+deb10u2||
-|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl-dev|1.1.1n-0+deb10u2||
-|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl-dev|1.1.1n-0+deb10u2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.1n-0+deb10u2||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.1n-0+deb10u2||
-|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.1n-0+deb10u2||
-|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl1.1|1.1.1n-0+deb10u2||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|241-7~deb10u8||
 |LOW|[CVE-2019-20386](https://nvd.nist.gov/vuln/detail/CVE-2019-20386)|systemd: memory leak in button_open() in login/logind-button.c when udev events are received|libsystemd0|241-7~deb10u8||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libsystemd0|241-7~deb10u8||
@@ -2524,8 +2526,6 @@
 |LOW|[CVE-2021-36368](https://nvd.nist.gov/vuln/detail/CVE-2021-36368)|openssh: possible bypass of fido 2 devices and ssh-askpass|openssh-client|1:7.9p1-10+deb10u2||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|openssl|1.1.1n-0+deb10u2||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|openssl|1.1.1n-0+deb10u2||
-|LOW|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.1n-0+deb10u2||
-|LOW|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|openssl|1.1.1n-0+deb10u2||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|passwd|1:4.5-1.1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.5-1.1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|passwd|1:4.5-1.1||
@@ -2606,4 +2606,4 @@
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 ***
-Date: 2023-04-04
+Date: 2023-04-05
