@@ -7,8 +7,8 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 49 |
-| HIGH | 104 |
-| MEDIUM | 63 |
+| HIGH | 106 |
+| MEDIUM | 61 |
 | LOW | 197 |
 
 ***
@@ -138,6 +138,7 @@
 |HIGH|[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)|libxml2: dict corruption caused by entity reference cycles|libxml2|2.9.4+dfsg1-2.2+deb9u7||
 |HIGH|[CVE-2019-5815](https://nvd.nist.gov/vuln/detail/CVE-2019-5815)|chromium-browser: Heap buffer overflow in Blink|libxslt1.1|1.1.29-2.1+deb9u2||
 |HIGH|[CVE-2021-30560](https://nvd.nist.gov/vuln/detail/CVE-2021-30560)|Use after free in Blink XSLT in Google Chrome prior to 91.0.4472.164 a ...|libxslt1.1|1.1.29-2.1+deb9u2||
+|HIGH|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|zstd: buffer overrun in util.c|libzstd1|1.1.2-1+deb9u1||
 |HIGH|[CVE-2009-5155](https://nvd.nist.gov/vuln/detail/CVE-2009-5155)|glibc: parse_reg_exp in posix/regcomp.c misparses alternatives leading to denial of service or trigg|locales|2.24-11+deb9u4||
 |HIGH|[CVE-2018-1000001](https://nvd.nist.gov/vuln/detail/CVE-2018-1000001)|glibc: realpath() buffer underflow when getcwd() returns relative path allows privilege escalation|locales|2.24-11+deb9u4||
 |HIGH|[CVE-2020-1751](https://nvd.nist.gov/vuln/detail/CVE-2020-1751)|glibc: array overflow in backtrace functions for powerpc|locales|2.24-11+deb9u4||
@@ -168,8 +169,9 @@
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-base|5.24.1-3+deb9u7||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-modules-5.24|5.24.1-3+deb9u7||
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|util-linux|2.29.2-1+deb9u1||
+|HIGH|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|zstd: buffer overrun in util.c|zstd|1.1.2-1+deb9u1||
 |HIGH|[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)|runc: incorrect handling of inheritable capabilities|github.com/opencontainers/runc|v1.0.1|v1.1.2|
-|HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|runc: volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.0.1||
+|HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|runc: volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.0.1|v1.1.5|
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|dirmngr|2.1.18-8~deb9u4||
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg|2.1.18-8~deb9u4||
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-agent|2.1.18-8~deb9u4||
@@ -212,7 +214,6 @@
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2022-45873](https://nvd.nist.gov/vuln/detail/CVE-2022-45873)|systemd: deadlock in systemd-coredump via a crash with a long backtrace|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2|2.9.4+dfsg1-2.2+deb9u7||
-|MEDIUM|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|zstd: buffer overrun in util.c|libzstd1|1.1.2-1+deb9u1||
 |MEDIUM|[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)|glibc: getaddrinfo should reject IP addresses with trailing characters|locales|2.24-11+deb9u4||
 |MEDIUM|[CVE-2017-12132](https://nvd.nist.gov/vuln/detail/CVE-2017-12132)|glibc: Fragmentation attacks possible when EDNS0 is enabled|locales|2.24-11+deb9u4||
 |MEDIUM|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|locales|2.24-11+deb9u4||
@@ -229,7 +230,6 @@
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|openssl|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|zstd: buffer overrun in util.c|zstd|1.1.2-1+deb9u1||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|1.1.0|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|golang: syscall: faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210817142637-7d9622a276b7|0.0.0-20220412211240-33da011f77ad|
@@ -431,4 +431,4 @@
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
 ***
-Date: 2023-04-05
+Date: 2023-04-12
