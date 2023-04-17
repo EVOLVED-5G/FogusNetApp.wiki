@@ -8,8 +8,9 @@
 |---|---|
 | CRITICAL | 49 |
 | HIGH | 106 |
-| MEDIUM | 61 |
+| MEDIUM | 64 |
 | LOW | 197 |
+| UNKNOWN | 7 |
 
 ***
 
@@ -116,13 +117,13 @@
 |HIGH|[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)|OpenSSL: X.509 Email Address Buffer Overflow|libssl1.1|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2022-3786](https://nvd.nist.gov/vuln/detail/CVE-2022-3786)|OpenSSL: X.509 Email Address Variable Length Buffer Overflow|libssl1.1|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2022-3996](https://nvd.nist.gov/vuln/detail/CVE-2022-3996)|openssl: double locking leads to denial of service|libssl1.1|1.1.0l-1~deb9u6||
-|HIGH|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|openssl: double free after calling PEM_read_bio_ex|libssl1.1|1.1.0l-1~deb9u6||
-|HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|openssl: use-after-free following BIO_new_NDEF|libssl1.1|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|double free after calling PEM_read_bio_ex|libssl1.1|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|use-after-free following BIO_new_NDEF|libssl1.1|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0216](https://nvd.nist.gov/vuln/detail/CVE-2023-0216)|openssl: invalid pointer dereference in d2i_PKCS7 functions|libssl1.1|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0217](https://nvd.nist.gov/vuln/detail/CVE-2023-0217)|openssl: NULL dereference validating DSA public key|libssl1.1|1.1.0l-1~deb9u6||
-|HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|openssl: X.400 address type confusion in X.509 GeneralName|libssl1.1|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|libssl1.1|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0401](https://nvd.nist.gov/vuln/detail/CVE-2023-0401)|openssl: NULL dereference during PKCS7 data verification|libssl1.1|1.1.0l-1~deb9u6||
-|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|openssl: Denial of service by excessive resource usage in verifying X509 policy constraints|libssl1.1|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|libssl1.1|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libstdc++6|6.3.0-18+deb9u1||
 |HIGH|[CVE-2019-3843](https://nvd.nist.gov/vuln/detail/CVE-2019-3843)|systemd: services with DynamicUser can create SUID/SGID binaries|libsystemd0|232-25+deb9u13||
 |HIGH|[CVE-2019-3844](https://nvd.nist.gov/vuln/detail/CVE-2019-3844)|systemd: services with DynamicUser can get new privileges and create SGID binaries|libsystemd0|232-25+deb9u13||
@@ -158,13 +159,13 @@
 |HIGH|[CVE-2022-3602](https://nvd.nist.gov/vuln/detail/CVE-2022-3602)|OpenSSL: X.509 Email Address Buffer Overflow|openssl|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2022-3786](https://nvd.nist.gov/vuln/detail/CVE-2022-3786)|OpenSSL: X.509 Email Address Variable Length Buffer Overflow|openssl|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2022-3996](https://nvd.nist.gov/vuln/detail/CVE-2022-3996)|openssl: double locking leads to denial of service|openssl|1.1.0l-1~deb9u6||
-|HIGH|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|openssl: double free after calling PEM_read_bio_ex|openssl|1.1.0l-1~deb9u6||
-|HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|openssl: use-after-free following BIO_new_NDEF|openssl|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|double free after calling PEM_read_bio_ex|openssl|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|use-after-free following BIO_new_NDEF|openssl|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0216](https://nvd.nist.gov/vuln/detail/CVE-2023-0216)|openssl: invalid pointer dereference in d2i_PKCS7 functions|openssl|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0217](https://nvd.nist.gov/vuln/detail/CVE-2023-0217)|openssl: NULL dereference validating DSA public key|openssl|1.1.0l-1~deb9u6||
-|HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|openssl: X.400 address type confusion in X.509 GeneralName|openssl|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2023-0401](https://nvd.nist.gov/vuln/detail/CVE-2023-0401)|openssl: NULL dereference during PKCS7 data verification|openssl|1.1.0l-1~deb9u6||
-|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|openssl: Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.0l-1~deb9u6||
+|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.0l-1~deb9u6||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl|5.24.1-3+deb9u7||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-base|5.24.1-3+deb9u7||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-modules-5.24|5.24.1-3+deb9u7||
@@ -199,12 +200,13 @@
 |MEDIUM|[CVE-2020-14155](https://nvd.nist.gov/vuln/detail/CVE-2020-14155)|pcre: Integer overflow when parsing callout numeric arguments|libpcre3|2:8.39-3||
 |MEDIUM|[CVE-2019-19645](https://nvd.nist.gov/vuln/detail/CVE-2019-19645)|sqlite: infinite recursion via certain types of self-referential views in conjunction with ALTER TAB|libsqlite3-0|3.16.2-5+deb9u3||
 |MEDIUM|[CVE-2020-13631](https://nvd.nist.gov/vuln/detail/CVE-2020-13631)|sqlite: Virtual table can be renamed into the name of one of its shadow tables|libsqlite3-0|3.16.2-5+deb9u3||
+|MEDIUM|[CVE-2020-24736](https://nvd.nist.gov/vuln/detail/CVE-2020-24736)|Crash due to misuse of window functions.|libsqlite3-0|3.16.2-5+deb9u3||
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)|openssl: read buffer overflow in X.509 certificate verification|libssl1.1|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|libssl1.1|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|libssl1.1|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|libssl1.1|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl1.1|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|232-25+deb9u13||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|232-25+deb9u13||
@@ -214,6 +216,8 @@
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2022-45873](https://nvd.nist.gov/vuln/detail/CVE-2022-45873)|systemd: deadlock in systemd-coredump via a crash with a long backtrace|libudev1|232-25+deb9u13||
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2|2.9.4+dfsg1-2.2+deb9u7||
+|MEDIUM|[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)|NULL dereference in xmlSchemaFixupComplexType|libxml2|2.9.4+dfsg1-2.2+deb9u7||
+|MEDIUM|[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)|Hashing of empty dict strings isn't deterministic|libxml2|2.9.4+dfsg1-2.2+deb9u7||
 |MEDIUM|[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)|glibc: getaddrinfo should reject IP addresses with trailing characters|locales|2.24-11+deb9u4||
 |MEDIUM|[CVE-2017-12132](https://nvd.nist.gov/vuln/detail/CVE-2017-12132)|glibc: Fragmentation attacks possible when EDNS0 is enabled|locales|2.24-11+deb9u4||
 |MEDIUM|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|locales|2.24-11+deb9u4||
@@ -227,9 +231,9 @@
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2022-4203](https://nvd.nist.gov/vuln/detail/CVE-2022-4203)|openssl: read buffer overflow in X.509 certificate verification|openssl|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|openssl: timing attack in RSA Decryption implementation|openssl|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|openssl: Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.0l-1~deb9u6||
-|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|openssl: Certificate policy check not enabled|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|1.1.0|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|golang: syscall: faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210817142637-7d9622a276b7|0.0.0-20220412211240-33da011f77ad|
@@ -427,8 +431,15 @@
 |LOW|[CVE-2005-2541](https://nvd.nist.gov/vuln/detail/CVE-2005-2541)|tar: does not properly warn the user when extracting setuid or setgid files|tar|1.29b-1.1+deb9u1||
 |LOW|[CVE-2019-9923](https://nvd.nist.gov/vuln/detail/CVE-2019-9923)|tar: null-pointer dereference in pax_decode_header in sparse.c|tar|1.29b-1.1+deb9u1||
 |LOW|[CVE-2021-20193](https://nvd.nist.gov/vuln/detail/CVE-2021-20193)|tar: Memory leak in read_header() in list.c|tar|1.29b-1.1+deb9u1||
-|LOW|[CVE-2022-48303](https://nvd.nist.gov/vuln/detail/CVE-2022-48303)|tar: heap buffer overflow at from_header() in list.c via specially crafted checksum|tar|1.29b-1.1+deb9u1||
+|LOW|[CVE-2022-48303](https://nvd.nist.gov/vuln/detail/CVE-2022-48303)|heap buffer overflow at from_header() in list.c via specially crafted checksum|tar|1.29b-1.1+deb9u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.29.2-1+deb9u1||
+|UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libncurses5|6.0+20161126-1+deb9u2||
+|UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libncursesw5|6.0+20161126-1+deb9u2||
+|UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libtinfo5|6.0+20161126-1+deb9u2||
+|UNKNOWN|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|In Shadow 4.13, it is possible to inject control characters into field ...|login|1:4.4-4.1+deb9u1||
+|UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-base|6.0+20161126-1+deb9u2||
+|UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-bin|6.0+20161126-1+deb9u2||
+|UNKNOWN|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|In Shadow 4.13, it is possible to inject control characters into field ...|passwd|1:4.4-4.1+deb9u1||
 ***
-Date: 2023-04-12
+Date: 2023-04-17
