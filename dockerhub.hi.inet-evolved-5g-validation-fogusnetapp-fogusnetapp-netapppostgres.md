@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 49 |
 | HIGH | 106 |
-| MEDIUM | 64 |
+| MEDIUM | 66 |
 | LOW | 197 |
-| UNKNOWN | 7 |
+| UNKNOWN | 5 |
 
 ***
 
@@ -223,6 +223,7 @@
 |MEDIUM|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|locales|2.24-11+deb9u4||
 |MEDIUM|[CVE-2020-10029](https://nvd.nist.gov/vuln/detail/CVE-2020-10029)|glibc: stack corruption from crafted input in cosl, sinl, sincosl, and tanl functions|locales|2.24-11+deb9u4||
 |MEDIUM|[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)|glibc: iconv when processing invalid multi-byte input sequences fails to advance the input state, wh|locales|2.24-11+deb9u4||
+|MEDIUM|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|login|1:4.4-4.1+deb9u1||
 |MEDIUM|[CVE-2016-10739](https://nvd.nist.gov/vuln/detail/CVE-2016-10739)|glibc: getaddrinfo should reject IP addresses with trailing characters|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2017-12132](https://nvd.nist.gov/vuln/detail/CVE-2017-12132)|glibc: Fragmentation attacks possible when EDNS0 is enabled|multiarch-support|2.24-11+deb9u4||
 |MEDIUM|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|multiarch-support|2.24-11+deb9u4||
@@ -234,6 +235,7 @@
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl|1.1.0l-1~deb9u6||
+|MEDIUM|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|passwd|1:4.4-4.1+deb9u1||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|1.1.0|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|golang: syscall: faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210817142637-7d9622a276b7|0.0.0-20220412211240-33da011f77ad|
@@ -437,9 +439,7 @@
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libncurses5|6.0+20161126-1+deb9u2||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libncursesw5|6.0+20161126-1+deb9u2||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libtinfo5|6.0+20161126-1+deb9u2||
-|UNKNOWN|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|In Shadow 4.13, it is possible to inject control characters into field ...|login|1:4.4-4.1+deb9u1||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-base|6.0+20161126-1+deb9u2||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-bin|6.0+20161126-1+deb9u2||
-|UNKNOWN|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|In Shadow 4.13, it is possible to inject control characters into field ...|passwd|1:4.4-4.1+deb9u1||
 ***
-Date: 2023-04-17
+Date: 2023-04-18
