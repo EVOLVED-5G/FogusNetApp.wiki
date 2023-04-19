@@ -345,7 +345,7 @@
 |LOW|[CVE-2011-4116](https://nvd.nist.gov/vuln/detail/CVE-2011-4116)|perl: File::Temp insecure temporary file handling|libperl5.24|5.24.1-3+deb9u7||
 |LOW|[CVE-2021-36084](https://nvd.nist.gov/vuln/detail/CVE-2021-36084)|libsepol: use-after-free in __cil_verify_classperms()|libsepol1|2.6-2||
 |LOW|[CVE-2021-36085](https://nvd.nist.gov/vuln/detail/CVE-2021-36085)|libsepol: use-after-free in __cil_verify_classperms()|libsepol1|2.6-2||
-|LOW|[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)|libsepol: use-after-free in cil_reset_classpermission()|libsepol1|2.6-2||
+|LOW|[CVE-2021-36086](https://nvd.nist.gov/vuln/detail/CVE-2021-36086)|use-after-free in cil_reset_classpermission()|libsepol1|2.6-2||
 |LOW|[CVE-2021-36087](https://nvd.nist.gov/vuln/detail/CVE-2021-36087)|libsepol: heap-based buffer overflow in ebitmap_match_any()|libsepol1|2.6-2||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libsmartcols1|2.29.2-1+deb9u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libsmartcols1|2.29.2-1+deb9u1||
@@ -442,4 +442,4 @@
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-base|6.0+20161126-1+deb9u2||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-bin|6.0+20161126-1+deb9u2||
 ***
-Date: 2023-04-18
+Date: 2023-04-19
