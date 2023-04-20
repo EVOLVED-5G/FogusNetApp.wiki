@@ -10,7 +10,7 @@
 | HIGH | 235 |
 | MEDIUM | 244 |
 | LOW | 622 |
-| UNKNOWN | 11 |
+| UNKNOWN | 15 |
 
 ***
 
@@ -269,7 +269,7 @@
 |HIGH|[CVE-2022-29217](https://nvd.nist.gov/vuln/detail/CVE-2022-29217)|python-jwt: Key confusion through non-blocklisted public key formats|PyJWT|1.7.1|2.4.0|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
-|HIGH|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|pypa-setuptools: Regular Expression Denial of Service (ReDoS) in package_index.py|setuptools|57.5.0|65.5.1|
+|HIGH|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|Regular Expression Denial of Service (ReDoS) in package_index.py|setuptools|57.5.0|65.5.1|
 |HIGH|[CVE-2021-32839](https://nvd.nist.gov/vuln/detail/CVE-2021-32839)|python-sqlparse: ReDoS via regular expression in StripComments filter|sqlparse|0.4.1|0.4.2|
 |HIGH|[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)|remote attackers can cause  denial of service via attacker controlled input to wheel cli|wheel|0.36.2|0.38.1|
 |MEDIUM|[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)|curl: HSTS amnesia with --parallel|curl|7.74.0-1.3+deb11u7||
@@ -1143,11 +1143,15 @@
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libncurses6|6.2+20201114-2||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libncursesw5-dev|6.2+20201114-2||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libncursesw6|6.2+20201114-2||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython3.9-minimal|3.9.2-1||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython3.9-stdlib|3.9.2-1||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libtinfo6|6.2+20201114-2||
 |UNKNOWN|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)||linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)||linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)||linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-base|6.2+20201114-2||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-bin|6.2+20201114-2||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python3.9|3.9.2-1||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python3.9-minimal|3.9.2-1||
 ***
 Date: 2023-04-20

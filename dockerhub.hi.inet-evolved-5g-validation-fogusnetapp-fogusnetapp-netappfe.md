@@ -10,7 +10,7 @@
 | HIGH | 587 |
 | MEDIUM | 749 |
 | LOW | 1249 |
-| UNKNOWN | 44 |
+| UNKNOWN | 52 |
 
 ***
 
@@ -575,7 +575,7 @@
 |HIGH|[CVE-2022-47520](https://nvd.nist.gov/vuln/detail/CVE-2022-47520)|kernel: an out-of-bounds read in drivers/net/wireless/microchip/wilc1000/hif.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-47521](https://nvd.nist.gov/vuln/detail/CVE-2022-47521)|kernel: a heap-based buffer overflow in drivers/net/wireless/microchip/wilc1000/cfg80211.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0030](https://nvd.nist.gov/vuln/detail/CVE-2023-0030)|kernel: Use after Free in nvkm_vmm_pfn_map|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-0266](https://nvd.nist.gov/vuln/detail/CVE-2023-0266)|ALSA: pcm: Move rwsem lock inside snd_ctl_elem_read to prevent UAF|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-0266](https://nvd.nist.gov/vuln/detail/CVE-2023-0266)|Move rwsem lock inside snd_ctl_elem_read to prevent UAF|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0386](https://nvd.nist.gov/vuln/detail/CVE-2023-0386)|FUSE filesystem low-privileged user privileges escalation|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0461](https://nvd.nist.gov/vuln/detail/CVE-2023-0461)|use-after-free in listening ULP sockets|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-1077](https://nvd.nist.gov/vuln/detail/CVE-2023-1077)|kernel: Type confusion in pick_next_rt_entity()|linux-libc-dev|4.19.235-1||
@@ -2688,6 +2688,10 @@
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython2.7-minimal|2.7.16-2+deb10u1||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython2.7-stdlib|2.7.16-2+deb10u1||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython3.7-minimal|3.7.3-2+deb10u3||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|libtinfo6|6.1+20181013-2+deb10u2||
 |UNKNOWN|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)||linux-libc-dev|4.19.235-1||
 |UNKNOWN|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)||linux-libc-dev|4.19.235-1||
@@ -2696,6 +2700,10 @@
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-base|6.1+20181013-2+deb10u2||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-bin|6.1+20181013-2+deb10u2||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python2.7|2.7.16-2+deb10u1||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python2.7-minimal|2.7.16-2+deb10u1||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python3.7|3.7.3-2+deb10u3||
+|UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python3.7-minimal|3.7.3-2+deb10u3||
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
