@@ -7,9 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 19 |
-| HIGH | 234 |
-| MEDIUM | 246 |
-| LOW | 619 |
+| HIGH | 235 |
+| MEDIUM | 244 |
+| LOW | 622 |
 | UNKNOWN | 11 |
 
 ***
@@ -235,11 +235,12 @@
 |HIGH|[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)|A use-after-free vulnerability in the Linux Kernel traffic control ind ...|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-1872](https://nvd.nist.gov/vuln/detail/CVE-2023-1872)|use-after-free vulnerability in io_file_get_fixed|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)|kernel: Use after free bug in btsdio_remove due to race condition|linux-libc-dev|5.10.162-1||
+|HIGH|[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)|OOB access in the Linux kernel's XFS subsystem|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)|kernel: missing platform_device_put() and kfree() calls in an error path in dwc3_qcom_acpi_register_|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-23003](https://nvd.nist.gov/vuln/detail/CVE-2023-23003)|kernel: missing check for return value of hashmap__new() in the function expr__ctx_new|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)|kernel: Integer overflow in function rndis_query_oid of rndis_wlan.c|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)|Kernel: double free in hci_conn_cleanup of the bluetooth subsystem|linux-libc-dev|5.10.162-1||
-|HIGH|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|kernel: a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NU|linux-libc-dev|5.10.162-1||
+|HIGH|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NULL point|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|An issue was discovered in arch/x86/kvm/vmx/nested.c in the Linux kern ...|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
 |HIGH|[CVE-2022-27385](https://nvd.nist.gov/vuln/detail/CVE-2022-27385)|mariadb: crash in Used_tables_and_const_cache::used_tables_and_const_cache_join|mariadb-common|1:10.5.18-0+deb11u1||
@@ -443,11 +444,8 @@
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|247.3-7+deb11u1||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|247.3-7+deb11u1||
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff-dev|4.2.0-1+deb11u4||
-|MEDIUM|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiff-dev|4.2.0-1+deb11u4||
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff5|4.2.0-1+deb11u4||
-|MEDIUM|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiff5|4.2.0-1+deb11u4||
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiffxx5|4.2.0-1+deb11u4||
-|MEDIUM|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiffxx5|4.2.0-1+deb11u4||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|247.3-7+deb11u1||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|247.3-7+deb11u1||
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2|2.9.10+dfsg-6.7+deb11u3||
@@ -477,7 +475,7 @@
 |MEDIUM|[CVE-2022-3344](https://nvd.nist.gov/vuln/detail/CVE-2022-3344)|kernel: KVM: SVM: nested shutdown interception could lead to host crash|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-3523](https://nvd.nist.gov/vuln/detail/CVE-2022-3523)|Kernel: race when faulting a device private page in memory manager|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)|kernel: Double-free in split_2MB_gtt_entry when function intel_gvt_dma_map_guest_page failed|linux-libc-dev|5.10.162-1||
-|MEDIUM|[CVE-2022-38457](https://nvd.nist.gov/vuln/detail/CVE-2022-38457)|kernel: vmwgfx: use-after-free in vmw_cmd_res_check|linux-libc-dev|5.10.162-1||
+|MEDIUM|[CVE-2022-38457](https://nvd.nist.gov/vuln/detail/CVE-2022-38457)|use-after-free in vmw_cmd_res_check|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-40133](https://nvd.nist.gov/vuln/detail/CVE-2022-40133)|kernel: vmwgfx: use-after-free in vmw_execbuf_tie_context|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-4129](https://nvd.nist.gov/vuln/detail/CVE-2022-4129)|kernel: l2tp: missing lock when clearing sk_user_data can lead to NULL pointer dereference|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)|kernel: net: CPU soft lockup in TC mirred egress-to-ingress action|linux-libc-dev|5.10.162-1||
@@ -495,6 +493,7 @@
 |MEDIUM|[CVE-2023-1855](https://nvd.nist.gov/vuln/detail/CVE-2023-1855)|kernel: use-after-free bug in remove function xgene_hwmon_remove|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)|kernel: Use after free in xen_9pfs_front_remove due to race condition|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-1998](https://nvd.nist.gov/vuln/detail/CVE-2023-1998)|Spectre v2 SMT mitigations problem|linux-libc-dev|5.10.162-1||
+|MEDIUM|[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)|UAF during login when accessing the shost ipaddress|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-22998](https://nvd.nist.gov/vuln/detail/CVE-2023-22998)|kernel: drm/virtio: improper return value check in virtio_gpu_object_shmem_init()|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-23004](https://nvd.nist.gov/vuln/detail/CVE-2023-23004)|kernel: incorrect check for error case in the malidp_check_pages_threshold|linux-libc-dev|5.10.162-1||
@@ -997,7 +996,8 @@
 |LOW|[CVE-2018-10126](https://nvd.nist.gov/vuln/detail/CVE-2018-10126)|libtiff: NULL pointer dereference in the jpeg_fdct_16x16 function in jfdctint.c|libtiff-dev|4.2.0-1+deb11u4||
 |LOW|[CVE-2022-1056](https://nvd.nist.gov/vuln/detail/CVE-2022-1056)|Out-of-bounds Read error in tiffcrop in libtiff 4.3.0 allows attackers ...|libtiff-dev|4.2.0-1+deb11u4||
 |LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff-dev|4.2.0-1+deb11u4||
-|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|libtiff: out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff-dev|4.2.0-1+deb11u4||
+|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff-dev|4.2.0-1+deb11u4||
+|LOW|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiff-dev|4.2.0-1+deb11u4||
 |LOW|[CVE-2014-8130](https://nvd.nist.gov/vuln/detail/CVE-2014-8130)|libtiff: divide by zero in the tiffdither tool|libtiff5|4.2.0-1+deb11u4||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiff5|4.2.0-1+deb11u4||
 |LOW|[CVE-2017-17973](https://nvd.nist.gov/vuln/detail/CVE-2017-17973)|libtiff: heap-based use after free in tiff2pdf.c:t2p_writeproc|libtiff5|4.2.0-1+deb11u4||
@@ -1006,7 +1006,8 @@
 |LOW|[CVE-2018-10126](https://nvd.nist.gov/vuln/detail/CVE-2018-10126)|libtiff: NULL pointer dereference in the jpeg_fdct_16x16 function in jfdctint.c|libtiff5|4.2.0-1+deb11u4||
 |LOW|[CVE-2022-1056](https://nvd.nist.gov/vuln/detail/CVE-2022-1056)|Out-of-bounds Read error in tiffcrop in libtiff 4.3.0 allows attackers ...|libtiff5|4.2.0-1+deb11u4||
 |LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiff5|4.2.0-1+deb11u4||
-|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|libtiff: out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff5|4.2.0-1+deb11u4||
+|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff5|4.2.0-1+deb11u4||
+|LOW|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiff5|4.2.0-1+deb11u4||
 |LOW|[CVE-2014-8130](https://nvd.nist.gov/vuln/detail/CVE-2014-8130)|libtiff: divide by zero in the tiffdither tool|libtiffxx5|4.2.0-1+deb11u4||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiffxx5|4.2.0-1+deb11u4||
 |LOW|[CVE-2017-17973](https://nvd.nist.gov/vuln/detail/CVE-2017-17973)|libtiff: heap-based use after free in tiff2pdf.c:t2p_writeproc|libtiffxx5|4.2.0-1+deb11u4||
@@ -1015,7 +1016,8 @@
 |LOW|[CVE-2018-10126](https://nvd.nist.gov/vuln/detail/CVE-2018-10126)|libtiff: NULL pointer dereference in the jpeg_fdct_16x16 function in jfdctint.c|libtiffxx5|4.2.0-1+deb11u4||
 |LOW|[CVE-2022-1056](https://nvd.nist.gov/vuln/detail/CVE-2022-1056)|Out-of-bounds Read error in tiffcrop in libtiff 4.3.0 allows attackers ...|libtiffxx5|4.2.0-1+deb11u4||
 |LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiffxx5|4.2.0-1+deb11u4||
-|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|libtiff: out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiffxx5|4.2.0-1+deb11u4||
+|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiffxx5|4.2.0-1+deb11u4||
+|LOW|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiffxx5|4.2.0-1+deb11u4||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|247.3-7+deb11u1||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libudev1|247.3-7+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libuuid1|2.36.1-8+deb11u1||
@@ -1148,4 +1150,4 @@
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-base|6.2+20201114-2||
 |UNKNOWN|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|ncurses before 6.4 20230408, when used by a setuid application, allows ...|ncurses-bin|6.2+20201114-2||
 ***
-Date: 2023-04-19
+Date: 2023-04-20

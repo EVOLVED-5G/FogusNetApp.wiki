@@ -7,9 +7,9 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 52 |
-| HIGH | 586 |
-| MEDIUM | 751 |
-| LOW | 1246 |
+| HIGH | 587 |
+| MEDIUM | 749 |
+| LOW | 1249 |
 | UNKNOWN | 44 |
 
 ***
@@ -488,9 +488,9 @@
 |HIGH|[CVE-2019-3843](https://nvd.nist.gov/vuln/detail/CVE-2019-3843)|systemd: services with DynamicUser can create SUID/SGID binaries|libsystemd0|241-7~deb10u8||
 |HIGH|[CVE-2019-3844](https://nvd.nist.gov/vuln/detail/CVE-2019-3844)|systemd: services with DynamicUser can get new privileges and create SGID binaries|libsystemd0|241-7~deb10u8||
 |HIGH|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libsystemd0|241-7~deb10u8|241-7~deb10u9|
-|HIGH|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|HIGH|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|HIGH|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|libtiff: integer overflow in function TIFFReadRGBATileExt of the file|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|HIGH|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|integer overflow in function TIFFReadRGBATileExt of the file|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|HIGH|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|integer overflow in function TIFFReadRGBATileExt of the file|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|HIGH|[CVE-2022-3970](https://nvd.nist.gov/vuln/detail/CVE-2022-3970)|integer overflow in function TIFFReadRGBATileExt of the file|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libtinfo6|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u3|
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libtsan0|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libtsan0|8.3.0-6||
@@ -588,11 +588,12 @@
 |HIGH|[CVE-2023-1838](https://nvd.nist.gov/vuln/detail/CVE-2023-1838)|kernel: Possible use-after-free since the two fdget() during vhost_net_set_backend()|linux-libc-dev|4.19.235-1|4.19.249-1|
 |HIGH|[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)|kernel: Use after free bug in btsdio_remove due to race condition|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-20938](https://nvd.nist.gov/vuln/detail/CVE-2023-20938)|In binder_transaction_buffer_release of binder.c, there is a possible  ...|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)|OOB access in the Linux kernel's XFS subsystem|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)|kernel: missing platform_device_put() and kfree() calls in an error path in dwc3_qcom_acpi_register_|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-23003](https://nvd.nist.gov/vuln/detail/CVE-2023-23003)|kernel: missing check for return value of hashmap__new() in the function expr__ctx_new|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)|kernel: Integer overflow in function rndis_query_oid of rndis_wlan.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)|Kernel: double free in hci_conn_cleanup of the bluetooth subsystem|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|kernel: a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NU|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NULL point|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|An issue was discovered in arch/x86/kvm/vmx/nested.c in the Linux kern ...|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
@@ -1182,7 +1183,6 @@
 |MEDIUM|[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)|libtiff: out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
 |MEDIUM|[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)|libtiff: out-of-bounds write in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff-dev|4.1.0+git191117-2~deb10u4||
-|MEDIUM|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)|LibTiff: DoS from Divide By Zero Error|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
@@ -1211,7 +1211,6 @@
 |MEDIUM|[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)|libtiff: out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
 |MEDIUM|[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)|libtiff: out-of-bounds write in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff5|4.1.0+git191117-2~deb10u4||
-|MEDIUM|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-2056](https://nvd.nist.gov/vuln/detail/CVE-2022-2056)|LibTiff: DoS from Divide By Zero Error|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
@@ -1240,7 +1239,6 @@
 |MEDIUM|[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)|libtiff: out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
 |MEDIUM|[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)|libtiff: out-of-bounds write in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiffxx5|4.1.0+git191117-2~deb10u4||
-|MEDIUM|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|241-7~deb10u8||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|241-7~deb10u8||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|241-7~deb10u8||
@@ -1328,7 +1326,7 @@
 |MEDIUM|[CVE-2022-3594](https://nvd.nist.gov/vuln/detail/CVE-2022-3594)|kernel: Rate limit overflow messages in r8152 in intr_callback|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-3621](https://nvd.nist.gov/vuln/detail/CVE-2022-3621)|kernel: nilfs2: NULL pointer dereference in nilfs_bmap_lookup_at_level in fs/nilfs2/inode.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-3628](https://nvd.nist.gov/vuln/detail/CVE-2022-3628)|kernel: a USB-accessible buffer overflow in brcmfmac|linux-libc-dev|4.19.235-1|4.19.269-1|
-|MEDIUM|[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)|kernel: vmwgfx: out-of-bounds write in vmw_kms_cursor_snoop|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)|out-of-bounds write in vmw_kms_cursor_snoop|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-3646](https://nvd.nist.gov/vuln/detail/CVE-2022-3646)|kernel: nilfs2: memory leak in nilfs_attach_log_writer in fs/nilfs2/segment.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)|kernel: xfrm_expand_policies() in net/xfrm/xfrm_policy.c can cause a refcount to be dropped twice|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)|kernel: Double-free in split_2MB_gtt_entry when function intel_gvt_dma_map_guest_page failed|linux-libc-dev|4.19.235-1||
@@ -1370,6 +1368,7 @@
 |MEDIUM|[CVE-2023-1855](https://nvd.nist.gov/vuln/detail/CVE-2023-1855)|kernel: use-after-free bug in remove function xgene_hwmon_remove|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)|kernel: Use after free in xen_9pfs_front_remove due to race condition|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1998](https://nvd.nist.gov/vuln/detail/CVE-2023-1998)|Spectre v2 SMT mitigations problem|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)|UAF during login when accessing the shost ipaddress|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-22998](https://nvd.nist.gov/vuln/detail/CVE-2023-22998)|kernel: drm/virtio: improper return value check in virtio_gpu_object_shmem_init()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-22999](https://nvd.nist.gov/vuln/detail/CVE-2023-22999)|kernel: usb: dwc3: qcom: improper return value check in dwc3_qcom_probe()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|4.19.235-1||
@@ -2441,7 +2440,8 @@
 |LOW|[CVE-2022-2520](https://nvd.nist.gov/vuln/detail/CVE-2022-2520)|libtiff: Assertion fail in rotateImage() function at tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2022-2521](https://nvd.nist.gov/vuln/detail/CVE-2022-2521)|libtiff: Invalid pointer free operation in TIFFClose() at tif_close.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2022-2953](https://nvd.nist.gov/vuln/detail/CVE-2022-2953)|libtiff: tiffcrop: heap-buffer-overflow in extractImageSection in tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
-|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|libtiff: out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
+|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
+|LOW|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2014-8130](https://nvd.nist.gov/vuln/detail/CVE-2014-8130)|libtiff: divide by zero in the tiffdither tool|libtiff5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiff5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2017-17973](https://nvd.nist.gov/vuln/detail/CVE-2017-17973)|libtiff: heap-based use after free in tiff2pdf.c:t2p_writeproc|libtiff5|4.1.0+git191117-2~deb10u4||
@@ -2456,7 +2456,8 @@
 |LOW|[CVE-2022-2520](https://nvd.nist.gov/vuln/detail/CVE-2022-2520)|libtiff: Assertion fail in rotateImage() function at tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2022-2521](https://nvd.nist.gov/vuln/detail/CVE-2022-2521)|libtiff: Invalid pointer free operation in TIFFClose() at tif_close.c|libtiff5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2022-2953](https://nvd.nist.gov/vuln/detail/CVE-2022-2953)|libtiff: tiffcrop: heap-buffer-overflow in extractImageSection in tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4||
-|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|libtiff: out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4||
+|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4||
+|LOW|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2014-8130](https://nvd.nist.gov/vuln/detail/CVE-2014-8130)|libtiff: divide by zero in the tiffdither tool|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2017-17973](https://nvd.nist.gov/vuln/detail/CVE-2017-17973)|libtiff: heap-based use after free in tiff2pdf.c:t2p_writeproc|libtiffxx5|4.1.0+git191117-2~deb10u4||
@@ -2471,7 +2472,8 @@
 |LOW|[CVE-2022-2520](https://nvd.nist.gov/vuln/detail/CVE-2022-2520)|libtiff: Assertion fail in rotateImage() function at tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2022-2521](https://nvd.nist.gov/vuln/detail/CVE-2022-2521)|libtiff: Invalid pointer free operation in TIFFClose() at tif_close.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2022-2953](https://nvd.nist.gov/vuln/detail/CVE-2022-2953)|libtiff: tiffcrop: heap-buffer-overflow in extractImageSection in tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
-|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|libtiff: out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
+|LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
+|LOW|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libtinfo6|6.1+20181013-2+deb10u2||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|241-7~deb10u8||
 |LOW|[CVE-2019-20386](https://nvd.nist.gov/vuln/detail/CVE-2019-20386)|systemd: memory leak in button_open() in login/logind-button.c when udev events are received|libudev1|241-7~deb10u8||
@@ -2698,4 +2700,4 @@
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 ***
-Date: 2023-04-19
+Date: 2023-04-20
