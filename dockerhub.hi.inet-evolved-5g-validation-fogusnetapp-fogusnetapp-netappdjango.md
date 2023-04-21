@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 19 |
 | HIGH | 235 |
-| MEDIUM | 244 |
+| MEDIUM | 245 |
 | LOW | 622 |
 | UNKNOWN | 15 |
 
@@ -231,17 +231,17 @@
 |HIGH|[CVE-2023-1118](https://nvd.nist.gov/vuln/detail/CVE-2023-1118)|kernel: use-after-free in drivers/media/rc/ene_ir.c due to race condition|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)|Use After Free vulnerability in traffic control index filter (tcindex) allows Privilege Escalation|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)|Kernel: a USB-accessible slab-out-of-bounds read in brcmfmac|linux-libc-dev|5.10.162-1||
-|HIGH|[CVE-2023-1670](https://nvd.nist.gov/vuln/detail/CVE-2023-1670)|kernel: use after free bug in xirc2ps_detach|linux-libc-dev|5.10.162-1||
-|HIGH|[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)|A use-after-free vulnerability in the Linux Kernel traffic control ind ...|linux-libc-dev|5.10.162-1||
+|HIGH|[CVE-2023-1670](https://nvd.nist.gov/vuln/detail/CVE-2023-1670)|use after free bug in xirc2ps_detach|linux-libc-dev|5.10.162-1||
+|HIGH|[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)|Use-after-free vulnerability in the Linux Kernel traffic control index filter|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-1872](https://nvd.nist.gov/vuln/detail/CVE-2023-1872)|use-after-free vulnerability in io_file_get_fixed|linux-libc-dev|5.10.162-1||
-|HIGH|[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)|kernel: Use after free bug in btsdio_remove due to race condition|linux-libc-dev|5.10.162-1||
+|HIGH|[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)|Use after free bug in btsdio_remove due to race condition|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)|OOB access in the Linux kernel's XFS subsystem|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)|kernel: missing platform_device_put() and kfree() calls in an error path in dwc3_qcom_acpi_register_|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-23003](https://nvd.nist.gov/vuln/detail/CVE-2023-23003)|kernel: missing check for return value of hashmap__new() in the function expr__ctx_new|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)|kernel: Integer overflow in function rndis_query_oid of rndis_wlan.c|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)|Kernel: double free in hci_conn_cleanup of the bluetooth subsystem|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NULL point|linux-libc-dev|5.10.162-1||
-|HIGH|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|An issue was discovered in arch/x86/kvm/vmx/nested.c in the Linux kern ...|linux-libc-dev|5.10.162-1||
+|HIGH|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|add missing consistency checks for CR0 and CR4|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
 |HIGH|[CVE-2022-27385](https://nvd.nist.gov/vuln/detail/CVE-2022-27385)|mariadb: crash in Used_tables_and_const_cache::used_tables_and_const_cache_join|mariadb-common|1:10.5.18-0+deb11u1||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-base|6.2+20201114-2||
@@ -449,11 +449,11 @@
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|247.3-7+deb11u1||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|247.3-7+deb11u1||
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2|2.9.10+dfsg-6.7+deb11u3||
-|MEDIUM|[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)|NULL dereference in xmlSchemaFixupComplexType|libxml2|2.9.10+dfsg-6.7+deb11u3||
-|MEDIUM|[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)|Hashing of empty dict strings isn't deterministic|libxml2|2.9.10+dfsg-6.7+deb11u3||
+|MEDIUM|[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)|NULL dereference in xmlSchemaFixupComplexType|libxml2|2.9.10+dfsg-6.7+deb11u3|2.9.10+dfsg-6.7+deb11u4|
+|MEDIUM|[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)|Hashing of empty dict strings isn't deterministic|libxml2|2.9.10+dfsg-6.7+deb11u3|2.9.10+dfsg-6.7+deb11u4|
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2-dev|2.9.10+dfsg-6.7+deb11u3||
-|MEDIUM|[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)|NULL dereference in xmlSchemaFixupComplexType|libxml2-dev|2.9.10+dfsg-6.7+deb11u3||
-|MEDIUM|[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)|Hashing of empty dict strings isn't deterministic|libxml2-dev|2.9.10+dfsg-6.7+deb11u3||
+|MEDIUM|[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)|NULL dereference in xmlSchemaFixupComplexType|libxml2-dev|2.9.10+dfsg-6.7+deb11u3|2.9.10+dfsg-6.7+deb11u4|
+|MEDIUM|[CVE-2023-29469](https://nvd.nist.gov/vuln/detail/CVE-2023-29469)|Hashing of empty dict strings isn't deterministic|libxml2-dev|2.9.10+dfsg-6.7+deb11u3|2.9.10+dfsg-6.7+deb11u4|
 |MEDIUM|[CVE-2019-15213](https://nvd.nist.gov/vuln/detail/CVE-2019-15213)|kernel: use-after-free caused by malicious USB device in drivers/media/usb/dvb-usb/dvb-usb-init.c|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2019-15794](https://nvd.nist.gov/vuln/detail/CVE-2019-15794)|kernel: Overlayfs in the Linux kernel and shiftfs  not restoring original value on error leading to |linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2019-16089](https://nvd.nist.gov/vuln/detail/CVE-2019-16089)|kernel: Improper return check in nbd_genl_status function in drivers/block/nbd.c|linux-libc-dev|5.10.162-1||
@@ -494,6 +494,7 @@
 |MEDIUM|[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)|kernel: Use after free in xen_9pfs_front_remove due to race condition|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-1998](https://nvd.nist.gov/vuln/detail/CVE-2023-1998)|Spectre v2 SMT mitigations problem|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)|UAF during login when accessing the shost ipaddress|linux-libc-dev|5.10.162-1||
+|MEDIUM|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-22998](https://nvd.nist.gov/vuln/detail/CVE-2023-22998)|kernel: drm/virtio: improper return value check in virtio_gpu_object_shmem_init()|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-23004](https://nvd.nist.gov/vuln/detail/CVE-2023-23004)|kernel: incorrect check for error case in the malidp_check_pages_threshold|linux-libc-dev|5.10.162-1||
@@ -1154,4 +1155,4 @@
 |UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python3.9|3.9.2-1||
 |UNKNOWN|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python3.9-minimal|3.9.2-1||
 ***
-Date: 2023-04-20
+Date: 2023-04-21
