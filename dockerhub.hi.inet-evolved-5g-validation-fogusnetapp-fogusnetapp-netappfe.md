@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 52 |
 | HIGH | 587 |
-| MEDIUM | 751 |
+| MEDIUM | 752 |
 | LOW | 1249 |
 | UNKNOWN | 52 |
 
@@ -1371,6 +1371,7 @@
 |MEDIUM|[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)|UAF during login when accessing the shost ipaddress|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-2177](https://nvd.nist.gov/vuln/detail/CVE-2023-2177)|NULL pointer dereference problem in sctp_sched_dequeue_common|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-2194](https://nvd.nist.gov/vuln/detail/CVE-2023-2194)|out-of-bounds write in xgene_slimpro_i2c_xfer()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-22998](https://nvd.nist.gov/vuln/detail/CVE-2023-22998)|kernel: drm/virtio: improper return value check in virtio_gpu_object_shmem_init()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-22999](https://nvd.nist.gov/vuln/detail/CVE-2023-22999)|kernel: usb: dwc3: qcom: improper return value check in dwc3_qcom_probe()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|4.19.235-1||
