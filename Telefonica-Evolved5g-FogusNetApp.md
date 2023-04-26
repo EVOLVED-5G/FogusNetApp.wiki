@@ -20,4 +20,4 @@
 |HIGH|[CVE-2021-32839](https://nvd.nist.gov/vuln/detail/CVE-2021-32839)|python-sqlparse: ReDoS via regular expression in StripComments filter|sqlparse|0.4.1|0.4.2|
 |MEDIUM|[CVE-2023-30608](https://nvd.nist.gov/vuln/detail/CVE-2023-30608)|Parser contains a regular expression that is vulnerable to ReDOS (Regular Expression Denial of Servi|sqlparse|0.4.1|0.4.4|
 ***
-Date: 2023-04-25
+Date: 2023-04-26
