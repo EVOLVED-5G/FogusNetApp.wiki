@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 49 |
 | HIGH | 591 |
-| MEDIUM | 755 |
+| MEDIUM | 754 |
 | LOW | 1250 |
-| UNKNOWN | 41 |
+| UNKNOWN | 48 |
 
 ***
 
@@ -1344,7 +1344,7 @@
 |MEDIUM|[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)|kernel: net: CPU soft lockup in TC mirred egress-to-ingress action|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)|kernel: use-after-free related to leaf anon_vma double reuse|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)|kernel: Information leak in l2cap_parse_conf_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.269-1|
-|MEDIUM|[CVE-2022-43750](https://nvd.nist.gov/vuln/detail/CVE-2022-43750)|kernel: memory corruption in usbmon driver|linux-libc-dev|4.19.235-1|4.19.269-1|
+|MEDIUM|[CVE-2022-43750](https://nvd.nist.gov/vuln/detail/CVE-2022-43750)|memory corruption in usbmon driver|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-4382](https://nvd.nist.gov/vuln/detail/CVE-2022-4382)|kernel: usb: use-after-free write in put_dev|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-4543](https://nvd.nist.gov/vuln/detail/CVE-2022-4543)|kernel: KASLR Prefetch Bypass Breaks KPTI|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-4662](https://nvd.nist.gov/vuln/detail/CVE-2022-4662)|kernel: Recursive locking violation in usb-storage that can cause the kernel to deadlock|linux-libc-dev|4.19.235-1|4.19.260-1|
@@ -1411,7 +1411,6 @@
 |MEDIUM|[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)|unzip: Heap out-of-bound writes and reads during conversion of wide string to local string|unzip|6.0-23+deb10u2|6.0-23+deb10u3|
 |MEDIUM|[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)|unzip: SIGSEGV during the conversion of an utf-8 string to a local string|unzip|6.0-23+deb10u2|6.0-23+deb10u3|
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|wget: authorization header disclosure on redirect|wget|1.20.1-1.1||
-|MEDIUM|[CVE-2023-2251](https://nvd.nist.gov/vuln/detail/CVE-2023-2251)|Uncaught Exception in yaml|yaml|1.10.2|2.2.2|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|golang: syscall: faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210908233432-aa78b53d3365|0.0.0-20220412211240-33da011f77ad|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|1.8.2.3||
 |LOW|[CVE-2019-18276](https://nvd.nist.gov/vuln/detail/CVE-2019-18276)|bash: when effective UID is not equal to its real UID the saved UID is not dropped|bash|5.0-4||
@@ -1479,7 +1478,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils|2.31.1-16||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |binutils|2.31.1-16||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils|2.31.1-16||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils|2.31.1-16||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils|2.31.1-16||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|binutils|2.31.1-16||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-common|2.31.1-16||
 |LOW|[CVE-2018-1000876](https://nvd.nist.gov/vuln/detail/CVE-2018-1000876)|binutils: integer overflow leads to heap-based buffer overflow in objdump|binutils-common|2.31.1-16||
@@ -1545,7 +1544,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-common|2.31.1-16||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |binutils-common|2.31.1-16||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils-common|2.31.1-16||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils-common|2.31.1-16||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils-common|2.31.1-16||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|binutils-common|2.31.1-16||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2018-1000876](https://nvd.nist.gov/vuln/detail/CVE-2018-1000876)|binutils: integer overflow leads to heap-based buffer overflow in objdump|binutils-x86-64-linux-gnu|2.31.1-16||
@@ -1611,7 +1610,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils-x86-64-linux-gnu|2.31.1-16||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils-x86-64-linux-gnu|2.31.1-16||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|bsdutils|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|bsdutils|2.33.1-0.1||
@@ -1818,7 +1817,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|libbinutils|2.31.1-16||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |libbinutils|2.31.1-16||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|libbinutils|2.31.1-16||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|libbinutils|2.31.1-16||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|libbinutils|2.31.1-16||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libblkid-dev|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid-dev|2.33.1-0.1||
@@ -2664,7 +2663,13 @@
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|uuid-dev|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.33.1-0.1||
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|bzip2|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
+|UNKNOWN|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)||git|1:2.20.1-2+deb10u3||
+|UNKNOWN|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)||git|1:2.20.1-2+deb10u3||
+|UNKNOWN|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)||git|1:2.20.1-2+deb10u3||
 |UNKNOWN|[DLA-3239-2](https://nvd.nist.gov/vuln/detail/DLA-3239-2)|git - regression update|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u6|
+|UNKNOWN|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)||git-man|1:2.20.1-2+deb10u3||
+|UNKNOWN|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)||git-man|1:2.20.1-2+deb10u3||
+|UNKNOWN|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)||git-man|1:2.20.1-2+deb10u3||
 |UNKNOWN|[DLA-3239-2](https://nvd.nist.gov/vuln/detail/DLA-3239-2)|git - regression update|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u6|
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
@@ -2694,6 +2699,7 @@
 |UNKNOWN|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)||linux-libc-dev|4.19.235-1||
 |UNKNOWN|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)||linux-libc-dev|4.19.235-1||
 |UNKNOWN|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)||linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)|The specific flaw exists within the DPT I2O Controller driver. The iss ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[CVE-2023-31081](https://nvd.nist.gov/vuln/detail/CVE-2023-31081)|An issue was discovered in drivers/media/test-drivers/vidtv/vidtv_brid ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[CVE-2023-31082](https://nvd.nist.gov/vuln/detail/CVE-2023-31082)|An issue was discovered in drivers/tty/n_gsm.c in the Linux kernel 6.2 ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)|An issue was discovered in drivers/bluetooth/hci_ldisc.c in the Linux  ...|linux-libc-dev|4.19.235-1||
@@ -2705,4 +2711,4 @@
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 ***
-Date: 2023-04-25
+Date: 2023-04-26

@@ -10,7 +10,7 @@
 | HIGH | 246 |
 | MEDIUM | 247 |
 | LOW | 623 |
-| UNKNOWN | 8 |
+| UNKNOWN | 15 |
 
 ***
 
@@ -528,7 +528,7 @@
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python3.9-minimal|3.9.2-1||
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|wget: authorization header disclosure on redirect|wget|1.21-1+deb11u1||
 |MEDIUM|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.07|
-|MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|python-cryptography: memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
+|MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
 |MEDIUM|[CVE-2023-30608](https://nvd.nist.gov/vuln/detail/CVE-2023-30608)|Parser contains a regular expression that is vulnerable to ReDOS (Regular Expression Denial of Servi|sqlparse|0.4.1|0.4.4|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|2.2.4||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils|2.35.2-2||
@@ -550,7 +550,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils|2.35.2-2||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |binutils|2.35.2-2||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils|2.35.2-2||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils|2.35.2-2||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils|2.35.2-2||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|binutils|2.35.2-2||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-common|2.35.2-2||
 |LOW|[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)|binutils: Uncontrolled Resource Consumption in remember_Ktype in cplus-dem.c|binutils-common|2.35.2-2||
@@ -571,7 +571,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-common|2.35.2-2||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |binutils-common|2.35.2-2||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils-common|2.35.2-2||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils-common|2.35.2-2||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils-common|2.35.2-2||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|binutils-common|2.35.2-2||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-x86-64-linux-gnu|2.35.2-2||
 |LOW|[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)|binutils: Uncontrolled Resource Consumption in remember_Ktype in cplus-dem.c|binutils-x86-64-linux-gnu|2.35.2-2||
@@ -592,7 +592,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-x86-64-linux-gnu|2.35.2-2||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |binutils-x86-64-linux-gnu|2.35.2-2||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils-x86-64-linux-gnu|2.35.2-2||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils-x86-64-linux-gnu|2.35.2-2||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils-x86-64-linux-gnu|2.35.2-2||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|binutils-x86-64-linux-gnu|2.35.2-2||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|bsdutils|2.36.1-8+deb11u1||
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.32-4||
@@ -665,7 +665,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|libbinutils|2.35.2-2||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |libbinutils|2.35.2-2||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|libbinutils|2.35.2-2||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|libbinutils|2.35.2-2||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|libbinutils|2.35.2-2||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|libbinutils|2.35.2-2||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid-dev|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid1|2.36.1-8+deb11u1||
@@ -752,7 +752,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|libctf-nobfd0|2.35.2-2||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |libctf-nobfd0|2.35.2-2||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|libctf-nobfd0|2.35.2-2||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|libctf-nobfd0|2.35.2-2||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|libctf-nobfd0|2.35.2-2||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|libctf-nobfd0|2.35.2-2||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|libctf0|2.35.2-2||
 |LOW|[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)|binutils: Uncontrolled Resource Consumption in remember_Ktype in cplus-dem.c|libctf0|2.35.2-2||
@@ -773,7 +773,7 @@
 |LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|libctf0|2.35.2-2||
 |LOW|[CVE-2022-38533](https://nvd.nist.gov/vuln/detail/CVE-2022-38533)|binutils: heap-based buffer overflow in bfd_getl32() when called by strip_main() in objcopy.c via a |libctf0|2.35.2-2||
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|libctf0|2.35.2-2||
-|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|binutils: Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|libctf0|2.35.2-2||
+|LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|libctf0|2.35.2-2||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|libctf0|2.35.2-2||
 |LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl3-gnutls|7.74.0-1.3+deb11u7||
 |LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl3-gnutls|7.74.0-1.3+deb11u7||
@@ -1153,13 +1153,20 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
+|UNKNOWN|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)||git|1:2.30.2-1+deb11u2||
+|UNKNOWN|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)||git|1:2.30.2-1+deb11u2||
+|UNKNOWN|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)||git|1:2.30.2-1+deb11u2||
+|UNKNOWN|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)||git-man|1:2.30.2-1+deb11u2||
+|UNKNOWN|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)||git-man|1:2.30.2-1+deb11u2||
+|UNKNOWN|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)||git-man|1:2.30.2-1+deb11u2||
 |UNKNOWN|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)||linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)||linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)||linux-libc-dev|5.10.162-1||
+|UNKNOWN|[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)|The specific flaw exists within the DPT I2O Controller driver. The iss ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31081](https://nvd.nist.gov/vuln/detail/CVE-2023-31081)|An issue was discovered in drivers/media/test-drivers/vidtv/vidtv_brid ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31082](https://nvd.nist.gov/vuln/detail/CVE-2023-31082)|An issue was discovered in drivers/tty/n_gsm.c in the Linux kernel 6.2 ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)|An issue was discovered in drivers/bluetooth/hci_ldisc.c in the Linux  ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31084](https://nvd.nist.gov/vuln/detail/CVE-2023-31084)|An issue was discovered in drivers/media/dvb-core/dvb_frontend.c in th ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31085](https://nvd.nist.gov/vuln/detail/CVE-2023-31085)|An issue was discovered in drivers/mtd/ubi/cdev.c in the Linux kernel  ...|linux-libc-dev|5.10.162-1||
 ***
-Date: 2023-04-25
+Date: 2023-04-26
