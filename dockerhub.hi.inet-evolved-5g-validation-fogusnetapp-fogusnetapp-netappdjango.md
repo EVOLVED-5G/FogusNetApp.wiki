@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 19 |
-| HIGH | 246 |
-| MEDIUM | 247 |
+| HIGH | 250 |
+| MEDIUM | 251 |
 | LOW | 623 |
-| UNKNOWN | 15 |
+| UNKNOWN | 8 |
 
 ***
 
@@ -45,6 +45,10 @@
 |HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|curl|7.74.0-1.3+deb11u7||
 |HIGH|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|curl|7.74.0-1.3+deb11u7||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|e2fsprogs|1.46.2-2||
+|HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git|1:2.30.2-1+deb11u2||
+|HIGH|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)|arbitrary configuration injection when renaming or deleting a section from a configuration file|git|1:2.30.2-1+deb11u2||
+|HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git-man|1:2.30.2-1+deb11u2||
+|HIGH|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)|arbitrary configuration injection when renaming or deleting a section from a configuration file|git-man|1:2.30.2-1+deb11u2||
 |HIGH|[CVE-2021-20309](https://nvd.nist.gov/vuln/detail/CVE-2021-20309)|ImagemMagick: Division by zero in WaveImage() of MagickCore/visual-effects.c|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
 |HIGH|[CVE-2021-20312](https://nvd.nist.gov/vuln/detail/CVE-2021-20312)|ImageMagick: Integer overflow in WriteTHUMBNAILImage of coders/thumbnail.c|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
 |HIGH|[CVE-2021-20313](https://nvd.nist.gov/vuln/detail/CVE-2021-20313)|ImageMagick: Cipher leak when the calculating signatures in TransformSignatureof MagickCore/signatur|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -232,7 +236,7 @@
 |HIGH|[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)|kernel: data races around sk->sk_prot|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)|TLB flush operations are mishandled in certain KVM_VCPU_PREEMPTED leading to guest malfunctioning|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2022-4379](https://nvd.nist.gov/vuln/detail/CVE-2022-4379)|kernel: use-after-free in __nfs42_ssc_open() in fs/nfs/nfs4file.c leading to remote Denial of Servic|linux-libc-dev|5.10.162-1||
-|HIGH|[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)|kernel: nfsd buffer overflow by RPC message over TCP with garbage data|linux-libc-dev|5.10.162-1||
+|HIGH|[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)|nfsd buffer overflow by RPC message over TCP with garbage data|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-0386](https://nvd.nist.gov/vuln/detail/CVE-2023-0386)|FUSE filesystem low-privileged user privileges escalation|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-0461](https://nvd.nist.gov/vuln/detail/CVE-2023-0461)|use-after-free in listening ULP sockets|linux-libc-dev|5.10.162-1||
 |HIGH|[CVE-2023-1077](https://nvd.nist.gov/vuln/detail/CVE-2023-1077)|kernel: Type confusion in pick_next_rt_entity()|linux-libc-dev|5.10.162-1||
@@ -285,6 +289,8 @@
 |HIGH|[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)|remote attackers can cause  denial of service via attacker controlled input to wheel cli|wheel|0.36.2|0.38.1|
 |MEDIUM|[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)|curl: HSTS amnesia with --parallel|curl|7.74.0-1.3+deb11u7||
 |MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|curl|7.74.0-1.3+deb11u7||
+|MEDIUM|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)|malicious placement of crafted messages when git was compiled with runtime prefix|git|1:2.30.2-1+deb11u2||
+|MEDIUM|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)|malicious placement of crafted messages when git was compiled with runtime prefix|git-man|1:2.30.2-1+deb11u2||
 |MEDIUM|[CVE-2021-20241](https://nvd.nist.gov/vuln/detail/CVE-2021-20241)|ImageMagick: Division by zero in WriteJP2Image() in coders/jp2.c|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20243](https://nvd.nist.gov/vuln/detail/CVE-2021-20243)|ImageMagick: Division by zero in GetResizeFilterWeight in MagickCore/resize.c|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
 |MEDIUM|[CVE-2021-20244](https://nvd.nist.gov/vuln/detail/CVE-2021-20244)|ImageMagick: Division by zero in ImplodeImage in MagickCore/visual-effects.c|imagemagick|8:6.9.11.60+dfsg-1.3+deb11u1||
@@ -483,12 +489,12 @@
 |MEDIUM|[CVE-2022-3108](https://nvd.nist.gov/vuln/detail/CVE-2022-3108)|Kernel: kmemdup's return value not checked|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-3114](https://nvd.nist.gov/vuln/detail/CVE-2022-3114)|Kernel: Unchecked kcalloc return leads to null pointer dereference.|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-3344](https://nvd.nist.gov/vuln/detail/CVE-2022-3344)|kernel: KVM: SVM: nested shutdown interception could lead to host crash|linux-libc-dev|5.10.162-1||
-|MEDIUM|[CVE-2022-3523](https://nvd.nist.gov/vuln/detail/CVE-2022-3523)|Kernel: race when faulting a device private page in memory manager|linux-libc-dev|5.10.162-1||
+|MEDIUM|[CVE-2022-3523](https://nvd.nist.gov/vuln/detail/CVE-2022-3523)|race when faulting a device private page in memory manager|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)|kernel: Double-free in split_2MB_gtt_entry when function intel_gvt_dma_map_guest_page failed|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-38457](https://nvd.nist.gov/vuln/detail/CVE-2022-38457)|use-after-free in vmw_cmd_res_check|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-40133](https://nvd.nist.gov/vuln/detail/CVE-2022-40133)|kernel: vmwgfx: use-after-free in vmw_execbuf_tie_context|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-4129](https://nvd.nist.gov/vuln/detail/CVE-2022-4129)|kernel: l2tp: missing lock when clearing sk_user_data can lead to NULL pointer dereference|linux-libc-dev|5.10.162-1||
-|MEDIUM|[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)|kernel: net: CPU soft lockup in TC mirred egress-to-ingress action|linux-libc-dev|5.10.162-1||
+|MEDIUM|[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)|CPU soft lockup in TC mirred egress-to-ingress action|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-4382](https://nvd.nist.gov/vuln/detail/CVE-2022-4382)|kernel: usb: use-after-free write in put_dev|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2022-4543](https://nvd.nist.gov/vuln/detail/CVE-2022-4543)|kernel: KASLR Prefetch Bypass Breaks KPTI|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-0160](https://nvd.nist.gov/vuln/detail/CVE-2023-0160)|kernel: possibility of deadlock in libbpf function sock_hash_delete_elem|linux-libc-dev|5.10.162-1||
@@ -504,9 +510,11 @@
 |MEDIUM|[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)|kernel: Use after free in xen_9pfs_front_remove due to race condition|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-1990](https://nvd.nist.gov/vuln/detail/CVE-2023-1990)|kernel: Use after free bug in ndlc_remove due to race condition|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-1998](https://nvd.nist.gov/vuln/detail/CVE-2023-1998)|Spectre v2 SMT mitigations problem|linux-libc-dev|5.10.162-1||
+|MEDIUM|[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)|The specific flaw exists within the DPT I2O Controller driver. The iss ...|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)|UAF during login when accessing the shost ipaddress|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-2194](https://nvd.nist.gov/vuln/detail/CVE-2023-2194)|out-of-bounds write in xgene_slimpro_i2c_xfer()|linux-libc-dev|5.10.162-1||
+|MEDIUM|[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)|A possible deadlock in dm_get_inactive_table in dm- ioctl.c leads to dos|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-22998](https://nvd.nist.gov/vuln/detail/CVE-2023-22998)|kernel: drm/virtio: improper return value check in virtio_gpu_object_shmem_init()|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|5.10.162-1||
 |MEDIUM|[CVE-2023-23004](https://nvd.nist.gov/vuln/detail/CVE-2023-23004)|kernel: incorrect check for error case in the malidp_check_pages_threshold|linux-libc-dev|5.10.162-1||
@@ -1153,20 +1161,13 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
-|UNKNOWN|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)||git|1:2.30.2-1+deb11u2||
-|UNKNOWN|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)||git|1:2.30.2-1+deb11u2||
-|UNKNOWN|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)||git|1:2.30.2-1+deb11u2||
-|UNKNOWN|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)||git-man|1:2.30.2-1+deb11u2||
-|UNKNOWN|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)||git-man|1:2.30.2-1+deb11u2||
-|UNKNOWN|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)||git-man|1:2.30.2-1+deb11u2||
-|UNKNOWN|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)||linux-libc-dev|5.10.162-1||
+|UNKNOWN|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)|A speculative pointer dereference problem exists in the Linux Kernel o ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)||linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)||linux-libc-dev|5.10.162-1||
-|UNKNOWN|[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)|The specific flaw exists within the DPT I2O Controller driver. The iss ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31081](https://nvd.nist.gov/vuln/detail/CVE-2023-31081)|An issue was discovered in drivers/media/test-drivers/vidtv/vidtv_brid ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31082](https://nvd.nist.gov/vuln/detail/CVE-2023-31082)|An issue was discovered in drivers/tty/n_gsm.c in the Linux kernel 6.2 ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)|An issue was discovered in drivers/bluetooth/hci_ldisc.c in the Linux  ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31084](https://nvd.nist.gov/vuln/detail/CVE-2023-31084)|An issue was discovered in drivers/media/dvb-core/dvb_frontend.c in th ...|linux-libc-dev|5.10.162-1||
 |UNKNOWN|[CVE-2023-31085](https://nvd.nist.gov/vuln/detail/CVE-2023-31085)|An issue was discovered in drivers/mtd/ubi/cdev.c in the Linux kernel  ...|linux-libc-dev|5.10.162-1||
 ***
-Date: 2023-04-26
+Date: 2023-04-27
