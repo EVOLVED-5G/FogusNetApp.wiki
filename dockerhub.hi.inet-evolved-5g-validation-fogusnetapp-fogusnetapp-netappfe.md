@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 49 |
-| HIGH | 604 |
-| MEDIUM | 764 |
+| HIGH | 602 |
+| MEDIUM | 765 |
 | LOW | 1252 |
-| UNKNOWN | 39 |
+| UNKNOWN | 41 |
 
 ***
 
@@ -585,8 +585,6 @@
 |HIGH|[CVE-2023-0030](https://nvd.nist.gov/vuln/detail/CVE-2023-0030)|kernel: Use after Free in nvkm_vmm_pfn_map|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0266](https://nvd.nist.gov/vuln/detail/CVE-2023-0266)|Move rwsem lock inside snd_ctl_elem_read to prevent UAF|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-0386](https://nvd.nist.gov/vuln/detail/CVE-2023-0386)|FUSE filesystem low-privileged user privileges escalation|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)|A speculative pointer dereference problem exists in the Linux Kernel o ...|linux-libc-dev|4.19.235-1|4.19.282-1|
-|HIGH|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)||linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-0461](https://nvd.nist.gov/vuln/detail/CVE-2023-0461)|use-after-free in listening ULP sockets|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-1077](https://nvd.nist.gov/vuln/detail/CVE-2023-1077)|kernel: Type confusion in pick_next_rt_entity()|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)|kernel: Heap OOB Write in rds_rm_zerocopy_callback()|linux-libc-dev|4.19.235-1|4.19.282-1|
@@ -1397,6 +1395,7 @@
 |MEDIUM|[CVE-2023-23039](https://nvd.nist.gov/vuln/detail/CVE-2023-23039)|kernel: tty: vcc: race condition leading to use-after-free in vcc_open()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)|kernel: slab-out-of-bounds read vulnerabilities in cbq_classify|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)|Kernel: denial of service in atm_tc_enqueue in net/sched/sch_atm.c due to type confusion|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-2483](https://nvd.nist.gov/vuln/detail/CVE-2023-2483)|race condition leading to use-after-free in emac_remove()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)|double free on sysctl allocation failure|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)|Kernel: A denial of service issue in  az6027 driver in drivers/media/usb/dev-usb/az6027.c|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|missing consistency checks for CR0 and CR4|linux-libc-dev|4.19.235-1|4.19.282-1|
@@ -2716,6 +2715,8 @@
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
+|UNKNOWN|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)|A speculative pointer dereference problem exists in the Linux Kernel o ...|linux-libc-dev|4.19.235-1|4.19.282-1|
+|UNKNOWN|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)||linux-libc-dev|4.19.235-1|4.19.282-1|
 |UNKNOWN|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)||linux-libc-dev|4.19.235-1||
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
