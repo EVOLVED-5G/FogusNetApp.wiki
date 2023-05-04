@@ -68,7 +68,7 @@
 |CRITICAL|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header extra fie|zlib1g|1:1.2.11.dfsg-1+deb10u1|1:1.2.11.dfsg-1+deb10u2|
 |CRITICAL|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header extra fie|zlib1g-dev|1:1.2.11.dfsg-1+deb10u1|1:1.2.11.dfsg-1+deb10u2|
 |HIGH|[CVE-2022-3715](https://nvd.nist.gov/vuln/detail/CVE-2022-3715)|a heap-buffer-overflow in valid_parameter_transform|bash|5.0-4||
-|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|comerr-dev|1.44.5-1+deb10u3||
+|HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|comerr-dev|2.1-1.44.5-1+deb10u3||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|cpp-8|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|cpp-8|8.3.0-6||
 |HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|curl|7.64.0-4+deb10u6||
@@ -168,13 +168,13 @@
 |HIGH|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
 |HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl4|7.64.0-4+deb10u6||
 |HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl4-openssl-dev|7.64.0-4+deb10u6||
-|HIGH|[CVE-2020-21598](https://nvd.nist.gov/vuln/detail/CVE-2020-21598)|libde265 v1.0.4 contains a heap buffer overflow in the ff_hevc_put_unw ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|HIGH|[CVE-2021-36409](https://nvd.nist.gov/vuln/detail/CVE-2021-36409)|There is an Assertion `scaling_list_pred_matrix_id_delta==1' failed at ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|HIGH|[CVE-2022-47655](https://nvd.nist.gov/vuln/detail/CVE-2022-47655)|Libde265 1.0.9 is vulnerable to Buffer Overflow in function void put_q ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|HIGH|[CVE-2022-47664](https://nvd.nist.gov/vuln/detail/CVE-2022-47664)|Libde265 1.0.9 is vulnerable to Buffer Overflow in ff_hevc_put_hevc_qp ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|HIGH|[CVE-2022-47665](https://nvd.nist.gov/vuln/detail/CVE-2022-47665)|Libde265 1.0.9 has a heap buffer overflow vulnerability in de265_image ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|HIGH|[CVE-2023-25221](https://nvd.nist.gov/vuln/detail/CVE-2023-25221)|Libde265 v1.0.10 was discovered to contain a heap-buffer-overflow vuln ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|HIGH|[CVE-2023-27103](https://nvd.nist.gov/vuln/detail/CVE-2023-27103)|Libde265 v1.0.11 was discovered to contain a heap buffer overflow via  ...|libde265-0|1.0.3-1||
+|HIGH|[CVE-2020-21598](https://nvd.nist.gov/vuln/detail/CVE-2020-21598)|libde265 v1.0.4 contains a heap buffer overflow in the ff_hevc_put_unw ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|HIGH|[CVE-2021-36409](https://nvd.nist.gov/vuln/detail/CVE-2021-36409)|There is an Assertion `scaling_list_pred_matrix_id_delta==1' failed at ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|HIGH|[CVE-2022-47655](https://nvd.nist.gov/vuln/detail/CVE-2022-47655)|Libde265 1.0.9 is vulnerable to Buffer Overflow in function void put_q ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|HIGH|[CVE-2022-47664](https://nvd.nist.gov/vuln/detail/CVE-2022-47664)|Libde265 1.0.9 is vulnerable to Buffer Overflow in ff_hevc_put_hevc_qp ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|HIGH|[CVE-2022-47665](https://nvd.nist.gov/vuln/detail/CVE-2022-47665)|Libde265 1.0.9 has a heap buffer overflow vulnerability in de265_image ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|HIGH|[CVE-2023-25221](https://nvd.nist.gov/vuln/detail/CVE-2023-25221)|Libde265 v1.0.10 was discovered to contain a heap-buffer-overflow vuln ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|HIGH|[CVE-2023-27103](https://nvd.nist.gov/vuln/detail/CVE-2023-27103)|Libde265 v1.0.11 was discovered to contain a heap buffer overflow via  ...|libde265-0|1.0.3-1+b1||
 |HIGH|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|a use-after-free in the doContent function in xmlparse.c|libexpat1|2.2.6-2+deb10u4|2.2.6-2+deb10u5|
 |HIGH|[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)|expat: use-after free caused by overeager destruction of a shared DTD in XML_ExternalEntityParserCre|libexpat1|2.2.6-2+deb10u4|2.2.6-2+deb10u6|
 |HIGH|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|a use-after-free in the doContent function in xmlparse.c|libexpat1-dev|2.2.6-2+deb10u4|2.2.6-2+deb10u5|
@@ -189,8 +189,8 @@
 |HIGH|[CVE-2022-25308](https://nvd.nist.gov/vuln/detail/CVE-2022-25308)|fribidi: Stack based buffer overflow|libfribidi0|1.0.5-3.1+deb10u1|1.0.5-3.1+deb10u2|
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libgcc-8-dev|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libgcc-8-dev|8.3.0-6||
-|HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libgcc1|8.3.0-6||
-|HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libgcc1|8.3.0-6||
+|HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libgcc1|1:8.3.0-6||
+|HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libgcc1|1:8.3.0-6||
 |HIGH|[CVE-2021-33560](https://nvd.nist.gov/vuln/detail/CVE-2021-33560)|libgcrypt: mishandles ElGamal encryption because it lacks exponent blinding to address a side-channe|libgcrypt20|1.8.4-5+deb10u1||
 |HIGH|[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)|gnutls: Double free during gnutls_pkcs7_verify|libgnutls-dane0|3.6.7-4+deb10u7|3.6.7-4+deb10u9|
 |HIGH|[CVE-2023-0361](https://nvd.nist.gov/vuln/detail/CVE-2023-0361)|timing side-channel in the TLS RSA key exchange code|libgnutls-dane0|3.6.7-4+deb10u7|3.6.7-4+deb10u10|
@@ -781,45 +781,45 @@
 |MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|curl: Use-after-free triggered by an HTTP proxy deny response|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u5|
 |MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
-|MEDIUM|[CVE-2020-21595](https://nvd.nist.gov/vuln/detail/CVE-2020-21595)|libde265 v1.0.4 contains a heap buffer overflow in the mc_luma functio ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2020-21596](https://nvd.nist.gov/vuln/detail/CVE-2020-21596)|libde265 v1.0.4 contains a global buffer overflow in the decode_CABAC_ ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2020-21597](https://nvd.nist.gov/vuln/detail/CVE-2020-21597)|libde265 v1.0.4 contains a heap buffer overflow in the mc_chroma funct ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2020-21599](https://nvd.nist.gov/vuln/detail/CVE-2020-21599)|libde265 v1.0.4 contains a heap buffer overflow in the de265_image::av ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2020-21600](https://nvd.nist.gov/vuln/detail/CVE-2020-21600)|libde265 v1.0.4 contains a heap buffer overflow in the put_weighted_pr ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2020-21601](https://nvd.nist.gov/vuln/detail/CVE-2020-21601)|libde265 v1.0.4 contains a stack buffer overflow in the put_qpel_fallb ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2020-21602](https://nvd.nist.gov/vuln/detail/CVE-2020-21602)|libde265 v1.0.4 contains a heap buffer overflow in the put_weighted_bi ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2020-21603](https://nvd.nist.gov/vuln/detail/CVE-2020-21603)|libde265 v1.0.4 contains a heap buffer overflow in the put_qpel_0_0_fa ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2020-21604](https://nvd.nist.gov/vuln/detail/CVE-2020-21604)|libde265 v1.0.4 contains a heap buffer overflow fault in the _mm_loadl ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2020-21605](https://nvd.nist.gov/vuln/detail/CVE-2020-21605)|libde265 v1.0.4 contains a segmentation fault in the apply_sao_interna ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2020-21606](https://nvd.nist.gov/vuln/detail/CVE-2020-21606)|libde265 v1.0.4 contains a heap buffer overflow fault in the put_epel_ ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2021-35452](https://nvd.nist.gov/vuln/detail/CVE-2021-35452)|An Incorrect Access Control vulnerability exists in libde265 v1.0.8 du ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2021-36408](https://nvd.nist.gov/vuln/detail/CVE-2021-36408)|An issue was discovered in libde265 v1.0.8.There is a Heap-use-after-f ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2021-36410](https://nvd.nist.gov/vuln/detail/CVE-2021-36410)|A stack-buffer-overflow exists in libde265 v1.0.8 via fallback-motion. ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2021-36411](https://nvd.nist.gov/vuln/detail/CVE-2021-36411)|An issue has been found in libde265 v1.0.8 due to incorrect access con ...|libde265-0|1.0.3-1|1.0.3-1+deb10u1|
-|MEDIUM|[CVE-2022-43235](https://nvd.nist.gov/vuln/detail/CVE-2022-43235)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43236](https://nvd.nist.gov/vuln/detail/CVE-2022-43236)|Libde265 v1.0.8 was discovered to contain a stack-buffer-overflow vuln ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43237](https://nvd.nist.gov/vuln/detail/CVE-2022-43237)|Libde265 v1.0.8 was discovered to contain a stack-buffer-overflow vuln ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43238](https://nvd.nist.gov/vuln/detail/CVE-2022-43238)|Libde265 v1.0.8 was discovered to contain an unknown crash via ff_hevc ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43239](https://nvd.nist.gov/vuln/detail/CVE-2022-43239)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43240](https://nvd.nist.gov/vuln/detail/CVE-2022-43240)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43241](https://nvd.nist.gov/vuln/detail/CVE-2022-43241)|Libde265 v1.0.8 was discovered to contain an unknown crash via ff_hevc ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43242](https://nvd.nist.gov/vuln/detail/CVE-2022-43242)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43243](https://nvd.nist.gov/vuln/detail/CVE-2022-43243)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43244](https://nvd.nist.gov/vuln/detail/CVE-2022-43244)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43245](https://nvd.nist.gov/vuln/detail/CVE-2022-43245)|Libde265 v1.0.8 was discovered to contain a segmentation violation via ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43248](https://nvd.nist.gov/vuln/detail/CVE-2022-43248)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43249](https://nvd.nist.gov/vuln/detail/CVE-2022-43249)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43250](https://nvd.nist.gov/vuln/detail/CVE-2022-43250)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43252](https://nvd.nist.gov/vuln/detail/CVE-2022-43252)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2022-43253](https://nvd.nist.gov/vuln/detail/CVE-2022-43253)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1|1.0.3-1+deb10u3|
-|MEDIUM|[CVE-2023-24751](https://nvd.nist.gov/vuln/detail/CVE-2023-24751)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|MEDIUM|[CVE-2023-24752](https://nvd.nist.gov/vuln/detail/CVE-2023-24752)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|MEDIUM|[CVE-2023-24754](https://nvd.nist.gov/vuln/detail/CVE-2023-24754)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|MEDIUM|[CVE-2023-24755](https://nvd.nist.gov/vuln/detail/CVE-2023-24755)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|MEDIUM|[CVE-2023-24756](https://nvd.nist.gov/vuln/detail/CVE-2023-24756)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|MEDIUM|[CVE-2023-24757](https://nvd.nist.gov/vuln/detail/CVE-2023-24757)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|MEDIUM|[CVE-2023-24758](https://nvd.nist.gov/vuln/detail/CVE-2023-24758)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1|1.0.11-0+deb10u4|
-|MEDIUM|[CVE-2023-27102](https://nvd.nist.gov/vuln/detail/CVE-2023-27102)|Libde265 v1.0.11 was discovered to contain a segmentation violation vi ...|libde265-0|1.0.3-1||
+|MEDIUM|[CVE-2020-21595](https://nvd.nist.gov/vuln/detail/CVE-2020-21595)|libde265 v1.0.4 contains a heap buffer overflow in the mc_luma functio ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2020-21596](https://nvd.nist.gov/vuln/detail/CVE-2020-21596)|libde265 v1.0.4 contains a global buffer overflow in the decode_CABAC_ ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2020-21597](https://nvd.nist.gov/vuln/detail/CVE-2020-21597)|libde265 v1.0.4 contains a heap buffer overflow in the mc_chroma funct ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2020-21599](https://nvd.nist.gov/vuln/detail/CVE-2020-21599)|libde265 v1.0.4 contains a heap buffer overflow in the de265_image::av ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2020-21600](https://nvd.nist.gov/vuln/detail/CVE-2020-21600)|libde265 v1.0.4 contains a heap buffer overflow in the put_weighted_pr ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2020-21601](https://nvd.nist.gov/vuln/detail/CVE-2020-21601)|libde265 v1.0.4 contains a stack buffer overflow in the put_qpel_fallb ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2020-21602](https://nvd.nist.gov/vuln/detail/CVE-2020-21602)|libde265 v1.0.4 contains a heap buffer overflow in the put_weighted_bi ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2020-21603](https://nvd.nist.gov/vuln/detail/CVE-2020-21603)|libde265 v1.0.4 contains a heap buffer overflow in the put_qpel_0_0_fa ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2020-21604](https://nvd.nist.gov/vuln/detail/CVE-2020-21604)|libde265 v1.0.4 contains a heap buffer overflow fault in the _mm_loadl ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2020-21605](https://nvd.nist.gov/vuln/detail/CVE-2020-21605)|libde265 v1.0.4 contains a segmentation fault in the apply_sao_interna ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2020-21606](https://nvd.nist.gov/vuln/detail/CVE-2020-21606)|libde265 v1.0.4 contains a heap buffer overflow fault in the put_epel_ ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2021-35452](https://nvd.nist.gov/vuln/detail/CVE-2021-35452)|An Incorrect Access Control vulnerability exists in libde265 v1.0.8 du ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2021-36408](https://nvd.nist.gov/vuln/detail/CVE-2021-36408)|An issue was discovered in libde265 v1.0.8.There is a Heap-use-after-f ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2021-36410](https://nvd.nist.gov/vuln/detail/CVE-2021-36410)|A stack-buffer-overflow exists in libde265 v1.0.8 via fallback-motion. ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2021-36411](https://nvd.nist.gov/vuln/detail/CVE-2021-36411)|An issue has been found in libde265 v1.0.8 due to incorrect access con ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
+|MEDIUM|[CVE-2022-43235](https://nvd.nist.gov/vuln/detail/CVE-2022-43235)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43236](https://nvd.nist.gov/vuln/detail/CVE-2022-43236)|Libde265 v1.0.8 was discovered to contain a stack-buffer-overflow vuln ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43237](https://nvd.nist.gov/vuln/detail/CVE-2022-43237)|Libde265 v1.0.8 was discovered to contain a stack-buffer-overflow vuln ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43238](https://nvd.nist.gov/vuln/detail/CVE-2022-43238)|Libde265 v1.0.8 was discovered to contain an unknown crash via ff_hevc ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43239](https://nvd.nist.gov/vuln/detail/CVE-2022-43239)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43240](https://nvd.nist.gov/vuln/detail/CVE-2022-43240)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43241](https://nvd.nist.gov/vuln/detail/CVE-2022-43241)|Libde265 v1.0.8 was discovered to contain an unknown crash via ff_hevc ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43242](https://nvd.nist.gov/vuln/detail/CVE-2022-43242)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43243](https://nvd.nist.gov/vuln/detail/CVE-2022-43243)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43244](https://nvd.nist.gov/vuln/detail/CVE-2022-43244)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43245](https://nvd.nist.gov/vuln/detail/CVE-2022-43245)|Libde265 v1.0.8 was discovered to contain a segmentation violation via ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43248](https://nvd.nist.gov/vuln/detail/CVE-2022-43248)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43249](https://nvd.nist.gov/vuln/detail/CVE-2022-43249)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43250](https://nvd.nist.gov/vuln/detail/CVE-2022-43250)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43252](https://nvd.nist.gov/vuln/detail/CVE-2022-43252)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2022-43253](https://nvd.nist.gov/vuln/detail/CVE-2022-43253)|Libde265 v1.0.8 was discovered to contain a heap-buffer-overflow vulne ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
+|MEDIUM|[CVE-2023-24751](https://nvd.nist.gov/vuln/detail/CVE-2023-24751)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24752](https://nvd.nist.gov/vuln/detail/CVE-2023-24752)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24754](https://nvd.nist.gov/vuln/detail/CVE-2023-24754)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24755](https://nvd.nist.gov/vuln/detail/CVE-2023-24755)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24756](https://nvd.nist.gov/vuln/detail/CVE-2023-24756)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24757](https://nvd.nist.gov/vuln/detail/CVE-2023-24757)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-24758](https://nvd.nist.gov/vuln/detail/CVE-2023-24758)|libde265 v1.0.10 was discovered to contain a NULL pointer dereference  ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
+|MEDIUM|[CVE-2023-27102](https://nvd.nist.gov/vuln/detail/CVE-2023-27102)|Libde265 v1.0.11 was discovered to contain a segmentation violation vi ...|libde265-0|1.0.3-1+b1||
 |MEDIUM|[CVE-2022-25309](https://nvd.nist.gov/vuln/detail/CVE-2022-25309)|fribidi: Heap-buffer-overflow in fribidi_cap_rtl_to_unicode|libfribidi0|1.0.5-3.1+deb10u1|1.0.5-3.1+deb10u2|
 |MEDIUM|[CVE-2022-25310](https://nvd.nist.gov/vuln/detail/CVE-2022-25310)|fribidi: SEGV in fribidi_remove_bidi_marks|libfribidi0|1.0.5-3.1+deb10u1|1.0.5-3.1+deb10u2|
 |MEDIUM|[CVE-2019-13627](https://nvd.nist.gov/vuln/detail/CVE-2019-13627)|libgcrypt: ECDSA timing attack allowing private key leak|libgcrypt20|1.8.4-5+deb10u1||
@@ -1635,8 +1635,8 @@
 |LOW|[CVE-2022-4285](https://nvd.nist.gov/vuln/detail/CVE-2022-4285)|binutils: NULL pointer dereference in _bfd_elf_get_symbol_version_string leads to segfault|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2023-1579](https://nvd.nist.gov/vuln/detail/CVE-2023-1579)|Heap-buffer-overflow binutils-gdb/bfd/libbfd.c in bfd_getl64|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|binutils-x86-64-linux-gnu|2.31.1-16||
-|LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|bsdutils|2.33.1-0.1||
-|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|bsdutils|2.33.1-0.1||
+|LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|bsdutils|1:2.33.1-0.1||
+|LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|bsdutils|1:2.33.1-0.1||
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.30-3||
 |LOW|[CVE-2017-18018](https://nvd.nist.gov/vuln/detail/CVE-2017-18018)|coreutils: race condition vulnerability in chown and chgrp|coreutils|8.30-3||
 |LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|curl|7.64.0-4+deb10u6||
@@ -1934,8 +1934,8 @@
 |LOW|[CVE-2011-3389](https://nvd.nist.gov/vuln/detail/CVE-2011-3389)|HTTPS: block-wise chosen-plaintext attack against SSL/TLS (BEAST)|libgnutlsxx28|3.6.7-4+deb10u7||
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libgssapi-krb5-2|1.17-3+deb10u3||
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|libgssrpc4|1.17-3+deb10u3||
-|LOW|[CVE-2017-9937](https://nvd.nist.gov/vuln/detail/CVE-2017-9937)|libtiff: memory malloc failure in tif_jbig.c could cause DOS.|libjbig-dev|2.1-3.1||
-|LOW|[CVE-2017-9937](https://nvd.nist.gov/vuln/detail/CVE-2017-9937)|libtiff: memory malloc failure in tif_jbig.c could cause DOS.|libjbig0|2.1-3.1||
+|LOW|[CVE-2017-9937](https://nvd.nist.gov/vuln/detail/CVE-2017-9937)|libtiff: memory malloc failure in tif_jbig.c could cause DOS.|libjbig-dev|2.1-3.1+b2||
+|LOW|[CVE-2017-9937](https://nvd.nist.gov/vuln/detail/CVE-2017-9937)|libtiff: memory malloc failure in tif_jbig.c could cause DOS.|libjbig0|2.1-3.1+b2||
 |LOW|[CVE-2017-15232](https://nvd.nist.gov/vuln/detail/CVE-2017-15232)|libjpeg-turbo: NULL pointer dereference in jdpostct.c and jquant1.c|libjpeg-dev|1:1.5.2-2+deb10u1||
 |LOW|[CVE-2018-11813](https://nvd.nist.gov/vuln/detail/CVE-2018-11813)|libjpeg: "cjpeg" utility large loop because read_pixel in rdtarga.c mishandles EOF|libjpeg-dev|1:1.5.2-2+deb10u1||
 |LOW|[CVE-2020-17541](https://nvd.nist.gov/vuln/detail/CVE-2020-17541)|libjpeg-turbo: Stack-based buffer overflow in the "transform" component|libjpeg-dev|1:1.5.2-2+deb10u1||
