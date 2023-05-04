@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 19 |
-| HIGH | 233 |
-| MEDIUM | 233 |
+| HIGH | 231 |
+| MEDIUM | 230 |
 | LOW | 623 |
-| UNKNOWN | 5 |
+| UNKNOWN | 4 |
 
 ***
 
@@ -240,10 +240,8 @@
 |HIGH|[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)|double free in hci_conn_cleanup of the bluetooth subsystem|linux-libc-dev|5.10.178-3||
 |HIGH|[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)|out-of-bounds write in qfq_change_class function|linux-libc-dev|5.10.178-3||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
-|HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-base|6.2+20201114-2|6.2+20201114-2+deb11u1|
-|HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-base|6.2+20201114-2||
-|HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-bin|6.2+20201114-2|6.2+20201114-2+deb11u1|
-|HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-bin|6.2+20201114-2||
+|HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-base|6.2+20201114-2+deb11u1||
+|HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-bin|6.2+20201114-2+deb11u1||
 |HIGH|[CVE-2021-41617](https://nvd.nist.gov/vuln/detail/CVE-2021-41617)|openssh: privilege escalation when AuthorizedKeysCommand or AuthorizedPrincipalsCommand are configur|openssh-client|1:8.4p1-5+deb11u1||
 |HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.1n-0+deb11u4||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl|5.32.1-4+deb11u2||
@@ -440,13 +438,9 @@
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl-dev|1.1.1n-0+deb11u4||
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.1n-0+deb11u4||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl1.1|1.1.1n-0+deb11u4||
-|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libsystemd0|247.3-7+deb11u1|247.3-7+deb11u2|
-|MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|247.3-7+deb11u1|247.3-7+deb11u2|
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff-dev|4.2.0-1+deb11u4||
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff5|4.2.0-1+deb11u4||
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiffxx5|4.2.0-1+deb11u4||
-|MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|247.3-7+deb11u1|247.3-7+deb11u2|
-|MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libudev1|247.3-7+deb11u1|247.3-7+deb11u2|
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2|2.9.10+dfsg-6.7+deb11u4||
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|libxml2: Incorrect server side include parsing can lead to XSS|libxml2-dev|2.9.10+dfsg-6.7+deb11u4||
 |MEDIUM|[CVE-2019-15213](https://nvd.nist.gov/vuln/detail/CVE-2019-15213)|kernel: use-after-free caused by malicious USB device in drivers/media/usb/dvb-usb/dvb-usb-init.c|linux-libc-dev|5.10.178-3||
@@ -477,6 +471,7 @@
 |MEDIUM|[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)|kernel: x86/mm: Randomize per-cpu entry area|linux-libc-dev|5.10.178-3||
 |MEDIUM|[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)|kernel: multiple issues for the Video for Linux version 2 test driver|linux-libc-dev|5.10.178-3||
 |MEDIUM|[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)|kernel: use-after-free in smb2_is_status_io_timeout()|linux-libc-dev|5.10.178-3||
+|MEDIUM|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)||linux-libc-dev|5.10.178-3||
 |MEDIUM|[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)|The specific flaw exists within the DPT I2O Controller driver. The iss ...|linux-libc-dev|5.10.178-3||
 |MEDIUM|[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)|A possible deadlock in dm_get_inactive_table in dm- ioctl.c leads to dos|linux-libc-dev|5.10.178-3||
 |MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|5.10.178-3||
@@ -662,13 +657,13 @@
 |LOW|[CVE-2016-9804](https://nvd.nist.gov/vuln/detail/CVE-2016-9804)|bluez: buffer overflow in commands_dump()|libbluetooth3|5.55-3.1||
 |LOW|[CVE-2016-9917](https://nvd.nist.gov/vuln/detail/CVE-2016-9917)|bluez: Heap-based buffer overflow vulnerability in read_n()|libbluetooth3|5.55-3.1||
 |LOW|[CVE-2016-9918](https://nvd.nist.gov/vuln/detail/CVE-2016-9918)|bluez: Out of bounds stack read in packet_hexdump()|libbluetooth3|5.55-3.1||
-|LOW|[CVE-2010-4756](https://nvd.nist.gov/vuln/detail/CVE-2010-4756)|glibc: glob implementation can cause excessive CPU and memory consumption due to crafted glob expres|libc-bin|2.31-13+deb11u5||
-|LOW|[CVE-2018-20796](https://nvd.nist.gov/vuln/detail/CVE-2018-20796)|glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c|libc-bin|2.31-13+deb11u5||
-|LOW|[CVE-2019-1010022](https://nvd.nist.gov/vuln/detail/CVE-2019-1010022)|glibc: stack guard protection bypass|libc-bin|2.31-13+deb11u5||
-|LOW|[CVE-2019-1010023](https://nvd.nist.gov/vuln/detail/CVE-2019-1010023)|glibc: running ldd on malicious ELF leads to code execution because of wrong size computation|libc-bin|2.31-13+deb11u5||
-|LOW|[CVE-2019-1010024](https://nvd.nist.gov/vuln/detail/CVE-2019-1010024)|glibc: ASLR bypass using cache of thread stack and heap|libc-bin|2.31-13+deb11u5||
-|LOW|[CVE-2019-1010025](https://nvd.nist.gov/vuln/detail/CVE-2019-1010025)|glibc: information disclosure of heap addresses of pthread_created thread|libc-bin|2.31-13+deb11u5||
-|LOW|[CVE-2019-9192](https://nvd.nist.gov/vuln/detail/CVE-2019-9192)|glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c|libc-bin|2.31-13+deb11u5||
+|LOW|[CVE-2010-4756](https://nvd.nist.gov/vuln/detail/CVE-2010-4756)|glibc: glob implementation can cause excessive CPU and memory consumption due to crafted glob expres|libc-bin|2.31-13+deb11u6||
+|LOW|[CVE-2018-20796](https://nvd.nist.gov/vuln/detail/CVE-2018-20796)|glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c|libc-bin|2.31-13+deb11u6||
+|LOW|[CVE-2019-1010022](https://nvd.nist.gov/vuln/detail/CVE-2019-1010022)|glibc: stack guard protection bypass|libc-bin|2.31-13+deb11u6||
+|LOW|[CVE-2019-1010023](https://nvd.nist.gov/vuln/detail/CVE-2019-1010023)|glibc: running ldd on malicious ELF leads to code execution because of wrong size computation|libc-bin|2.31-13+deb11u6||
+|LOW|[CVE-2019-1010024](https://nvd.nist.gov/vuln/detail/CVE-2019-1010024)|glibc: ASLR bypass using cache of thread stack and heap|libc-bin|2.31-13+deb11u6||
+|LOW|[CVE-2019-1010025](https://nvd.nist.gov/vuln/detail/CVE-2019-1010025)|glibc: information disclosure of heap addresses of pthread_created thread|libc-bin|2.31-13+deb11u6||
+|LOW|[CVE-2019-9192](https://nvd.nist.gov/vuln/detail/CVE-2019-9192)|glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c|libc-bin|2.31-13+deb11u6||
 |LOW|[CVE-2010-4756](https://nvd.nist.gov/vuln/detail/CVE-2010-4756)|glibc: glob implementation can cause excessive CPU and memory consumption due to crafted glob expres|libc-dev-bin|2.31-13+deb11u6||
 |LOW|[CVE-2018-20796](https://nvd.nist.gov/vuln/detail/CVE-2018-20796)|glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c|libc-dev-bin|2.31-13+deb11u6||
 |LOW|[CVE-2019-1010022](https://nvd.nist.gov/vuln/detail/CVE-2019-1010022)|glibc: stack guard protection bypass|libc-dev-bin|2.31-13+deb11u6||
@@ -973,8 +968,8 @@
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl-dev|1.1.1n-0+deb11u4||
 |LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.1n-0+deb11u4||
 |LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.1n-0+deb11u4||
-|LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|247.3-7+deb11u1||
-|LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libsystemd0|247.3-7+deb11u1||
+|LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|247.3-7+deb11u2||
+|LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libsystemd0|247.3-7+deb11u2||
 |LOW|[CVE-2021-35331](https://nvd.nist.gov/vuln/detail/CVE-2021-35331)|In Tcl 8.6.11, a format string vulnerability in nmakehlp.c might allow ...|libtcl8.6|8.6.11+dfsg-1||
 |LOW|[CVE-2014-8130](https://nvd.nist.gov/vuln/detail/CVE-2014-8130)|libtiff: divide by zero in the tiffdither tool|libtiff-dev|4.2.0-1+deb11u4||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiff-dev|4.2.0-1+deb11u4||
@@ -1006,8 +1001,8 @@
 |LOW|[CVE-2022-1210](https://nvd.nist.gov/vuln/detail/CVE-2022-1210)|tiff: Malicious file leads to a denial of service in TIFF File Handler|libtiffxx5|4.2.0-1+deb11u4||
 |LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiffxx5|4.2.0-1+deb11u4||
 |LOW|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiffxx5|4.2.0-1+deb11u4||
-|LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|247.3-7+deb11u1||
-|LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libudev1|247.3-7+deb11u1||
+|LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|systemd: TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|247.3-7+deb11u2||
+|LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libudev1|247.3-7+deb11u2||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libuuid1|2.36.1-8+deb11u1||
 |LOW|[CVE-2016-9085](https://nvd.nist.gov/vuln/detail/CVE-2016-9085)|libwebp: Several integer overflows|libwebp-dev|0.6.1-2.1||
 |LOW|[CVE-2016-9085](https://nvd.nist.gov/vuln/detail/CVE-2016-9085)|libwebp: Several integer overflows|libwebp6|0.6.1-2.1||
@@ -1127,9 +1122,8 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
 |UNKNOWN|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|libperl5.32|5.32.1-4+deb11u2||
-|UNKNOWN|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)||linux-libc-dev|5.10.178-3||
 |UNKNOWN|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl|5.32.1-4+deb11u2||
 |UNKNOWN|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.32.1-4+deb11u2||
 |UNKNOWN|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-modules-5.32|5.32.1-4+deb11u2||
 ***
-Date: 2023-05-03
+Date: 2023-05-04
