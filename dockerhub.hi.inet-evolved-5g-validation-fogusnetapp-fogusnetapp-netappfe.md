@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 49 |
 | HIGH | 603 |
-| MEDIUM | 764 |
+| MEDIUM | 765 |
 | LOW | 1254 |
 | UNKNOWN | 40 |
 
@@ -1396,6 +1396,7 @@
 |MEDIUM|[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)|kernel: slab-out-of-bounds read vulnerabilities in cbq_classify|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)|Kernel: denial of service in atm_tc_enqueue in net/sched/sch_atm.c due to type confusion|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-2483](https://nvd.nist.gov/vuln/detail/CVE-2023-2483)|race condition leading to use-after-free in emac_remove()|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-2513](https://nvd.nist.gov/vuln/detail/CVE-2023-2513)|use-after-free in ext4_xattr_set_entry()|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)|double free on sysctl allocation failure|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)|Kernel: A denial of service issue in  az6027 driver in drivers/media/usb/dev-usb/az6027.c|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|missing consistency checks for CR0 and CR4|linux-libc-dev|4.19.235-1|4.19.282-1|
