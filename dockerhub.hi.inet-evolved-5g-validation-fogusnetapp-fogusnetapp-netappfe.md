@@ -6,11 +6,11 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 49 |
-| HIGH | 603 |
-| MEDIUM | 765 |
-| LOW | 1254 |
-| UNKNOWN | 40 |
+| CRITICAL | 54 |
+| HIGH | 626 |
+| MEDIUM | 789 |
+| LOW | 1263 |
+| UNKNOWN | 38 |
 
 ***
 
@@ -18,11 +18,13 @@
 ## Vulnerabilities
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|POST following PUT confusion|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|CRITICAL|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
 |CRITICAL|[CVE-2022-23521](https://nvd.nist.gov/vuln/detail/CVE-2022-23521)|git: gitattributes parsing integer overflow|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u7|
 |CRITICAL|[CVE-2022-41903](https://nvd.nist.gov/vuln/detail/CVE-2022-41903)|git: Heap overflow in `git archive`, `git log --format` leading to RCE|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u7|
 |CRITICAL|[CVE-2022-23521](https://nvd.nist.gov/vuln/detail/CVE-2022-23521)|git: gitattributes parsing integer overflow|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u7|
 |CRITICAL|[CVE-2022-41903](https://nvd.nist.gov/vuln/detail/CVE-2022-41903)|git: Heap overflow in `git archive`, `git log --format` leading to RCE|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u7|
-|CRITICAL|[CVE-2022-25147](https://nvd.nist.gov/vuln/detail/CVE-2022-25147)|apr-util: out-of-bounds writes in the apr_base64|libaprutil1|1.6.1-4|1.6.1-4+deb10u1|
+|CRITICAL|[CVE-2022-25147](https://nvd.nist.gov/vuln/detail/CVE-2022-25147)|out-of-bounds writes in the apr_base64|libaprutil1|1.6.1-4|1.6.1-4+deb10u1|
 |CRITICAL|[CVE-2021-33574](https://nvd.nist.gov/vuln/detail/CVE-2021-33574)|glibc: mq_notify does not handle separately allocated thread attributes|libc-bin|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2021-35942](https://nvd.nist.gov/vuln/detail/CVE-2021-35942)|glibc: Arbitrary read in wordexp()|libc-bin|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|glibc: Stack-based buffer overflow in svcunix_create via long pathnames|libc-bin|2.28-10+deb10u1|2.28-10+deb10u2|
@@ -39,8 +41,12 @@
 |CRITICAL|[CVE-2021-35942](https://nvd.nist.gov/vuln/detail/CVE-2021-35942)|glibc: Arbitrary read in wordexp()|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2022-23218](https://nvd.nist.gov/vuln/detail/CVE-2022-23218)|glibc: Stack-based buffer overflow in svcunix_create via long pathnames|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
 |CRITICAL|[CVE-2022-23219](https://nvd.nist.gov/vuln/detail/CVE-2022-23219)|glibc: Stack-based buffer overflow in sunrpc clnt_create via a long pathname|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
-|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|curl: POST following PUT confusion|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|POST following PUT confusion|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
 |CRITICAL|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|POST following PUT confusion|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|CRITICAL|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
+|CRITICAL|[CVE-2022-32221](https://nvd.nist.gov/vuln/detail/CVE-2022-32221)|POST following PUT confusion|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|CRITICAL|[CVE-2023-27536](https://nvd.nist.gov/vuln/detail/CVE-2023-27536)|GSS delegation too eager connection re-use|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3|5.3.28+dfsg1-0.5||
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3-dev|5.3.28+dfsg1-0.5||
 |CRITICAL|[CVE-2022-27404](https://nvd.nist.gov/vuln/detail/CVE-2022-27404)|FreeType: Buffer overflow in sfnt_init_face|libfreetype6|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
@@ -51,27 +57,32 @@
 |CRITICAL|[CVE-2022-1587](https://nvd.nist.gov/vuln/detail/CVE-2022-1587)|pcre2: Out-of-bounds read in get_recurse_data_length in pcre2_jit_compile.c|libpcre2-8-0|10.32-5|10.32-5+deb10u1|
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|libpython2.7-minimal|2.7.16-2+deb10u1||
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|libpython2.7-stdlib|2.7.16-2+deb10u1||
-|CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|libpython3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
-|CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|libpython3.7-stdlib|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
+|CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|buffer overflow in the SHA-3 reference implementation|libpython3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
+|CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|buffer overflow in the SHA-3 reference implementation|libpython3.7-stdlib|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
 |CRITICAL|[CVE-2020-35527](https://nvd.nist.gov/vuln/detail/CVE-2020-35527)|sqlite: Out of bounds access during table rename|libsqlite3-0|3.27.2-3+deb10u1|3.27.2-3+deb10u2|
 |CRITICAL|[CVE-2020-35527](https://nvd.nist.gov/vuln/detail/CVE-2020-35527)|sqlite: Out of bounds access during table rename|libsqlite3-dev|3.27.2-3+deb10u1|3.27.2-3+deb10u2|
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u3|
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u3|
 |CRITICAL|[CVE-2021-46848](https://nvd.nist.gov/vuln/detail/CVE-2021-46848)|libtasn1: Out-of-bound access in ETYPE_OK|libtasn1-6|4.13-3|4.13-3+deb10u1|
 |CRITICAL|[CVE-2021-46848](https://nvd.nist.gov/vuln/detail/CVE-2021-46848)|libtasn1: Out-of-bound access in ETYPE_OK|libtasn1-6-dev|4.13-3|4.13-3+deb10u1|
-|CRITICAL|[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)|Xen Security Advisory 423 v1: Guests can trigger NIC interface reset/abort/crash via netback|linux-libc-dev|4.19.235-1|4.19.269-1|
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u3|
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|python2.7|2.7.16-2+deb10u1||
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|python2.7-minimal|2.7.16-2+deb10u1||
-|CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|python3.7|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
-|CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|XKCP: buffer overflow in the SHA-3 reference implementation|python3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
+|CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|buffer overflow in the SHA-3 reference implementation|python3.7|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
+|CRITICAL|[CVE-2022-37454](https://nvd.nist.gov/vuln/detail/CVE-2022-37454)|buffer overflow in the SHA-3 reference implementation|python3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u4|
 |CRITICAL|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header extra fie|zlib1g|1:1.2.11.dfsg-1+deb10u1|1:1.2.11.dfsg-1+deb10u2|
 |CRITICAL|[CVE-2022-37434](https://nvd.nist.gov/vuln/detail/CVE-2022-37434)|heap-based buffer over-read and overflow in inflate() in inflate.c via a large gzip header extra fie|zlib1g-dev|1:1.2.11.dfsg-1+deb10u1|1:1.2.11.dfsg-1+deb10u2|
 |HIGH|[CVE-2022-3715](https://nvd.nist.gov/vuln/detail/CVE-2022-3715)|a heap-buffer-overflow in valid_parameter_transform|bash|5.0-4||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|comerr-dev|2.1-1.44.5-1+deb10u3||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|cpp-8|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|cpp-8|8.3.0-6||
-|HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|curl|7.64.0-4+deb10u6||
+|HIGH|[CVE-2021-22946](https://nvd.nist.gov/vuln/detail/CVE-2021-22946)|curl: Requirement to use TLS not properly enforced for IMAP, POP3, and FTP protocols|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)|curl: OAUTH2 bearer bypass in connection re-use|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)|curl: CERTINFO never-ending busy-loop|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)|curl: TLS and SSH connection too eager reuse|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|curl: TELNET option IAC injection|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
+|HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|curl|7.64.0-4+deb10u2||
+|HIGH|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|e2fsprogs|1.44.5-1+deb10u3||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|g++-8|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|g++-8|8.3.0-6||
@@ -81,17 +92,17 @@
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|gcc-8-base|8.3.0-6||
 |HIGH|[CVE-2021-21300](https://nvd.nist.gov/vuln/detail/CVE-2021-21300)|git: remote code execution during clone operation on case-insensitive filesystems|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
 |HIGH|[CVE-2021-40330](https://nvd.nist.gov/vuln/detail/CVE-2021-40330)|git: unexpected cross-protocol requests via a repository path containing a newline character|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
-|HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|git: On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
-|HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|git: Bypass of safe.directory protections|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
-|HIGH|[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)|git: git shell function that splits command arguments can lead to arbitrary heap writes.|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|Bypass of safe.directory protections|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)|git shell function that splits command arguments can lead to arbitrary heap writes.|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |HIGH|[CVE-2023-23946](https://nvd.nist.gov/vuln/detail/CVE-2023-23946)|a path outside the working tree can be overwritten with crafted input|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u8|
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git|1:2.20.1-2+deb10u3||
 |HIGH|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)|arbitrary configuration injection when renaming or deleting a section from a configuration file|git|1:2.20.1-2+deb10u3||
 |HIGH|[CVE-2021-21300](https://nvd.nist.gov/vuln/detail/CVE-2021-21300)|git: remote code execution during clone operation on case-insensitive filesystems|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
 |HIGH|[CVE-2021-40330](https://nvd.nist.gov/vuln/detail/CVE-2021-40330)|git: unexpected cross-protocol requests via a repository path containing a newline character|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u4|
-|HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|git: On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
-|HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|git: Bypass of safe.directory protections|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
-|HIGH|[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)|git: git shell function that splits command arguments can lead to arbitrary heap writes.|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-24765](https://nvd.nist.gov/vuln/detail/CVE-2022-24765)|On multi-user machines Git users might find themselves unexpectedly in a Git worktree|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-29187](https://nvd.nist.gov/vuln/detail/CVE-2022-29187)|Bypass of safe.directory protections|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|HIGH|[CVE-2022-39260](https://nvd.nist.gov/vuln/detail/CVE-2022-39260)|git shell function that splits command arguments can lead to arbitrary heap writes.|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |HIGH|[CVE-2023-23946](https://nvd.nist.gov/vuln/detail/CVE-2023-23946)|a path outside the working tree can be overwritten with crafted input|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u8|
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git-man|1:2.20.1-2+deb10u3||
 |HIGH|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)|arbitrary configuration injection when renaming or deleting a section from a configuration file|git-man|1:2.20.1-2+deb10u3||
@@ -166,8 +177,20 @@
 |HIGH|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|curl: TELNET option IAC injection|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
 |HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl3-gnutls|7.64.0-4+deb10u2||
 |HIGH|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
-|HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl4|7.64.0-4+deb10u6||
-|HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl4-openssl-dev|7.64.0-4+deb10u6||
+|HIGH|[CVE-2021-22946](https://nvd.nist.gov/vuln/detail/CVE-2021-22946)|curl: Requirement to use TLS not properly enforced for IMAP, POP3, and FTP protocols|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)|curl: OAUTH2 bearer bypass in connection re-use|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)|curl: CERTINFO never-ending busy-loop|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)|curl: TLS and SSH connection too eager reuse|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|curl: TELNET option IAC injection|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
+|HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl4|7.64.0-4+deb10u2||
+|HIGH|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
+|HIGH|[CVE-2021-22946](https://nvd.nist.gov/vuln/detail/CVE-2021-22946)|curl: Requirement to use TLS not properly enforced for IMAP, POP3, and FTP protocols|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2022-22576](https://nvd.nist.gov/vuln/detail/CVE-2022-22576)|curl: OAUTH2 bearer bypass in connection re-use|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2022-27781](https://nvd.nist.gov/vuln/detail/CVE-2022-27781)|curl: CERTINFO never-ending busy-loop|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2022-27782](https://nvd.nist.gov/vuln/detail/CVE-2022-27782)|curl: TLS and SSH connection too eager reuse|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|HIGH|[CVE-2023-27533](https://nvd.nist.gov/vuln/detail/CVE-2023-27533)|curl: TELNET option IAC injection|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
+|HIGH|[CVE-2023-27534](https://nvd.nist.gov/vuln/detail/CVE-2023-27534)|curl: SFTP path ~ resolving discrepancy|libcurl4-openssl-dev|7.64.0-4+deb10u2||
+|HIGH|[CVE-2023-27535](https://nvd.nist.gov/vuln/detail/CVE-2023-27535)|FTP too eager connection reuse|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
 |HIGH|[CVE-2020-21598](https://nvd.nist.gov/vuln/detail/CVE-2020-21598)|libde265 v1.0.4 contains a heap buffer overflow in the ff_hevc_put_unw ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
 |HIGH|[CVE-2021-36409](https://nvd.nist.gov/vuln/detail/CVE-2021-36409)|There is an Assertion `scaling_list_pred_matrix_id_delta==1' failed at ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
 |HIGH|[CVE-2022-47655](https://nvd.nist.gov/vuln/detail/CVE-2022-47655)|Libde265 1.0.9 is vulnerable to Buffer Overflow in function void put_q ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
@@ -437,6 +460,7 @@
 |HIGH|[CVE-2021-3575](https://nvd.nist.gov/vuln/detail/CVE-2021-3575)|openjpeg: heap-buffer-overflow in color.c may lead to DoS or arbitrary code execution|libopenjp2-7-dev|2.3.0-2+deb10u2||
 |HIGH|[CVE-2019-20454](https://nvd.nist.gov/vuln/detail/CVE-2019-20454)|pcre: Out of bounds read in JIT mode when \X is used in non-UTF mode|libpcre2-8-0|10.32-5|10.32-5+deb10u1|
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|libperl5.28|5.28.1-6+deb10u1||
+|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|libperl5.28|5.28.1-6+deb10u1||
 |HIGH|[CVE-2022-44638](https://nvd.nist.gov/vuln/detail/CVE-2022-44638)|pixman: Integer overflow in pixman_sample_floor_y leading to heap out-of-bounds write|libpixman-1-0|0.36.0-1|0.36.0-1+deb10u1|
 |HIGH|[CVE-2022-44638](https://nvd.nist.gov/vuln/detail/CVE-2022-44638)|pixman: Integer overflow in pixman_sample_floor_y leading to heap out-of-bounds write|libpixman-1-dev|0.36.0-1|0.36.0-1+deb10u1|
 |HIGH|[CVE-2022-2625](https://nvd.nist.gov/vuln/detail/CVE-2022-2625)|postgresql: Extension scripts replace objects not belonging to the extension.|libpq-dev|11.16-0+deb10u1|11.17-0+deb10u1|
@@ -502,7 +526,7 @@
 |HIGH|[CVE-2019-3843](https://nvd.nist.gov/vuln/detail/CVE-2019-3843)|systemd: services with DynamicUser can create SUID/SGID binaries|libudev1|241-7~deb10u8||
 |HIGH|[CVE-2019-3844](https://nvd.nist.gov/vuln/detail/CVE-2019-3844)|systemd: services with DynamicUser can get new privileges and create SGID binaries|libudev1|241-7~deb10u8||
 |HIGH|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|systemd: privilege escalation via the less pager|libudev1|241-7~deb10u8|241-7~deb10u9|
-|HIGH|[CVE-2022-3204](https://nvd.nist.gov/vuln/detail/CVE-2022-3204)|unbound: NRDelegation attack leads to uncontrolled resource consumption (Non-Responsive Delegation A|libunbound8|1.9.0-2+deb10u2|1.9.0-2+deb10u3|
+|HIGH|[CVE-2022-3204](https://nvd.nist.gov/vuln/detail/CVE-2022-3204)|NRDelegation attack leads to uncontrolled resource consumption (Non-Responsive Delegation Attack)|libunbound8|1.9.0-2+deb10u2|1.9.0-2+deb10u3|
 |HIGH|[CVE-2023-1999](https://nvd.nist.gov/vuln/detail/CVE-2023-1999)|Double-free in libwebp|libwebp-dev|0.6.1-2+deb10u1||
 |HIGH|[CVE-2023-1999](https://nvd.nist.gov/vuln/detail/CVE-2023-1999)|Double-free in libwebp|libwebp6|0.6.1-2+deb10u1||
 |HIGH|[CVE-2023-1999](https://nvd.nist.gov/vuln/detail/CVE-2023-1999)|Double-free in libwebp|libwebpdemux2|0.6.1-2+deb10u1||
@@ -564,8 +588,8 @@
 |HIGH|[CVE-2022-3545](https://nvd.nist.gov/vuln/detail/CVE-2022-3545)|kernel: A flaw leading to a use-after-free in area_cache_get()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)|kernel: use-after-free caused by l2cap_reassemble_sdu() in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |HIGH|[CVE-2022-3565](https://nvd.nist.gov/vuln/detail/CVE-2022-3565)|kernel: use-after-free in l1oip timer handlers|linux-libc-dev|4.19.235-1|4.19.269-1|
-|HIGH|[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)|kernel: data races around icsk->icsk_af_ops in do_ipv6_setsockopt|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)|kernel: data races around sk->sk_prot|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)|data races around icsk->icsk_af_ops in do_ipv6_setsockopt|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)|data races around sk->sk_prot|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3635](https://nvd.nist.gov/vuln/detail/CVE-2022-3635)|kernel: use after in tst_timer in drivers/atm/idt77252.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-3640](https://nvd.nist.gov/vuln/detail/CVE-2022-3640)|use after free flaw in l2cap_conn_del in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |HIGH|[CVE-2022-3649](https://nvd.nist.gov/vuln/detail/CVE-2022-3649)|kernel: nilfs2: use-after-free in nilfs_new_inode of fs/nilfs2/inode.c|linux-libc-dev|4.19.235-1|4.19.269-1|
@@ -573,7 +597,7 @@
 |HIGH|[CVE-2022-39189](https://nvd.nist.gov/vuln/detail/CVE-2022-39189)|TLB flush operations are mishandled in certain KVM_VCPU_PREEMPTED leading to guest malfunctioning|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-4095](https://nvd.nist.gov/vuln/detail/CVE-2022-4095)|kernel: Use-after-Free/Double-Free bug in read_bbreg_hdl in drivers/staging/rtl8712/rtl8712_cmd.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-41858](https://nvd.nist.gov/vuln/detail/CVE-2022-41858)|kernel: null-ptr-deref vulnerabilities in sl_tx_timeout in drivers/net/slip|linux-libc-dev|4.19.235-1|4.19.249-1|
-|HIGH|[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)|kernel: use-after-free in l2cap_connect and l2cap_le_connect_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.269-1|
+|HIGH|[CVE-2022-42896](https://nvd.nist.gov/vuln/detail/CVE-2022-42896)|use-after-free in l2cap_connect and l2cap_le_connect_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |HIGH|[CVE-2022-4378](https://nvd.nist.gov/vuln/detail/CVE-2022-4378)|stack overflow in do_proc_dointvec and proc_skip_spaces|linux-libc-dev|4.19.235-1|4.19.269-1|
 |HIGH|[CVE-2022-43945](https://nvd.nist.gov/vuln/detail/CVE-2022-43945)|nfsd buffer overflow by RPC message over TCP with garbage data|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-45934](https://nvd.nist.gov/vuln/detail/CVE-2022-45934)|kernel: integer overflow in l2cap_config_req() in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.282-1|
@@ -583,6 +607,7 @@
 |HIGH|[CVE-2022-47520](https://nvd.nist.gov/vuln/detail/CVE-2022-47520)|kernel: an out-of-bounds read in drivers/net/wireless/microchip/wilc1000/hif.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-47521](https://nvd.nist.gov/vuln/detail/CVE-2022-47521)|kernel: a heap-based buffer overflow in drivers/net/wireless/microchip/wilc1000/cfg80211.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0030](https://nvd.nist.gov/vuln/detail/CVE-2023-0030)|kernel: Use after Free in nvkm_vmm_pfn_map|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-0045](https://nvd.nist.gov/vuln/detail/CVE-2023-0045)|Bypassing Spectre-BTI User Space Mitigations|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-0266](https://nvd.nist.gov/vuln/detail/CVE-2023-0266)|Move rwsem lock inside snd_ctl_elem_read to prevent UAF|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-0386](https://nvd.nist.gov/vuln/detail/CVE-2023-0386)|FUSE filesystem low-privileged user privileges escalation|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0461](https://nvd.nist.gov/vuln/detail/CVE-2023-0461)|use-after-free in listening ULP sockets|linux-libc-dev|4.19.235-1|4.19.282-1|
@@ -599,13 +624,13 @@
 |HIGH|[CVE-2023-20938](https://nvd.nist.gov/vuln/detail/CVE-2023-20938)|In binder_transaction_buffer_release of binder.c, there is a possible  ...|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)|OOB access in the Linux kernel's XFS subsystem|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-2248](https://nvd.nist.gov/vuln/detail/CVE-2023-2248)|out-of-bounds write in qfq_change_class function|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)|kernel: missing platform_device_put() and kfree() calls in an error path in dwc3_qcom_acpi_register_|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-23003](https://nvd.nist.gov/vuln/detail/CVE-2023-23003)|kernel: missing check for return value of hashmap__new() in the function expr__ctx_new|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)|kernel: Integer overflow in function rndis_query_oid of rndis_wlan.c|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)|double free in hci_conn_cleanup of the bluetooth subsystem|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NULL point|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)|out-of-bounds write in qfq_change_class function|linux-libc-dev|4.19.235-1|4.19.282-1|
+|HIGH|[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)|Use-After-Free in Netfilter nf_tables when NFT_MSG_DELRULE and NFT_MSG_DELSETELEM operations used|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)|mariadb: use-after-poison when complex conversion is involved in blob|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
@@ -640,8 +665,11 @@
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.1n-0+deb10u2||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl|5.28.1-6+deb10u1||
+|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl|5.28.1-6+deb10u1||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-base|5.28.1-6+deb10u1||
+|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.28.1-6+deb10u1||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-modules-5.28|5.28.1-6+deb10u1||
+|HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-modules-5.28|5.28.1-6+deb10u1||
 |HIGH|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python: mailcap: findmatch() function does not sanitize the second argument|python2.7|2.7.16-2+deb10u1||
 |HIGH|[CVE-2020-10735](https://nvd.nist.gov/vuln/detail/CVE-2020-10735)|int() type in PyLong_FromString() does not limit amount of digits converting text to int leading to |python2.7|2.7.16-2+deb10u1||
 |HIGH|[CVE-2020-26116](https://nvd.nist.gov/vuln/detail/CVE-2020-26116)|python: CRLF injection via HTTP request method in httplib/http.client|python2.7|2.7.16-2+deb10u1||
@@ -670,11 +698,19 @@
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.7-minimal|3.7.3-2+deb10u3||
 |HIGH|[CVE-2022-25881](https://nvd.nist.gov/vuln/detail/CVE-2022-25881)|Regular Expression Denial of Service (ReDoS) vulnerability|http-cache-semantics|4.1.0|4.1.1|
 |HIGH|[CVE-2022-29244](https://nvd.nist.gov/vuln/detail/CVE-2022-29244)|nodejs: npm pack ignores root-level .gitignore and .npmignore file exclusion directives when run in |npm|8.5.5|8.11.0|
+|MEDIUM|[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)|curl: Server responses received before STARTTLS processed after TLS handshake|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|HTTP compression denial of service|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u5|
+|MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|dirmngr|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2019-20446](https://nvd.nist.gov/vuln/detail/CVE-2019-20446)|librsvg: Resource exhaustion via crafted SVG file with nested patterns|gir1.2-rsvg-2.0|2.44.10-2.1|2.44.10-2.1+deb10u1|
-|MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|exposure of sensitive information to a malicious actor|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |MEDIUM|[CVE-2023-22490](https://nvd.nist.gov/vuln/detail/CVE-2023-22490)|data exfiltration with maliciously crafted repository|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u8|
-|MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|git: exposure of sensitive information to a malicious actor|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
+|MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|exposure of sensitive information to a malicious actor|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |MEDIUM|[CVE-2023-22490](https://nvd.nist.gov/vuln/detail/CVE-2023-22490)|data exfiltration with maliciously crafted repository|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u8|
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-l10n|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
@@ -777,9 +813,25 @@
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|HTTP compression denial of service|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
-|MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|curl: Use-after-free triggered by an HTTP proxy deny response|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u5|
 |MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
+|MEDIUM|[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)|curl: Server responses received before STARTTLS processed after TLS handshake|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|HTTP compression denial of service|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u5|
+|MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
+|MEDIUM|[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)|curl: Server responses received before STARTTLS processed after TLS handshake|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-32206](https://nvd.nist.gov/vuln/detail/CVE-2022-32206)|HTTP compression denial of service|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-32208](https://nvd.nist.gov/vuln/detail/CVE-2022-32208)|curl: FTP-KRB bad message verification|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u5|
+|MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|curl: SSH connection too eager reuse still|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
 |MEDIUM|[CVE-2020-21595](https://nvd.nist.gov/vuln/detail/CVE-2020-21595)|libde265 v1.0.4 contains a heap buffer overflow in the mc_luma functio ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u1|
 |MEDIUM|[CVE-2020-21596](https://nvd.nist.gov/vuln/detail/CVE-2020-21596)|libde265 v1.0.4 contains a global buffer overflow in the decode_CABAC_ ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
 |MEDIUM|[CVE-2020-21597](https://nvd.nist.gov/vuln/detail/CVE-2020-21597)|libde265 v1.0.4 contains a heap buffer overflow in the mc_chroma funct ...|libde265-0|1.0.3-1+b1|1.0.3-1+deb10u3|
@@ -1132,21 +1184,21 @@
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|libpython2.7-minimal|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|libpython2.7-minimal|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython2.7-minimal|2.7.16-2+deb10u1||
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython2.7-minimal|2.7.16-2+deb10u1||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython2.7-minimal|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|libpython2.7-stdlib|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|libpython2.7-stdlib|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython2.7-stdlib|2.7.16-2+deb10u1||
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython2.7-stdlib|2.7.16-2+deb10u1||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython2.7-stdlib|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|libpython3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|libpython3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|libpython3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython3.7-minimal|3.7.3-2+deb10u3||
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython3.7-minimal|3.7.3-2+deb10u3||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|libpython3.7-stdlib|3.7.3-2+deb10u3||
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|libpython3.7-stdlib|3.7.3-2+deb10u3||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2019-20446](https://nvd.nist.gov/vuln/detail/CVE-2019-20446)|librsvg: Resource exhaustion via crafted SVG file with nested patterns|librsvg2-2|2.44.10-2.1|2.44.10-2.1+deb10u1|
 |MEDIUM|[CVE-2019-20446](https://nvd.nist.gov/vuln/detail/CVE-2019-20446)|librsvg: Resource exhaustion via crafted SVG file with nested patterns|librsvg2-common|2.44.10-2.1|2.44.10-2.1+deb10u1|
 |MEDIUM|[CVE-2019-20446](https://nvd.nist.gov/vuln/detail/CVE-2019-20446)|librsvg: Resource exhaustion via crafted SVG file with nested patterns|librsvg2-dev|2.44.10-2.1|2.44.10-2.1+deb10u1|
@@ -1176,24 +1228,24 @@
 |MEDIUM|[CVE-2022-2868](https://nvd.nist.gov/vuln/detail/CVE-2022-2868)|libtiff: Invalid crop_width and/or crop_length could cause an out-of-bounds read in reverseSamples16|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-2869](https://nvd.nist.gov/vuln/detail/CVE-2022-2869)|libtiff: tiffcrop.c has uint32_t underflow which leads to out of bounds read and write in extractCon|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-34526](https://nvd.nist.gov/vuln/detail/CVE-2022-34526)|libtiff: A stack overflow was discovered in the _TIFFVGetField function of Tiffsplit|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)|libtiff: heap Buffer overflows in tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3597](https://nvd.nist.gov/vuln/detail/CVE-2022-3597)|libtiff: out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3598](https://nvd.nist.gov/vuln/detail/CVE-2022-3598)|libtiff: out-of-bounds write in extractContigSamplesShifted24bits in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3599](https://nvd.nist.gov/vuln/detail/CVE-2022-3599)|libtiff: out-of-bounds read in writeSingleSection in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3626](https://nvd.nist.gov/vuln/detail/CVE-2022-3626)|libtiff: out-of-bounds write in _TIFFmemset in libtiff/tif_unix.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3627](https://nvd.nist.gov/vuln/detail/CVE-2022-3627)|libtiff: out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-4645](https://nvd.nist.gov/vuln/detail/CVE-2022-4645)|libtiff: out-of-bounds read in tiffcp in tools/tiffcp.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
-|MEDIUM|[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)|libtiff: heap-based buffer overflow in processCropSelections() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u6|
-|MEDIUM|[CVE-2023-0795](https://nvd.nist.gov/vuln/detail/CVE-2023-0795)|libtiff: out-of-bounds read in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0796](https://nvd.nist.gov/vuln/detail/CVE-2023-0796)|libtiff: out-of-bounds read in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0797](https://nvd.nist.gov/vuln/detail/CVE-2023-0797)|libtiff: out-of-bounds read in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tools|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)|libtiff: out-of-bounds read in extractContigSamplesShifted8bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)|libtiff: use-after-free in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)|libtiff: out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)|libtiff: out-of-bounds write in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tool|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)|libtiff: out-of-bounds write in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)|libtiff: out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)|libtiff: out-of-bounds write in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)|heap Buffer overflows in tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3597](https://nvd.nist.gov/vuln/detail/CVE-2022-3597)|out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3598](https://nvd.nist.gov/vuln/detail/CVE-2022-3598)|out-of-bounds write in extractContigSamplesShifted24bits in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3599](https://nvd.nist.gov/vuln/detail/CVE-2022-3599)|out-of-bounds read in writeSingleSection in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3626](https://nvd.nist.gov/vuln/detail/CVE-2022-3626)|out-of-bounds write in _TIFFmemset in libtiff/tif_unix.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3627](https://nvd.nist.gov/vuln/detail/CVE-2022-3627)|out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-4645](https://nvd.nist.gov/vuln/detail/CVE-2022-4645)|out-of-bounds read in tiffcp in tools/tiffcp.c|libtiff-dev|4.1.0+git191117-2~deb10u4||
+|MEDIUM|[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)|heap-based buffer overflow in processCropSelections() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u6|
+|MEDIUM|[CVE-2023-0795](https://nvd.nist.gov/vuln/detail/CVE-2023-0795)|out-of-bounds read in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0796](https://nvd.nist.gov/vuln/detail/CVE-2023-0796)|out-of-bounds read in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0797](https://nvd.nist.gov/vuln/detail/CVE-2023-0797)|out-of-bounds read in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tools/tiffcrop|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)|out-of-bounds read in extractContigSamplesShifted8bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)|use-after-free in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)|out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)|out-of-bounds write in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tools/tiffcro|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)|out-of-bounds write in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)|out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)|out-of-bounds write in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff-dev|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff-dev|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
@@ -1204,24 +1256,24 @@
 |MEDIUM|[CVE-2022-2868](https://nvd.nist.gov/vuln/detail/CVE-2022-2868)|libtiff: Invalid crop_width and/or crop_length could cause an out-of-bounds read in reverseSamples16|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-2869](https://nvd.nist.gov/vuln/detail/CVE-2022-2869)|libtiff: tiffcrop.c has uint32_t underflow which leads to out of bounds read and write in extractCon|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-34526](https://nvd.nist.gov/vuln/detail/CVE-2022-34526)|libtiff: A stack overflow was discovered in the _TIFFVGetField function of Tiffsplit|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)|libtiff: heap Buffer overflows in tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3597](https://nvd.nist.gov/vuln/detail/CVE-2022-3597)|libtiff: out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3598](https://nvd.nist.gov/vuln/detail/CVE-2022-3598)|libtiff: out-of-bounds write in extractContigSamplesShifted24bits in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3599](https://nvd.nist.gov/vuln/detail/CVE-2022-3599)|libtiff: out-of-bounds read in writeSingleSection in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3626](https://nvd.nist.gov/vuln/detail/CVE-2022-3626)|libtiff: out-of-bounds write in _TIFFmemset in libtiff/tif_unix.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3627](https://nvd.nist.gov/vuln/detail/CVE-2022-3627)|libtiff: out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-4645](https://nvd.nist.gov/vuln/detail/CVE-2022-4645)|libtiff: out-of-bounds read in tiffcp in tools/tiffcp.c|libtiff5|4.1.0+git191117-2~deb10u4||
-|MEDIUM|[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)|libtiff: heap-based buffer overflow in processCropSelections() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u6|
-|MEDIUM|[CVE-2023-0795](https://nvd.nist.gov/vuln/detail/CVE-2023-0795)|libtiff: out-of-bounds read in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0796](https://nvd.nist.gov/vuln/detail/CVE-2023-0796)|libtiff: out-of-bounds read in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0797](https://nvd.nist.gov/vuln/detail/CVE-2023-0797)|libtiff: out-of-bounds read in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tools|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)|libtiff: out-of-bounds read in extractContigSamplesShifted8bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)|libtiff: use-after-free in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)|libtiff: out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)|libtiff: out-of-bounds write in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tool|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)|libtiff: out-of-bounds write in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)|libtiff: out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)|libtiff: out-of-bounds write in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)|heap Buffer overflows in tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3597](https://nvd.nist.gov/vuln/detail/CVE-2022-3597)|out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3598](https://nvd.nist.gov/vuln/detail/CVE-2022-3598)|out-of-bounds write in extractContigSamplesShifted24bits in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3599](https://nvd.nist.gov/vuln/detail/CVE-2022-3599)|out-of-bounds read in writeSingleSection in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3626](https://nvd.nist.gov/vuln/detail/CVE-2022-3626)|out-of-bounds write in _TIFFmemset in libtiff/tif_unix.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3627](https://nvd.nist.gov/vuln/detail/CVE-2022-3627)|out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-4645](https://nvd.nist.gov/vuln/detail/CVE-2022-4645)|out-of-bounds read in tiffcp in tools/tiffcp.c|libtiff5|4.1.0+git191117-2~deb10u4||
+|MEDIUM|[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)|heap-based buffer overflow in processCropSelections() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u6|
+|MEDIUM|[CVE-2023-0795](https://nvd.nist.gov/vuln/detail/CVE-2023-0795)|out-of-bounds read in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0796](https://nvd.nist.gov/vuln/detail/CVE-2023-0796)|out-of-bounds read in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0797](https://nvd.nist.gov/vuln/detail/CVE-2023-0797)|out-of-bounds read in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tools/tiffcrop|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)|out-of-bounds read in extractContigSamplesShifted8bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)|use-after-free in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)|out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)|out-of-bounds write in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tools/tiffcro|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)|out-of-bounds write in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)|out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)|out-of-bounds write in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiff5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff5|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2022-1354](https://nvd.nist.gov/vuln/detail/CVE-2022-1354)|libtiff: heap-buffer-overflow in TIFFReadRawDataStriped() in tiffinfo.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-1355](https://nvd.nist.gov/vuln/detail/CVE-2022-1355)|libtiff: stack-buffer-overflow in tiffcp.c in main()|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
@@ -1232,24 +1284,24 @@
 |MEDIUM|[CVE-2022-2868](https://nvd.nist.gov/vuln/detail/CVE-2022-2868)|libtiff: Invalid crop_width and/or crop_length could cause an out-of-bounds read in reverseSamples16|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-2869](https://nvd.nist.gov/vuln/detail/CVE-2022-2869)|libtiff: tiffcrop.c has uint32_t underflow which leads to out of bounds read and write in extractCon|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
 |MEDIUM|[CVE-2022-34526](https://nvd.nist.gov/vuln/detail/CVE-2022-34526)|libtiff: A stack overflow was discovered in the _TIFFVGetField function of Tiffsplit|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)|libtiff: heap Buffer overflows in tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3597](https://nvd.nist.gov/vuln/detail/CVE-2022-3597)|libtiff: out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3598](https://nvd.nist.gov/vuln/detail/CVE-2022-3598)|libtiff: out-of-bounds write in extractContigSamplesShifted24bits in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3599](https://nvd.nist.gov/vuln/detail/CVE-2022-3599)|libtiff: out-of-bounds read in writeSingleSection in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3626](https://nvd.nist.gov/vuln/detail/CVE-2022-3626)|libtiff: out-of-bounds write in _TIFFmemset in libtiff/tif_unix.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-3627](https://nvd.nist.gov/vuln/detail/CVE-2022-3627)|libtiff: out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
-|MEDIUM|[CVE-2022-4645](https://nvd.nist.gov/vuln/detail/CVE-2022-4645)|libtiff: out-of-bounds read in tiffcp in tools/tiffcp.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
-|MEDIUM|[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)|libtiff: heap-based buffer overflow in processCropSelections() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u6|
-|MEDIUM|[CVE-2023-0795](https://nvd.nist.gov/vuln/detail/CVE-2023-0795)|libtiff: out-of-bounds read in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0796](https://nvd.nist.gov/vuln/detail/CVE-2023-0796)|libtiff: out-of-bounds read in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0797](https://nvd.nist.gov/vuln/detail/CVE-2023-0797)|libtiff: out-of-bounds read in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tools|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)|libtiff: out-of-bounds read in extractContigSamplesShifted8bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)|libtiff: use-after-free in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)|libtiff: out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)|libtiff: out-of-bounds write in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tool|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)|libtiff: out-of-bounds write in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)|libtiff: out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
-|MEDIUM|[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)|libtiff: out-of-bounds write in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2022-3570](https://nvd.nist.gov/vuln/detail/CVE-2022-3570)|heap Buffer overflows in tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3597](https://nvd.nist.gov/vuln/detail/CVE-2022-3597)|out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3598](https://nvd.nist.gov/vuln/detail/CVE-2022-3598)|out-of-bounds write in extractContigSamplesShifted24bits in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3599](https://nvd.nist.gov/vuln/detail/CVE-2022-3599)|out-of-bounds read in writeSingleSection in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3626](https://nvd.nist.gov/vuln/detail/CVE-2022-3626)|out-of-bounds write in _TIFFmemset in libtiff/tif_unix.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-3627](https://nvd.nist.gov/vuln/detail/CVE-2022-3627)|out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u5|
+|MEDIUM|[CVE-2022-4645](https://nvd.nist.gov/vuln/detail/CVE-2022-4645)|out-of-bounds read in tiffcp in tools/tiffcp.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
+|MEDIUM|[CVE-2022-48281](https://nvd.nist.gov/vuln/detail/CVE-2022-48281)|heap-based buffer overflow in processCropSelections() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u6|
+|MEDIUM|[CVE-2023-0795](https://nvd.nist.gov/vuln/detail/CVE-2023-0795)|out-of-bounds read in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0796](https://nvd.nist.gov/vuln/detail/CVE-2023-0796)|out-of-bounds read in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0797](https://nvd.nist.gov/vuln/detail/CVE-2023-0797)|out-of-bounds read in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tools/tiffcrop|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0798](https://nvd.nist.gov/vuln/detail/CVE-2023-0798)|out-of-bounds read in extractContigSamplesShifted8bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0799](https://nvd.nist.gov/vuln/detail/CVE-2023-0799)|use-after-free in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0800](https://nvd.nist.gov/vuln/detail/CVE-2023-0800)|out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0801](https://nvd.nist.gov/vuln/detail/CVE-2023-0801)|out-of-bounds write in _TIFFmemcpy() in libtiff/tif_unix.c when called by functions in tools/tiffcro|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0802](https://nvd.nist.gov/vuln/detail/CVE-2023-0802)|out-of-bounds write in extractContigSamplesShifted32bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0803](https://nvd.nist.gov/vuln/detail/CVE-2023-0803)|out-of-bounds write in extractContigSamplesShifted16bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
+|MEDIUM|[CVE-2023-0804](https://nvd.nist.gov/vuln/detail/CVE-2023-0804)|out-of-bounds write in extractContigSamplesShifted24bits() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4|4.1.0+git191117-2~deb10u7|
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libudev1|241-7~deb10u8||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|systemd: buffer overrun in format_timespan() function|libudev1|241-7~deb10u8||
@@ -1297,7 +1349,7 @@
 |MEDIUM|[CVE-2022-1204](https://nvd.nist.gov/vuln/detail/CVE-2022-1204)|kernel: Use after free in net/ax25/af_ax25.c|linux-libc-dev|4.19.235-1|4.19.249-2|
 |MEDIUM|[CVE-2022-1205](https://nvd.nist.gov/vuln/detail/CVE-2022-1205)|kernel: Null pointer dereference and use after free in net/ax25/ax25_timer.c|linux-libc-dev|4.19.235-1|4.19.249-2|
 |MEDIUM|[CVE-2022-1280](https://nvd.nist.gov/vuln/detail/CVE-2022-1280)|kernel: concurrency use-after-free between drm_setmaster_ioctl and drm_mode_getresources|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)|kernel: possible race condition in drivers/tty/tty_buffers.c|linux-libc-dev|4.19.235-1|4.19.260-1|
+|MEDIUM|[CVE-2022-1462](https://nvd.nist.gov/vuln/detail/CVE-2022-1462)|possible race condition in drivers/tty/tty_buffers.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-1516](https://nvd.nist.gov/vuln/detail/CVE-2022-1516)|kernel: null-ptr-deref caused by x25_disconnect|linux-libc-dev|4.19.235-1|4.19.249-2|
 |MEDIUM|[CVE-2022-1974](https://nvd.nist.gov/vuln/detail/CVE-2022-1974)|kernel: use-after-free in /net/nfc/core.c causes kernel crash by simulating nfc device from user-spa|linux-libc-dev|4.19.235-1|4.19.249-2|
 |MEDIUM|[CVE-2022-1975](https://nvd.nist.gov/vuln/detail/CVE-2022-1975)|kernel: sleep in atomic bug when firmware download timeout|linux-libc-dev|4.19.235-1|4.19.249-2|
@@ -1333,28 +1385,29 @@
 |MEDIUM|[CVE-2022-3344](https://nvd.nist.gov/vuln/detail/CVE-2022-3344)|kernel: KVM: SVM: nested shutdown interception could lead to host crash|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-33744](https://nvd.nist.gov/vuln/detail/CVE-2022-33744)|Arm guests can cause Dom0 DoS via PV devices When mapping pages of gue ...|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-3523](https://nvd.nist.gov/vuln/detail/CVE-2022-3523)|race when faulting a device private page in memory manager|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)|kernel: memory leak in ipv6_renew_options()|linux-libc-dev|4.19.235-1|4.19.269-1|
+|MEDIUM|[CVE-2022-3524](https://nvd.nist.gov/vuln/detail/CVE-2022-3524)|memory leak in ipv6_renew_options()|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-3586](https://nvd.nist.gov/vuln/detail/CVE-2022-3586)|kernel: net scheduler use-after-free information disclosure vulnerability|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-3594](https://nvd.nist.gov/vuln/detail/CVE-2022-3594)|kernel: Rate limit overflow messages in r8152 in intr_callback|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-3621](https://nvd.nist.gov/vuln/detail/CVE-2022-3621)|kernel: nilfs2: NULL pointer dereference in nilfs_bmap_lookup_at_level in fs/nilfs2/inode.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-3628](https://nvd.nist.gov/vuln/detail/CVE-2022-3628)|USB-accessible buffer overflow in brcmfmac|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-36280](https://nvd.nist.gov/vuln/detail/CVE-2022-36280)|out-of-bounds write in vmw_kms_cursor_snoop|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2022-3643](https://nvd.nist.gov/vuln/detail/CVE-2022-3643)|Xen Security Advisory 423 v1: Guests can trigger NIC interface reset/abort/crash via netback|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-3646](https://nvd.nist.gov/vuln/detail/CVE-2022-3646)|kernel: nilfs2: memory leak in nilfs_attach_log_writer in fs/nilfs2/segment.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-36879](https://nvd.nist.gov/vuln/detail/CVE-2022-36879)|kernel: xfrm_expand_policies() in net/xfrm/xfrm_policy.c can cause a refcount to be dropped twice|linux-libc-dev|4.19.235-1|4.19.260-1|
-|MEDIUM|[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)|kernel: Double-free in split_2MB_gtt_entry when function intel_gvt_dma_map_guest_page failed|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2022-3707](https://nvd.nist.gov/vuln/detail/CVE-2022-3707)|Double-free in split_2MB_gtt_entry when function intel_gvt_dma_map_guest_page failed|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2022-3903](https://nvd.nist.gov/vuln/detail/CVE-2022-3903)|kernel: An invalid pipe direction in the mceusb driver cause the kernel to DOS|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-39188](https://nvd.nist.gov/vuln/detail/CVE-2022-39188)|unmap_mapping_range() race with munmap() on VM_PFNMAP mappings leads to stale TLB entry|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-39842](https://nvd.nist.gov/vuln/detail/CVE-2022-39842)|Kernel: A type conflict of size_t versus int cause an integer overflow in pxa3xx_gcu_write|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-40307](https://nvd.nist.gov/vuln/detail/CVE-2022-40307)|kernel: use-after-free in efi_capsule_write in capsule-loader.c|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-40768](https://nvd.nist.gov/vuln/detail/CVE-2022-40768)|kernel: leak of sensitive information due to uninitialized data in stex_queuecommand_lck() in driver|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-41218](https://nvd.nist.gov/vuln/detail/CVE-2022-41218)|kernel: Report vmalloc UAF in dvb-core/dmxdev|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2022-4129](https://nvd.nist.gov/vuln/detail/CVE-2022-4129)|kernel: l2tp: missing lock when clearing sk_user_data can lead to NULL pointer dereference|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2022-4129](https://nvd.nist.gov/vuln/detail/CVE-2022-4129)|missing lock when clearing sk_user_data can lead to NULL pointer dereference|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-41849](https://nvd.nist.gov/vuln/detail/CVE-2022-41849)|Kernel: A race between ufx_ops_open() and ufx_usb_disconnect() may result in UAF|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-41850](https://nvd.nist.gov/vuln/detail/CVE-2022-41850)|kernel: Race condition in roccat_report_event in drivers/hid/hid-roccat.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-42328](https://nvd.nist.gov/vuln/detail/CVE-2022-42328)|CVE-2022-42329 kernel: Xen Security Advisory 424 v1: guests can trigger deadlock in Linux netback dr|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-42329](https://nvd.nist.gov/vuln/detail/CVE-2022-42329)|CVE-2022-42328 CVE-2022-42329 kernel: Xen Security Advisory 424 v1: guests can trigger deadlock in L|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)|CPU soft lockup in TC mirred egress-to-ingress action|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)|kernel: use-after-free related to leaf anon_vma double reuse|linux-libc-dev|4.19.235-1|4.19.260-1|
+|MEDIUM|[CVE-2022-42703](https://nvd.nist.gov/vuln/detail/CVE-2022-42703)|use-after-free related to leaf anon_vma double reuse|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2022-42895](https://nvd.nist.gov/vuln/detail/CVE-2022-42895)|kernel: Information leak in l2cap_parse_conf_req in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-43750](https://nvd.nist.gov/vuln/detail/CVE-2022-43750)|memory corruption in usbmon driver|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2022-4382](https://nvd.nist.gov/vuln/detail/CVE-2022-4382)|kernel: usb: use-after-free write in put_dev|linux-libc-dev|4.19.235-1||
@@ -1378,11 +1431,11 @@
 |MEDIUM|[CVE-2023-1582](https://nvd.nist.gov/vuln/detail/CVE-2023-1582)|Soft lockup occurred during __page_mapcount|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)|Kernel: race between quota disable and quota assign ioctls in fs/btrfs/ioctl.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1637](https://nvd.nist.gov/vuln/detail/CVE-2023-1637)|save/restore speculative MSRs during S3 suspend/resume|linux-libc-dev|4.19.235-1|4.19.249-1|
-|MEDIUM|[CVE-2023-1855](https://nvd.nist.gov/vuln/detail/CVE-2023-1855)|kernel: use-after-free bug in remove function xgene_hwmon_remove|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-1855](https://nvd.nist.gov/vuln/detail/CVE-2023-1855)|use-after-free bug in remove function xgene_hwmon_remove|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)|kernel: Use after free in xen_9pfs_front_remove due to race condition|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-1990](https://nvd.nist.gov/vuln/detail/CVE-2023-1990)|kernel: Use after free bug in ndlc_remove due to race condition|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-1998](https://nvd.nist.gov/vuln/detail/CVE-2023-1998)|Spectre v2 SMT mitigations problem|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)||linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)|Unauthorized management command execution|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-2162](https://nvd.nist.gov/vuln/detail/CVE-2023-2162)|UAF during login when accessing the shost ipaddress|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-2177](https://nvd.nist.gov/vuln/detail/CVE-2023-2177)|NULL pointer dereference problem in sctp_sched_dequeue_common|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-2194](https://nvd.nist.gov/vuln/detail/CVE-2023-2194)|out-of-bounds write in xgene_slimpro_i2c_xfer()|linux-libc-dev|4.19.235-1|4.19.282-1|
@@ -1392,13 +1445,12 @@
 |MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23004](https://nvd.nist.gov/vuln/detail/CVE-2023-23004)|kernel: incorrect check for error case in the malidp_check_pages_threshold|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23006](https://nvd.nist.gov/vuln/detail/CVE-2023-23006)|kernel: incorrect check for error case in the mlx5_get_uars_page|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-23039](https://nvd.nist.gov/vuln/detail/CVE-2023-23039)|kernel: tty: vcc: race condition leading to use-after-free in vcc_open()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)|kernel: slab-out-of-bounds read vulnerabilities in cbq_classify|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)|Kernel: denial of service in atm_tc_enqueue in net/sched/sch_atm.c due to type confusion|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-2483](https://nvd.nist.gov/vuln/detail/CVE-2023-2483)|race condition leading to use-after-free in emac_remove()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-2513](https://nvd.nist.gov/vuln/detail/CVE-2023-2513)|use-after-free in ext4_xattr_set_entry()|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)|double free on sysctl allocation failure|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)|Kernel: A denial of service issue in  az6027 driver in drivers/media/usb/dev-usb/az6027.c|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)|A denial of service issue in  az6027 driver in drivers/media/usb/dev-usb/az6027.c|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|missing consistency checks for CR0 and CR4|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-30772](https://nvd.nist.gov/vuln/detail/CVE-2023-30772)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-31081](https://nvd.nist.gov/vuln/detail/CVE-2023-31081)|An issue was discovered in drivers/media/test-drivers/vidtv/vidtv_brid ...|linux-libc-dev|4.19.235-1||
@@ -1416,21 +1468,21 @@
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python2.7|2.7.16-2+deb10u1||
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python2.7|2.7.16-2+deb10u1||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python2.7-minimal|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python2.7-minimal|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python2.7-minimal|2.7.16-2+deb10u1||
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python2.7-minimal|2.7.16-2+deb10u1||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python2.7-minimal|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python3.7|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.7|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.7|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3.7|3.7.3-2+deb10u3||
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python3.7|3.7.3-2+deb10u3||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.7|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|python: ftplib should not use the host from the PASV response|python3.7-minimal|3.7.3-2+deb10u3||
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|The e-mail module of Python 0 - 2.7.18, 3.x - 3.11 incorrectly parses  ...|python3.7-minimal|3.7.3-2+deb10u3||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)|unzip: Heap out-of-bound writes and reads during conversion of wide string to local string|unzip|6.0-23+deb10u2|6.0-23+deb10u3|
 |MEDIUM|[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)|unzip: SIGSEGV during the conversion of an utf-8 string to a local string|unzip|6.0-23+deb10u2|6.0-23+deb10u3|
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|wget: authorization header disclosure on redirect|wget|1.20.1-1.1||
@@ -1639,8 +1691,11 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|bsdutils|1:2.33.1-0.1||
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.30-3||
 |LOW|[CVE-2017-18018](https://nvd.nist.gov/vuln/detail/CVE-2017-18018)|coreutils: race condition vulnerability in chown and chgrp|coreutils|8.30-3||
-|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|curl|7.64.0-4+deb10u6||
-|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|curl|7.64.0-4+deb10u6||
+|LOW|[CVE-2021-22898](https://nvd.nist.gov/vuln/detail/CVE-2021-22898)|curl: TELNET stack contents disclosure|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|curl|7.64.0-4+deb10u2||
+|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|curl|7.64.0-4+deb10u2||
+|LOW|[CVE-2021-22924](https://nvd.nist.gov/vuln/detail/CVE-2021-22924)|curl: Bad connection reuse due to flawed path name checks|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|dirmngr|2.2.12-1+deb10u1||
 |LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|dirmngr|2.2.12-1+deb10u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|fdisk|2.33.1-0.1||
@@ -1907,11 +1962,17 @@
 |LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl3-gnutls|7.64.0-4+deb10u2||
 |LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl3-gnutls|7.64.0-4+deb10u2||
 |LOW|[CVE-2021-22924](https://nvd.nist.gov/vuln/detail/CVE-2021-22924)|curl: Bad connection reuse due to flawed path name checks|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
-|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|curl: Incorrect handling of control code characters in cookies|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
-|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl4|7.64.0-4+deb10u6||
-|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl4|7.64.0-4+deb10u6||
-|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl4-openssl-dev|7.64.0-4+deb10u6||
-|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl4-openssl-dev|7.64.0-4+deb10u6||
+|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|LOW|[CVE-2021-22898](https://nvd.nist.gov/vuln/detail/CVE-2021-22898)|curl: TELNET stack contents disclosure|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl4|7.64.0-4+deb10u2||
+|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl4|7.64.0-4+deb10u2||
+|LOW|[CVE-2021-22924](https://nvd.nist.gov/vuln/detail/CVE-2021-22924)|curl: Bad connection reuse due to flawed path name checks|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|libcurl4|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
+|LOW|[CVE-2021-22898](https://nvd.nist.gov/vuln/detail/CVE-2021-22898)|curl: TELNET stack contents disclosure|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|LOW|[CVE-2021-22922](https://nvd.nist.gov/vuln/detail/CVE-2021-22922)|curl: Content not matching hash in Metalink is not being discarded|libcurl4-openssl-dev|7.64.0-4+deb10u2||
+|LOW|[CVE-2021-22923](https://nvd.nist.gov/vuln/detail/CVE-2021-22923)|curl: Metalink download sends credentials|libcurl4-openssl-dev|7.64.0-4+deb10u2||
+|LOW|[CVE-2021-22924](https://nvd.nist.gov/vuln/detail/CVE-2021-22924)|curl: Bad connection reuse due to flawed path name checks|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
+|LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|libcurl4-openssl-dev|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
 |LOW|[CVE-2013-0340](https://nvd.nist.gov/vuln/detail/CVE-2013-0340)|expat: internal entity expansion|libexpat1|2.2.6-2+deb10u4||
 |LOW|[CVE-2013-0340](https://nvd.nist.gov/vuln/detail/CVE-2013-0340)|expat: internal entity expansion|libexpat1-dev|2.2.6-2+deb10u4||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libfdisk1|2.33.1-0.1||
@@ -2608,8 +2669,8 @@
 |LOW|[CVE-2022-45886](https://nvd.nist.gov/vuln/detail/CVE-2022-45886)|kernel: use-after-free due to race condition occurring in dvb_net.c|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-45887](https://nvd.nist.gov/vuln/detail/CVE-2022-45887)|kernel: memory leak in ttusb_dec_exit_dvb() in media/usb/ttusb-dec/ttusb_dec.c|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-45919](https://nvd.nist.gov/vuln/detail/CVE-2022-45919)|kernel: use-after-free due to race condition occurring in dvb_ca_en50221.c|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2023-0045](https://nvd.nist.gov/vuln/detail/CVE-2023-0045)|Bypassing Spectre-BTI User Space Mitigations|linux-libc-dev|4.19.235-1|4.19.282-1|
 |LOW|[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)|kernel: KVM: information leak in KVM_GET_DEBUGREGS ioctl on 32-bit systems|linux-libc-dev|4.19.235-1|4.19.282-1|
+|LOW|[CVE-2023-23039](https://nvd.nist.gov/vuln/detail/CVE-2023-23039)|kernel: tty: vcc: race condition leading to use-after-free in vcc_open()|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2023-26242](https://nvd.nist.gov/vuln/detail/CVE-2023-26242)|afu_mmio_region_get_by_offset in drivers/fpga/dfl-afu-region.c in the  ...|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.5-1.1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.5-1.1||
@@ -2697,6 +2758,7 @@
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-1.0|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-dev|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
+|UNKNOWN|[CVE-2023-29659](https://nvd.nist.gov/vuln/detail/CVE-2023-29659)|A Segmentation fault caused by a floating point exception exists in li ...|libheif1|1.3.2-2~deb10u1||
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
@@ -2713,21 +2775,18 @@
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
-|UNKNOWN|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|libperl5.28|5.28.1-6+deb10u1||
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq-dev|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)||linux-libc-dev|4.19.235-1|4.19.282-1|
 |UNKNOWN|[CVE-2023-21102](https://nvd.nist.gov/vuln/detail/CVE-2023-21102)||linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)|An issue was discovered in the Linux kernel before 6.1.11. In net/netr ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
-|UNKNOWN|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl|5.28.1-6+deb10u1||
-|UNKNOWN|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.28.1-6+deb10u1||
-|UNKNOWN|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-modules-5.28|5.28.1-6+deb10u1||
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-05-05
+Date: 2023-05-10
