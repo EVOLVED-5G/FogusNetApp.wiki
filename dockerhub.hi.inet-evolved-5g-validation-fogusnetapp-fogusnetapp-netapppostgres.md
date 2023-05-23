@@ -56,7 +56,7 @@
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-modules-5.24|5.24.1-3+deb9u7||
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|util-linux|2.29.2-1+deb9u1||
 |HIGH|[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)|runc: incorrect handling of inheritable capabilities|github.com/opencontainers/runc|v1.0.1|v1.1.2|
-|HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|runc: volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.0.1|v1.1.5|
+|HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.0.1|v1.1.5|
 |HIGH|[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)|AppArmor can be bypassed when `/proc` inside the container is symlinked with a specific mount config|github.com/opencontainers/runc|v1.0.1|v1.1.5|
 |MEDIUM|[CVE-2019-13627](https://nvd.nist.gov/vuln/detail/CVE-2019-13627)|libgcrypt: ECDSA timing attack allowing private key leak|libgcrypt20|1.7.6-2+deb9u4||
 |MEDIUM|[CVE-2018-16868](https://nvd.nist.gov/vuln/detail/CVE-2018-16868)|gnutls: Bleichenbacher-like side channel leakage in PKCS#1 v1.5 verification and padding oracle veri|libgnutls30|3.5.8-5+deb9u6||
@@ -122,4 +122,4 @@
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|passwd|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 ***
-Date: 2023-05-16
+Date: 2023-05-23
