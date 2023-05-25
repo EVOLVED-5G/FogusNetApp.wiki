@@ -73,7 +73,7 @@
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|runc: integer overflow in netlink bytemsg length field allows attacker to override netlink-based con|github.com/opencontainers/runc|v1.0.1|1.1.0|
 |MEDIUM|[CVE-2022-24769](https://nvd.nist.gov/vuln/detail/CVE-2022-24769)|moby: Default inheritable capabilities for linux container should be empty|github.com/opencontainers/runc|v1.0.1|v1.1.2|
 |MEDIUM|[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)|Rootless runc makes `/sys/fs/cgroup` writable|github.com/opencontainers/runc|v1.0.1|v1.1.5|
-|MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|golang: syscall: faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210817142637-7d9622a276b7|0.0.0-20220412211240-33da011f77ad|
+|MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210817142637-7d9622a276b7|0.0.0-20220412211240-33da011f77ad|
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|bsdutils|1:2.29.2-1+deb9u1||
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.26-3||
 |LOW|[CVE-2018-9234](https://nvd.nist.gov/vuln/detail/CVE-2018-9234)|GnuPG: Unenforced configuration allows for apparently valid certifications actually signed by signin|dirmngr|2.1.18-8~deb9u4||
@@ -122,4 +122,4 @@
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|passwd|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 ***
-Date: 2023-05-23
+Date: 2023-05-25
