@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 53 |
 | HIGH | 635 |
-| MEDIUM | 826 |
+| MEDIUM | 827 |
 | LOW | 1259 |
-| UNKNOWN | 41 |
+| UNKNOWN | 40 |
 
 ***
 
@@ -198,9 +198,9 @@
 |HIGH|[CVE-2023-25221](https://nvd.nist.gov/vuln/detail/CVE-2023-25221)|Libde265 v1.0.10 was discovered to contain a heap-buffer-overflow vuln ...|libde265-0|1.0.3-1+b1|1.0.11-0+deb10u4|
 |HIGH|[CVE-2023-27103](https://nvd.nist.gov/vuln/detail/CVE-2023-27103)|Libde265 v1.0.11 was discovered to contain a heap buffer overflow via  ...|libde265-0|1.0.3-1+b1||
 |HIGH|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|a use-after-free in the doContent function in xmlparse.c|libexpat1|2.2.6-2+deb10u4|2.2.6-2+deb10u5|
-|HIGH|[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)|expat: use-after free caused by overeager destruction of a shared DTD in XML_ExternalEntityParserCre|libexpat1|2.2.6-2+deb10u4|2.2.6-2+deb10u6|
+|HIGH|[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)|use-after free caused by overeager destruction of a shared DTD in XML_ExternalEntityParserCreate|libexpat1|2.2.6-2+deb10u4|2.2.6-2+deb10u6|
 |HIGH|[CVE-2022-40674](https://nvd.nist.gov/vuln/detail/CVE-2022-40674)|a use-after-free in the doContent function in xmlparse.c|libexpat1-dev|2.2.6-2+deb10u4|2.2.6-2+deb10u5|
-|HIGH|[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)|expat: use-after free caused by overeager destruction of a shared DTD in XML_ExternalEntityParserCre|libexpat1-dev|2.2.6-2+deb10u4|2.2.6-2+deb10u6|
+|HIGH|[CVE-2022-43680](https://nvd.nist.gov/vuln/detail/CVE-2022-43680)|use-after free caused by overeager destruction of a shared DTD in XML_ExternalEntityParserCreate|libexpat1-dev|2.2.6-2+deb10u4|2.2.6-2+deb10u6|
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libext2fs2|1.44.5-1+deb10u3||
 |HIGH|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segmentation violation via FNT_Size_Request|libfreetype6|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
 |HIGH|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation via FT_Request_Size|libfreetype6|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
@@ -462,9 +462,9 @@
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|libperl5.28|5.28.1-6+deb10u1||
 |HIGH|[CVE-2022-44638](https://nvd.nist.gov/vuln/detail/CVE-2022-44638)|pixman: Integer overflow in pixman_sample_floor_y leading to heap out-of-bounds write|libpixman-1-0|0.36.0-1|0.36.0-1+deb10u1|
 |HIGH|[CVE-2022-44638](https://nvd.nist.gov/vuln/detail/CVE-2022-44638)|pixman: Integer overflow in pixman_sample_floor_y leading to heap out-of-bounds write|libpixman-1-dev|0.36.0-1|0.36.0-1+deb10u1|
-|HIGH|[CVE-2022-2625](https://nvd.nist.gov/vuln/detail/CVE-2022-2625)|postgresql: Extension scripts replace objects not belonging to the extension.|libpq-dev|11.16-0+deb10u1|11.17-0+deb10u1|
+|HIGH|[CVE-2022-2625](https://nvd.nist.gov/vuln/detail/CVE-2022-2625)|Extension scripts replace objects not belonging to the extension.|libpq-dev|11.16-0+deb10u1|11.17-0+deb10u1|
 |HIGH|[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)|schema_element defeats protective search_path changes|libpq-dev|11.16-0+deb10u1|11.20-0+deb10u1|
-|HIGH|[CVE-2022-2625](https://nvd.nist.gov/vuln/detail/CVE-2022-2625)|postgresql: Extension scripts replace objects not belonging to the extension.|libpq5|11.16-0+deb10u1|11.17-0+deb10u1|
+|HIGH|[CVE-2022-2625](https://nvd.nist.gov/vuln/detail/CVE-2022-2625)|Extension scripts replace objects not belonging to the extension.|libpq5|11.16-0+deb10u1|11.17-0+deb10u1|
 |HIGH|[CVE-2023-2454](https://nvd.nist.gov/vuln/detail/CVE-2023-2454)|schema_element defeats protective search_path changes|libpq5|11.16-0+deb10u1|11.20-0+deb10u1|
 |HIGH|[CVE-2015-20107](https://nvd.nist.gov/vuln/detail/CVE-2015-20107)|python: mailcap: findmatch() function does not sanitize the second argument|libpython2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |HIGH|[CVE-2019-20907](https://nvd.nist.gov/vuln/detail/CVE-2019-20907)|python: infinite loop in the tarfile module via crafted TAR archive|libpython2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
@@ -537,11 +537,11 @@
 |HIGH|[CVE-2023-1999](https://nvd.nist.gov/vuln/detail/CVE-2023-1999)|Double-free in libwebp|libwebpdemux2|0.6.1-2+deb10u1||
 |HIGH|[CVE-2023-1999](https://nvd.nist.gov/vuln/detail/CVE-2023-1999)|Double-free in libwebp|libwebpmux3|0.6.1-2+deb10u1||
 |HIGH|[CVE-2017-16932](https://nvd.nist.gov/vuln/detail/CVE-2017-16932)|libxml2: Infinite recursion in parameter entities|libxml2|2.9.4+dfsg1-7+deb10u4||
-|HIGH|[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)|libxml2: integer overflows with XML_PARSE_HUGE|libxml2|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
-|HIGH|[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)|libxml2: dict corruption caused by entity reference cycles|libxml2|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
+|HIGH|[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)|integer overflows with XML_PARSE_HUGE|libxml2|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
+|HIGH|[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)|dict corruption caused by entity reference cycles|libxml2|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
 |HIGH|[CVE-2017-16932](https://nvd.nist.gov/vuln/detail/CVE-2017-16932)|libxml2: Infinite recursion in parameter entities|libxml2-dev|2.9.4+dfsg1-7+deb10u4||
-|HIGH|[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)|libxml2: integer overflows with XML_PARSE_HUGE|libxml2-dev|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
-|HIGH|[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)|libxml2: dict corruption caused by entity reference cycles|libxml2-dev|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
+|HIGH|[CVE-2022-40303](https://nvd.nist.gov/vuln/detail/CVE-2022-40303)|integer overflows with XML_PARSE_HUGE|libxml2-dev|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
+|HIGH|[CVE-2022-40304](https://nvd.nist.gov/vuln/detail/CVE-2022-40304)|dict corruption caused by entity reference cycles|libxml2-dev|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u5|
 |HIGH|[CVE-2019-5815](https://nvd.nist.gov/vuln/detail/CVE-2019-5815)|chromium-browser: Heap buffer overflow in Blink|libxslt1-dev|1.1.32-2.2~deb10u1|1.1.32-2.2~deb10u2|
 |HIGH|[CVE-2021-30560](https://nvd.nist.gov/vuln/detail/CVE-2021-30560)|Use after free in Blink XSLT in Google Chrome prior to 91.0.4472.164 a ...|libxslt1-dev|1.1.32-2.2~deb10u1|1.1.32-2.2~deb10u2|
 |HIGH|[CVE-2019-5815](https://nvd.nist.gov/vuln/detail/CVE-2019-5815)|chromium-browser: Heap buffer overflow in Blink|libxslt1.1|1.1.32-2.2~deb10u1|1.1.32-2.2~deb10u2|
@@ -1154,13 +1154,13 @@
 |MEDIUM|[CVE-2023-2157](https://nvd.nist.gov/vuln/detail/CVE-2023-2157)|heap overflow vulnerability|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|mariadb: NULL pointer dereference in spider_db_mbase::print_warnings()|libmariadb-dev|1:10.3.34-0+deb10u1||
+|MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|libmariadb-dev|1:10.3.34-0+deb10u1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb-dev-compat|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|mariadb: NULL pointer dereference in spider_db_mbase::print_warnings()|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
+|MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|libmariadb-dev-compat|1:10.3.34-0+deb10u1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|libmariadb3|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|mariadb: NULL pointer dereference in spider_db_mbase::print_warnings()|libmariadb3|1:10.3.34-0+deb10u1||
+|MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|libmariadb3|1:10.3.34-0+deb10u1||
 |MEDIUM|[CVE-2020-16587](https://nvd.nist.gov/vuln/detail/CVE-2020-16587)|OpenEXR: A heap-based buffer overflow in chunkOffsetReconstruction in ImfMultiPartInputFile.cpp coul|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
 |MEDIUM|[CVE-2020-16588](https://nvd.nist.gov/vuln/detail/CVE-2020-16588)|OpenEXR: A Null Pointer Deference in generatePreview in makePreview.cpp could result in a DOS via a |libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
 |MEDIUM|[CVE-2020-16589](https://nvd.nist.gov/vuln/detail/CVE-2020-16589)|OpenEXR: A heap-based buffer overflow in writeTileData in ImfTiledOutputFile.cpp could result in a D|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
@@ -1458,7 +1458,7 @@
 |MEDIUM|[CVE-2023-0160](https://nvd.nist.gov/vuln/detail/CVE-2023-0160)|kernel: possibility of deadlock in libbpf function sock_hash_delete_elem|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0394](https://nvd.nist.gov/vuln/detail/CVE-2023-0394)|NULL pointer dereference in rawv6_push_pending_frames|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)|speculative pointer dereference in do_prlimit() in kernel/sys.c|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)||linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)|Copy_from_user on 64-bit versions of the Linux kernel does not impleme ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-0590](https://nvd.nist.gov/vuln/detail/CVE-2023-0590)|use-after-free due to race condition in qdisc_graft()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)|Randomize per-cpu entry area|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)|kernel: multiple issues for the Video for Linux version 2 test driver|linux-libc-dev|4.19.235-1||
@@ -1500,10 +1500,11 @@
 |MEDIUM|[CVE-2023-31084](https://nvd.nist.gov/vuln/detail/CVE-2023-31084)|An issue was discovered in drivers/media/dvb-core/dvb_frontend.c in th ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-31085](https://nvd.nist.gov/vuln/detail/CVE-2023-31085)|An issue was discovered in drivers/mtd/ubi/cdev.c in the Linux kernel  ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)|An issue was discovered in the Linux kernel before 6.1.11. In net/netr ...|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-33288](https://nvd.nist.gov/vuln/detail/CVE-2023-33288)|use-after-free in bq24190_remove in drivers/power/supply/bq24190_charger.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
-|MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|mariadb: NULL pointer dereference in spider_db_mbase::print_warnings()|mariadb-common|1:10.3.34-0+deb10u1||
+|MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|mariadb-common|1:10.3.34-0+deb10u1||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|openssl: AES OCB fails to encrypt some bytes|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.1n-0+deb10u2||
@@ -1743,7 +1744,7 @@
 |LOW|[CVE-2022-35252](https://nvd.nist.gov/vuln/detail/CVE-2022-35252)|Incorrect handling of control code characters in cookies|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
 |LOW|[CVE-2023-28320](https://nvd.nist.gov/vuln/detail/CVE-2023-28320)|siglongjmp race condition may lead to crash|curl|7.64.0-4+deb10u2||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|dirmngr|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|dirmngr|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|dirmngr|2.2.12-1+deb10u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|fdisk|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|fdisk|2.33.1-0.1||
 |LOW|[CVE-2018-1000021](https://nvd.nist.gov/vuln/detail/CVE-2018-1000021)|git: client prints server-sent ANSI escape codes to the terminal, allowing for unverified messages t|git|1:2.20.1-2+deb10u3||
@@ -1753,25 +1754,25 @@
 |LOW|[CVE-2022-24975](https://nvd.nist.gov/vuln/detail/CVE-2022-24975)|git: The --mirror option for git leaks secret for deleted content, aka the "GitBleed"|git-man|1:2.20.1-2+deb10u3||
 |LOW|[CVE-2023-25815](https://nvd.nist.gov/vuln/detail/CVE-2023-25815)|malicious placement of crafted messages when git was compiled with runtime prefix|git-man|1:2.20.1-2+deb10u3||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gnupg|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gnupg|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gnupg|2.2.12-1+deb10u1||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gnupg-l10n|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gnupg-l10n|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gnupg-l10n|2.2.12-1+deb10u1||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gnupg-utils|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gnupg-utils|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gnupg-utils|2.2.12-1+deb10u1||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gpg|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpg|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpg|2.2.12-1+deb10u1||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gpg-agent|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpg-agent|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpg-agent|2.2.12-1+deb10u1||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gpg-wks-client|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpg-wks-client|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpg-wks-client|2.2.12-1+deb10u1||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gpg-wks-server|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpg-wks-server|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpg-wks-server|2.2.12-1+deb10u1||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gpgconf|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpgconf|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpgconf|2.2.12-1+deb10u1||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gpgsm|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpgsm|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpgsm|2.2.12-1+deb10u1||
 |LOW|[CVE-2019-14855](https://nvd.nist.gov/vuln/detail/CVE-2019-14855)|gnupg2: OpenPGP Key Certification Forgeries with SHA-1|gpgv|2.2.12-1+deb10u1||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpgv|2.2.12-1+deb10u1||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpgv|2.2.12-1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2824,7 +2825,6 @@
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[CVE-2020-36694](https://nvd.nist.gov/vuln/detail/CVE-2020-36694)|An issue was discovered in netfilter in the Linux kernel before 5.10.  ...|linux-libc-dev|4.19.235-1||
-|UNKNOWN|[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |UNKNOWN|[CVE-2023-33250](https://nvd.nist.gov/vuln/detail/CVE-2023-33250)|The Linux kernel 6.3 has a use-after-free in iopt_unmap_iova_range in  ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
@@ -2833,4 +2833,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-05-25
+Date: 2023-05-26
