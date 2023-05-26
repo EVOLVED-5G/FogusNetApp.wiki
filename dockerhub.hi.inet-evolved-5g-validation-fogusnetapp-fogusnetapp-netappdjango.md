@@ -6,11 +6,10 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 19 |
-| HIGH | 232 |
-| MEDIUM | 256 |
+| CRITICAL | 21 |
+| HIGH | 230 |
+| MEDIUM | 255 |
 | LOW | 630 |
-| UNKNOWN | 2 |
 
 ***
 
@@ -35,6 +34,8 @@
 |CRITICAL|[CVE-2019-8457](https://nvd.nist.gov/vuln/detail/CVE-2019-8457)|sqlite: heap out-of-bound read in function rtreenode()|libdb5.3-dev|5.3.28+dfsg1-0.8||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|libpython3.9-minimal|3.9.2-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|libpython3.9-stdlib|3.9.2-1||
+|CRITICAL|[CVE-2020-36694](https://nvd.nist.gov/vuln/detail/CVE-2020-36694)|An issue was discovered in netfilter in the Linux kernel before 5.10.  ...|linux-libc-dev|5.10.179-1||
+|CRITICAL|[CVE-2023-33250](https://nvd.nist.gov/vuln/detail/CVE-2023-33250)|The Linux kernel 6.3 has a use-after-free in iopt_unmap_iova_range in  ...|linux-libc-dev|5.10.179-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|python3.9|3.9.2-1||
 |CRITICAL|[CVE-2021-29921](https://nvd.nist.gov/vuln/detail/CVE-2021-29921)|python-ipaddress: Improper input validation of octal strings|python3.9-minimal|3.9.2-1||
 |HIGH|[CVE-2022-3715](https://nvd.nist.gov/vuln/detail/CVE-2022-3715)|a heap-buffer-overflow in valid_parameter_transform|bash|5.1-2+deb11u1||
@@ -262,12 +263,10 @@
 |HIGH|[CVE-2022-42919](https://nvd.nist.gov/vuln/detail/CVE-2022-42919)|local privilege escalation via the multiprocessing forkserver start method|python3.9-minimal|3.9.2-1||
 |HIGH|[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)|CPU denial of service via inefficient IDNA decoder|python3.9-minimal|3.9.2-1||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.9-minimal|3.9.2-1||
-|HIGH|[CVE-2021-44420](https://nvd.nist.gov/vuln/detail/CVE-2021-44420)|django: potential bypass of an upstream access control based on URL paths|Django|3.1.13|2.2.25, 3.1.14, 3.2.10|
 |HIGH|[CVE-2022-29217](https://nvd.nist.gov/vuln/detail/CVE-2022-29217)|Key confusion through non-blocklisted public key formats|PyJWT|1.7.1|2.4.0|
 |HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.7|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
-|HIGH|[CVE-2021-32839](https://nvd.nist.gov/vuln/detail/CVE-2021-32839)|python-sqlparse: ReDoS via regular expression in StripComments filter|sqlparse|0.4.1|0.4.2|
 |HIGH|[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)|remote attackers can cause  denial of service via attacker controlled input to wheel cli|wheel|0.36.2|0.38.1|
 |MEDIUM|[CVE-2023-23915](https://nvd.nist.gov/vuln/detail/CVE-2023-23915)|HSTS amnesia with --parallel|curl|7.74.0-1.3+deb11u7||
 |MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|SSH connection too eager reuse still|curl|7.74.0-1.3+deb11u7||
@@ -524,7 +523,6 @@
 |MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
 |MEDIUM|[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)|Unintended leak of Proxy-Authorization header|requests|2.26.0|2.31.0|
 |MEDIUM|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|Regular Expression Denial of Service (ReDoS) in package_index.py|setuptools|57.5.0|65.5.1|
-|MEDIUM|[CVE-2023-30608](https://nvd.nist.gov/vuln/detail/CVE-2023-30608)|Parser contains a regular expression that is vulnerable to ReDOS (Regular Expression Denial of Servi|sqlparse|0.4.1|0.4.4|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|2.2.4||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils|2.35.2-2||
 |LOW|[CVE-2018-12934](https://nvd.nist.gov/vuln/detail/CVE-2018-12934)|binutils: Uncontrolled Resource Consumption in remember_Ktype in cplus-dem.c|binutils|2.35.2-2||
@@ -1155,7 +1153,5 @@
 |LOW|[CVE-2021-4217](https://nvd.nist.gov/vuln/detail/CVE-2021-4217)|unzip: Null pointer dereference in Unicode strings code|unzip|6.0-26+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux|2.36.1-8+deb11u1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
-|UNKNOWN|[CVE-2020-36694](https://nvd.nist.gov/vuln/detail/CVE-2020-36694)|An issue was discovered in netfilter in the Linux kernel before 5.10.  ...|linux-libc-dev|5.10.179-1||
-|UNKNOWN|[CVE-2023-33250](https://nvd.nist.gov/vuln/detail/CVE-2023-33250)|The Linux kernel 6.3 has a use-after-free in iopt_unmap_iova_range in  ...|linux-libc-dev|5.10.179-1||
 ***
 Date: 2023-05-26
