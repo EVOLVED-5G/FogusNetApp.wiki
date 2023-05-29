@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 54 |
 | HIGH | 630 |
-| MEDIUM | 819 |
-| LOW | 1262 |
-| UNKNOWN | 38 |
+| MEDIUM | 821 |
+| LOW | 1264 |
+| UNKNOWN | 34 |
 
 ***
 
@@ -818,6 +818,8 @@
 |MEDIUM|[CVE-2019-25013](https://nvd.nist.gov/vuln/detail/CVE-2019-25013)|glibc: buffer over-read in iconv when processing invalid multi-byte input sequences in the EUC-KR en|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
 |MEDIUM|[CVE-2020-10029](https://nvd.nist.gov/vuln/detail/CVE-2020-10029)|glibc: stack corruption from crafted input in cosl, sinl, sincosl, and tanl functions|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
 |MEDIUM|[CVE-2020-27618](https://nvd.nist.gov/vuln/detail/CVE-2020-27618)|glibc: iconv when processing invalid multi-byte input sequences fails to advance the input state, wh|libc6-dev|2.28-10+deb10u1|2.28-10+deb10u2|
+|MEDIUM|[CVE-2023-2603](https://nvd.nist.gov/vuln/detail/CVE-2023-2603)|Integer Overflow in _libcap_strdup()|libcap2|1:2.25-2||
+|MEDIUM|[CVE-2023-2603](https://nvd.nist.gov/vuln/detail/CVE-2023-2603)|Integer Overflow in _libcap_strdup()|libcap2-bin|1:2.25-2||
 |MEDIUM|[CVE-2021-22947](https://nvd.nist.gov/vuln/detail/CVE-2021-22947)|curl: Server responses received before STARTTLS processed after TLS handshake|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
 |MEDIUM|[CVE-2022-27774](https://nvd.nist.gov/vuln/detail/CVE-2022-27774)|curl: credential leak on redirect|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
 |MEDIUM|[CVE-2022-27776](https://nvd.nist.gov/vuln/detail/CVE-2022-27776)|curl: auth/cookie leak on redirect|libcurl3-gnutls|7.64.0-4+deb10u2|7.64.0-4+deb10u3|
@@ -1990,6 +1992,8 @@
 |LOW|[CVE-2018-18064](https://nvd.nist.gov/vuln/detail/CVE-2018-18064)|cairo: Stack-based buffer overflow via parsing of crafted WebKitGTK+ document|libcairo2-dev|1.16.0-4+deb10u1||
 |LOW|[CVE-2019-6461](https://nvd.nist.gov/vuln/detail/CVE-2019-6461)|cairo: assertion problem in _cairo_arc_in_direction in cairo-arc.c|libcairo2-dev|1.16.0-4+deb10u1||
 |LOW|[CVE-2019-6462](https://nvd.nist.gov/vuln/detail/CVE-2019-6462)|cairo: infinite loop in the function _arc_error_normalized in the file cairo-arc.c|libcairo2-dev|1.16.0-4+deb10u1||
+|LOW|[CVE-2023-2602](https://nvd.nist.gov/vuln/detail/CVE-2023-2602)|Memory Leak on pthread_create() Error|libcap2|1:2.25-2||
+|LOW|[CVE-2023-2602](https://nvd.nist.gov/vuln/detail/CVE-2023-2602)|Memory Leak on pthread_create() Error|libcap2-bin|1:2.25-2||
 |LOW|[CVE-2017-8834](https://nvd.nist.gov/vuln/detail/CVE-2017-8834)|libcroco: Memory allocation failure in the cr_tknzr_parse_comment function|libcroco3|0.6.12-3||
 |LOW|[CVE-2017-8871](https://nvd.nist.gov/vuln/detail/CVE-2017-8871)|libcroco: Infinite loop in the cr_parser_parse_selector_core function|libcroco3|0.6.12-3||
 |LOW|[CVE-2020-12825](https://nvd.nist.gov/vuln/detail/CVE-2020-12825)|libcroco: Stack overflow in function cr_parser_parse_any_core in cr-parser.c|libcroco3|0.6.12-3||
@@ -2791,10 +2795,6 @@
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-1.0|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
 |UNKNOWN|[DLA-3112-1](https://nvd.nist.gov/vuln/detail/DLA-3112-1)|bzip2 - bugfix update|libbz2-dev|1.0.6-9.2~deb10u1|1.0.6-9.2~deb10u2|
-|UNKNOWN|[CVE-2023-2602](https://nvd.nist.gov/vuln/detail/CVE-2023-2602)|[LCAP-CR-23-01]|libcap2|1:2.25-2||
-|UNKNOWN|[CVE-2023-2603](https://nvd.nist.gov/vuln/detail/CVE-2023-2603)|[LCAP-CR-23-02]|libcap2|1:2.25-2||
-|UNKNOWN|[CVE-2023-2602](https://nvd.nist.gov/vuln/detail/CVE-2023-2602)|[LCAP-CR-23-01]|libcap2-bin|1:2.25-2||
-|UNKNOWN|[CVE-2023-2603](https://nvd.nist.gov/vuln/detail/CVE-2023-2603)|[LCAP-CR-23-02]|libcap2-bin|1:2.25-2||
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
 |UNKNOWN|[DLA-3357-2](https://nvd.nist.gov/vuln/detail/DLA-3357-2)|imagemagick - regression update|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u4|
