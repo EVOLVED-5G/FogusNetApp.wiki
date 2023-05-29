@@ -6,10 +6,10 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| CRITICAL | 55 |
-| HIGH | 635 |
-| MEDIUM | 827 |
-| LOW | 1259 |
+| CRITICAL | 54 |
+| HIGH | 630 |
+| MEDIUM | 819 |
+| LOW | 1262 |
 | UNKNOWN | 38 |
 
 ***
@@ -65,7 +65,6 @@
 |CRITICAL|[CVE-2021-46848](https://nvd.nist.gov/vuln/detail/CVE-2021-46848)|libtasn1: Out-of-bound access in ETYPE_OK|libtasn1-6|4.13-3|4.13-3+deb10u1|
 |CRITICAL|[CVE-2021-46848](https://nvd.nist.gov/vuln/detail/CVE-2021-46848)|libtasn1: Out-of-bound access in ETYPE_OK|libtasn1-6-dev|4.13-3|4.13-3+deb10u1|
 |CRITICAL|[CVE-2020-36694](https://nvd.nist.gov/vuln/detail/CVE-2020-36694)|An issue was discovered in netfilter in the Linux kernel before 5.10.  ...|linux-libc-dev|4.19.235-1||
-|CRITICAL|[CVE-2023-33250](https://nvd.nist.gov/vuln/detail/CVE-2023-33250)|The Linux kernel 6.3 has a use-after-free in iopt_unmap_iova_range in  ...|linux-libc-dev|4.19.235-1||
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|openssl: the c_rehash script allows command injection|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u3|
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|python2.7|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|python2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
@@ -206,10 +205,8 @@
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libext2fs2|1.44.5-1+deb10u3||
 |HIGH|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segmentation violation via FNT_Size_Request|libfreetype6|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
 |HIGH|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation via FT_Request_Size|libfreetype6|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
-|HIGH|[CVE-2023-2004](https://nvd.nist.gov/vuln/detail/CVE-2023-2004)|integer overflowin in tt_hvadvance_adjust() in src/truetype/ttgxvar.c|libfreetype6|2.9.1-3+deb10u2||
 |HIGH|[CVE-2022-27405](https://nvd.nist.gov/vuln/detail/CVE-2022-27405)|FreeType: Segmentation violation via FNT_Size_Request|libfreetype6-dev|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
 |HIGH|[CVE-2022-27406](https://nvd.nist.gov/vuln/detail/CVE-2022-27406)|Freetype: Segmentation violation via FT_Request_Size|libfreetype6-dev|2.9.1-3+deb10u2|2.9.1-3+deb10u3|
-|HIGH|[CVE-2023-2004](https://nvd.nist.gov/vuln/detail/CVE-2023-2004)|integer overflowin in tt_hvadvance_adjust() in src/truetype/ttgxvar.c|libfreetype6-dev|2.9.1-3+deb10u2||
 |HIGH|[CVE-2022-25308](https://nvd.nist.gov/vuln/detail/CVE-2022-25308)|fribidi: Stack based buffer overflow|libfribidi0|1.0.5-3.1+deb10u1|1.0.5-3.1+deb10u2|
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libgcc-8-dev|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libgcc-8-dev|8.3.0-6||
@@ -629,11 +626,8 @@
 |HIGH|[CVE-2023-1989](https://nvd.nist.gov/vuln/detail/CVE-2023-1989)|Use after free bug in btsdio_remove due to race condition|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)|DPT I2O controller TOCTOU information disclosure vulnerability|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-20938](https://nvd.nist.gov/vuln/detail/CVE-2023-20938)|In binder_transaction_buffer_release of binder.c, there is a possible  ...|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-21102](https://nvd.nist.gov/vuln/detail/CVE-2023-21102)|In __efi_rt_asm_wrapper of efi-rt-wrapper.S, there is a possible bypas ...|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-2124](https://nvd.nist.gov/vuln/detail/CVE-2023-2124)|OOB access in the Linux kernel's XFS subsystem|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)|kernel: missing platform_device_put() and kfree() calls in an error path in dwc3_qcom_acpi_register_|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-23003](https://nvd.nist.gov/vuln/detail/CVE-2023-23003)|kernel: missing check for return value of hashmap__new() in the function expr__ctx_new|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-23559](https://nvd.nist.gov/vuln/detail/CVE-2023-23559)|kernel: Integer overflow in function rndis_query_oid of rndis_wlan.c|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)|double free in hci_conn_cleanup of the bluetooth subsystem|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NULL point|linux-libc-dev|4.19.235-1||
@@ -1463,7 +1457,7 @@
 |MEDIUM|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)|Copy_from_user on 64-bit versions of the Linux kernel does not impleme ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-0590](https://nvd.nist.gov/vuln/detail/CVE-2023-0590)|use-after-free due to race condition in qdisc_graft()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)|Randomize per-cpu entry area|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)|kernel: multiple issues for the Video for Linux version 2 test driver|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)|kernel: multiple issues for the Video for Linux version 2 test driver|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)|kernel: HID: check empty report_list in hid_validate_values()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-1074](https://nvd.nist.gov/vuln/detail/CVE-2023-1074)|kernel: sctp: fail if no bound addresses can be used for a given scope|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)|kernel: tap: tap_open(): correctly initialize socket uid|linux-libc-dev|4.19.235-1||
@@ -1473,7 +1467,6 @@
 |MEDIUM|[CVE-2023-1249](https://nvd.nist.gov/vuln/detail/CVE-2023-1249)|kernel: missing mmap_lock in file_files_note that could possibly lead to a use after free in the cor|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1382](https://nvd.nist.gov/vuln/detail/CVE-2023-1382)|denial of service in tipc_conn_close|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2023-1582](https://nvd.nist.gov/vuln/detail/CVE-2023-1582)|Soft lockup occurred during __page_mapcount|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-1611](https://nvd.nist.gov/vuln/detail/CVE-2023-1611)|Kernel: race between quota disable and quota assign ioctls in fs/btrfs/ioctl.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1637](https://nvd.nist.gov/vuln/detail/CVE-2023-1637)|save/restore speculative MSRs during S3 suspend/resume|linux-libc-dev|4.19.235-1|4.19.249-1|
 |MEDIUM|[CVE-2023-1855](https://nvd.nist.gov/vuln/detail/CVE-2023-1855)|use-after-free bug in remove function xgene_hwmon_remove|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-1859](https://nvd.nist.gov/vuln/detail/CVE-2023-1859)|kernel: Use after free in xen_9pfs_front_remove due to race condition|linux-libc-dev|4.19.235-1|4.19.282-1|
@@ -1484,11 +1477,6 @@
 |MEDIUM|[CVE-2023-2177](https://nvd.nist.gov/vuln/detail/CVE-2023-2177)|NULL pointer dereference problem in sctp_sched_dequeue_common|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-2194](https://nvd.nist.gov/vuln/detail/CVE-2023-2194)|out-of-bounds write in xgene_slimpro_i2c_xfer()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)|A possible deadlock in dm_get_inactive_table in dm- ioctl.c leads to dos|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-22998](https://nvd.nist.gov/vuln/detail/CVE-2023-22998)|kernel: drm/virtio: improper return value check in virtio_gpu_object_shmem_init()|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-22999](https://nvd.nist.gov/vuln/detail/CVE-2023-22999)|kernel: usb: dwc3: qcom: improper return value check in dwc3_qcom_probe()|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-23004](https://nvd.nist.gov/vuln/detail/CVE-2023-23004)|kernel: incorrect check for error case in the malidp_check_pages_threshold|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-23006](https://nvd.nist.gov/vuln/detail/CVE-2023-23006)|kernel: incorrect check for error case in the mlx5_get_uars_page|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)|slab-out-of-bounds read vulnerabilities in cbq_classify|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-23455](https://nvd.nist.gov/vuln/detail/CVE-2023-23455)|Kernel: denial of service in atm_tc_enqueue in net/sched/sch_atm.c due to type confusion|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-2513](https://nvd.nist.gov/vuln/detail/CVE-2023-2513)|use-after-free in ext4_xattr_set_entry()|linux-libc-dev|4.19.235-1|4.19.260-1|
@@ -1496,11 +1484,9 @@
 |MEDIUM|[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)|A denial of service issue in  az6027 driver in drivers/media/usb/dev-usb/az6027.c|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|missing consistency checks for CR0 and CR4|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-30772](https://nvd.nist.gov/vuln/detail/CVE-2023-30772)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-31081](https://nvd.nist.gov/vuln/detail/CVE-2023-31081)|An issue was discovered in drivers/media/test-drivers/vidtv/vidtv_brid ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-31082](https://nvd.nist.gov/vuln/detail/CVE-2023-31082)|An issue was discovered in drivers/tty/n_gsm.c in the Linux kernel 6.2 ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)|An issue was discovered in drivers/bluetooth/hci_ldisc.c in the Linux  ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-31084](https://nvd.nist.gov/vuln/detail/CVE-2023-31084)|An issue was discovered in drivers/media/dvb-core/dvb_frontend.c in th ...|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-31085](https://nvd.nist.gov/vuln/detail/CVE-2023-31085)|An issue was discovered in drivers/mtd/ubi/cdev.c in the Linux kernel  ...|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)|An issue was discovered in the Linux kernel before 6.1.11. In net/netr ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-33288](https://nvd.nist.gov/vuln/detail/CVE-2023-33288)|use-after-free in bq24190_remove in drivers/power/supply/bq24190_charger.c|linux-libc-dev|4.19.235-1||
@@ -2718,8 +2704,11 @@
 |LOW|[CVE-2022-45887](https://nvd.nist.gov/vuln/detail/CVE-2022-45887)|kernel: memory leak in ttusb_dec_exit_dvb() in media/usb/ttusb-dec/ttusb_dec.c|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-45919](https://nvd.nist.gov/vuln/detail/CVE-2022-45919)|kernel: use-after-free due to race condition occurring in dvb_ca_en50221.c|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)|information leak in KVM_GET_DEBUGREGS ioctl on 32-bit systems|linux-libc-dev|4.19.235-1|4.19.282-1|
+|LOW|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|4.19.235-1||
+|LOW|[CVE-2023-23003](https://nvd.nist.gov/vuln/detail/CVE-2023-23003)|kernel: missing check for return value of hashmap__new() in the function expr__ctx_new|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2023-23039](https://nvd.nist.gov/vuln/detail/CVE-2023-23039)|kernel: tty: vcc: race condition leading to use-after-free in vcc_open()|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2023-26242](https://nvd.nist.gov/vuln/detail/CVE-2023-26242)|afu_mmio_region_get_by_offset in drivers/fpga/dfl-afu-region.c in the  ...|linux-libc-dev|4.19.235-1||
+|LOW|[CVE-2023-31085](https://nvd.nist.gov/vuln/detail/CVE-2023-31085)|An issue was discovered in drivers/mtd/ubi/cdev.c in the Linux kernel  ...|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.5-1.1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.5-1.1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|login|1:4.5-1.1||
@@ -2833,4 +2822,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-05-26
+Date: 2023-05-29
