@@ -7,7 +7,7 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 20 |
-| HIGH | 238 |
+| HIGH | 237 |
 | MEDIUM | 252 |
 | LOW | 647 |
 
@@ -270,7 +270,6 @@
 |HIGH|[CVE-2022-42919](https://nvd.nist.gov/vuln/detail/CVE-2022-42919)|local privilege escalation via the multiprocessing forkserver start method|python3.9-minimal|3.9.2-1||
 |HIGH|[CVE-2022-45061](https://nvd.nist.gov/vuln/detail/CVE-2022-45061)|CPU denial of service via inefficient IDNA decoder|python3.9-minimal|3.9.2-1||
 |HIGH|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.9-minimal|3.9.2-1||
-|HIGH|[CVE-2022-29217](https://nvd.nist.gov/vuln/detail/CVE-2022-29217)|Key confusion through non-blocklisted public key formats|PyJWT|1.7.1|2.4.0|
 |HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.7|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
