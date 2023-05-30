@@ -9,7 +9,7 @@
 | CRITICAL | 54 |
 | HIGH | 630 |
 | MEDIUM | 821 |
-| LOW | 1264 |
+| LOW | 1277 |
 | UNKNOWN | 34 |
 
 ***
@@ -632,7 +632,7 @@
 |HIGH|[CVE-2023-28464](https://nvd.nist.gov/vuln/detail/CVE-2023-28464)|double free in hci_conn_cleanup of the bluetooth subsystem|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NULL point|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)|out-of-bounds write in qfq_change_class function|linux-libc-dev|4.19.235-1|4.19.282-1|
-|HIGH|[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)|use-after-free in Netfilter nf_tables when processing batch requests can lead to privilege escalatio|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)|use-after-free in nf_tables when processing batch requests can lead to privilege escalation|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)|mariadb: use-after-poison when complex conversion is involved in blob|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
@@ -1798,6 +1798,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -1833,6 +1834,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -1868,6 +1870,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2018-5709](https://nvd.nist.gov/vuln/detail/CVE-2018-5709)|krb5: integer overflow in dbentry->n_key_data in kadmin/dbutil/dump.c|krb5-multidev|1.17-3+deb10u3||
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|libapt-pkg5.0|1.8.2.3||
 |LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|libbinutils|2.31.1-16||
@@ -2101,6 +2104,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2136,6 +2140,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2171,6 +2176,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2206,6 +2212,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2241,6 +2248,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2276,6 +2284,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2311,6 +2320,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2346,6 +2356,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2381,6 +2392,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406)|A design flaw in image processing software that modifies JPEG images m ...|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134)|GraphicsMagick/ImageMagick: multiple crash or DoS issues|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2016-8678](https://nvd.nist.gov/vuln/detail/CVE-2016-8678)|ImageMagick: Heap-buffer overflow in IsPixelMonochrome|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
@@ -2416,6 +2428,7 @@
 |LOW|[CVE-2021-20311](https://nvd.nist.gov/vuln/detail/CVE-2021-20311)|ImageMagick: Division by zero in sRGBTransformImage() in MagickCore/colorspace.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-3574](https://nvd.nist.gov/vuln/detail/CVE-2021-3574)|ImageMagick: memory leaks with convert command|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2021-39212](https://nvd.nist.gov/vuln/detail/CVE-2021-39212)|ImageMagick: possible read or write in postscript files|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u5|
+|LOW|[CVE-2023-34152](https://nvd.nist.gov/vuln/detail/CVE-2023-34152)|RCE (shell command injection) vulnerability in OpenBlob with --enable-pipes configured|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libmount-dev|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount-dev|2.33.1-0.1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libmount1|2.33.1-0.1||
@@ -2822,4 +2835,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-05-29
+Date: 2023-05-30
