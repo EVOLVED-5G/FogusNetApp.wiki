@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 50 |
 | HIGH | 634 |
-| MEDIUM | 827 |
+| MEDIUM | 828 |
 | LOW | 1287 |
 | UNKNOWN | 36 |
 
@@ -572,7 +572,7 @@
 |HIGH|[CVE-2022-20566](https://nvd.nist.gov/vuln/detail/CVE-2022-20566)|possible use after free due to improper locking in l2cap_chan_put of l2cap_core|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-2588](https://nvd.nist.gov/vuln/detail/CVE-2022-2588)|a use-after-free in cls_route filter implementation may lead to privilege escalation|linux-libc-dev|4.19.235-1|4.19.260-1|
 |HIGH|[CVE-2022-26365](https://nvd.nist.gov/vuln/detail/CVE-2022-26365)|Linux disk/nic frontends data leaks T[his CNA information record relat ...|linux-libc-dev|4.19.235-1|4.19.260-1|
-|HIGH|[CVE-2022-2639](https://nvd.nist.gov/vuln/detail/CVE-2022-2639)|kernel: openvswitch: integer underflow leads to out-of-bounds write in reserve_sfa_size()|linux-libc-dev|4.19.235-1|4.19.249-1|
+|HIGH|[CVE-2022-2639](https://nvd.nist.gov/vuln/detail/CVE-2022-2639)|integer underflow leads to out-of-bounds write in reserve_sfa_size()|linux-libc-dev|4.19.235-1|4.19.249-1|
 |HIGH|[CVE-2022-26490](https://nvd.nist.gov/vuln/detail/CVE-2022-26490)|kernel: potential buffer overflows in EVT_TRANSACTION in st21nfca|linux-libc-dev|4.19.235-1|4.19.249-2|
 |HIGH|[CVE-2022-27666](https://nvd.nist.gov/vuln/detail/CVE-2022-27666)|kernel: buffer overflow in IPsec ESP transformation code|linux-libc-dev|4.19.235-1|4.19.249-2|
 |HIGH|[CVE-2022-28390](https://nvd.nist.gov/vuln/detail/CVE-2022-28390)|kernel: double free in ems_usb_start_xmit in drivers/net/can/usb/ems_usb.c|linux-libc-dev|4.19.235-1|4.19.249-2|
@@ -591,7 +591,7 @@
 |HIGH|[CVE-2022-3424](https://nvd.nist.gov/vuln/detail/CVE-2022-3424)|Use after Free in gru_set_context_option leading to kernel panic|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2022-3545](https://nvd.nist.gov/vuln/detail/CVE-2022-3545)|A flaw leading to a use-after-free in area_cache_get()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2022-3564](https://nvd.nist.gov/vuln/detail/CVE-2022-3564)|use-after-free caused by l2cap_reassemble_sdu() in net/bluetooth/l2cap_core.c|linux-libc-dev|4.19.235-1|4.19.269-1|
-|HIGH|[CVE-2022-3565](https://nvd.nist.gov/vuln/detail/CVE-2022-3565)|kernel: use-after-free in l1oip timer handlers|linux-libc-dev|4.19.235-1|4.19.269-1|
+|HIGH|[CVE-2022-3565](https://nvd.nist.gov/vuln/detail/CVE-2022-3565)|use-after-free in l1oip timer handlers|linux-libc-dev|4.19.235-1|4.19.269-1|
 |HIGH|[CVE-2022-3566](https://nvd.nist.gov/vuln/detail/CVE-2022-3566)|data races around icsk->icsk_af_ops in do_ipv6_setsockopt|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)|data races around sk->sk_prot|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2022-3635](https://nvd.nist.gov/vuln/detail/CVE-2022-3635)|kernel: use after in tst_timer in drivers/atm/idt77252.c|linux-libc-dev|4.19.235-1|4.19.260-1|
@@ -1489,6 +1489,7 @@
 |MEDIUM|[CVE-2023-26545](https://nvd.nist.gov/vuln/detail/CVE-2023-26545)|double free on sysctl allocation failure|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-28328](https://nvd.nist.gov/vuln/detail/CVE-2023-28328)|A denial of service issue in  az6027 driver in drivers/media/usb/dev-usb/az6027.c|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-2985](https://nvd.nist.gov/vuln/detail/CVE-2023-2985)|use-after-free issue in hfsplus_release_folio in fs/hfsplus/super.c|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-3006](https://nvd.nist.gov/vuln/detail/CVE-2023-3006)|Add Spectre-BHB mitigation for AmpereOne|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|missing consistency checks for CR0 and CR4|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-30772](https://nvd.nist.gov/vuln/detail/CVE-2023-30772)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-31082](https://nvd.nist.gov/vuln/detail/CVE-2023-31082)|An issue was discovered in drivers/tty/n_gsm.c in the Linux kernel 6.2 ...|linux-libc-dev|4.19.235-1||
@@ -2853,4 +2854,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-06-01
+Date: 2023-06-02

@@ -1204,4 +1204,4 @@
 |UNKNOWN|[CVE-2023-34255](https://nvd.nist.gov/vuln/detail/CVE-2023-34255)|An issue was discovered in the Linux kernel through 6.3.5. There is a  ...|linux-libc-dev|5.10.179-1||
 |UNKNOWN|[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)|An issue was discovered in the Linux kernel before 6.3.3. There is an  ...|linux-libc-dev|5.10.179-1||
 ***
-Date: 2023-06-01
+Date: 2023-06-02
