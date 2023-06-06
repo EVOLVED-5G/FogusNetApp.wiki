@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 54 |
-| HIGH | 636 |
-| MEDIUM | 821 |
-| LOW | 1287 |
-| UNKNOWN | 36 |
+| HIGH | 639 |
+| MEDIUM | 818 |
+| LOW | 1283 |
+| UNKNOWN | 35 |
 
 ***
 
@@ -64,7 +64,7 @@
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|the c_rehash script allows command injection|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u3|
 |CRITICAL|[CVE-2021-46848](https://nvd.nist.gov/vuln/detail/CVE-2021-46848)|libtasn1: Out-of-bound access in ETYPE_OK|libtasn1-6|4.13-3|4.13-3+deb10u1|
 |CRITICAL|[CVE-2021-46848](https://nvd.nist.gov/vuln/detail/CVE-2021-46848)|libtasn1: Out-of-bound access in ETYPE_OK|libtasn1-6-dev|4.13-3|4.13-3+deb10u1|
-|CRITICAL|[CVE-2020-36694](https://nvd.nist.gov/vuln/detail/CVE-2020-36694)|An issue was discovered in netfilter in the Linux kernel before 5.10.  ...|linux-libc-dev|4.19.235-1||
+|CRITICAL|[CVE-2020-36694](https://nvd.nist.gov/vuln/detail/CVE-2020-36694)|use-after-free in the packet processing context|linux-libc-dev|4.19.235-1||
 |CRITICAL|[CVE-2022-2068](https://nvd.nist.gov/vuln/detail/CVE-2022-2068)|the c_rehash script allows command injection|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u3|
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|python2.7|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |CRITICAL|[CVE-2021-3177](https://nvd.nist.gov/vuln/detail/CVE-2021-3177)|python: Stack-based buffer overflow in PyCArg_repr in _ctypes/callproc.c|python2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
@@ -514,10 +514,12 @@
 |HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|use-after-free following BIO_new_NDEF|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|libssl-dev|1.1.1n-0+deb10u2||
+|HIGH|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl-dev|1.1.1n-0+deb10u2||
 |HIGH|[CVE-2022-4450](https://nvd.nist.gov/vuln/detail/CVE-2022-4450)|double free after calling PEM_read_bio_ex|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|use-after-free following BIO_new_NDEF|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|libssl1.1|1.1.1n-0+deb10u2||
+|HIGH|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl1.1|1.1.1n-0+deb10u2||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libstdc++-8-dev|8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libstdc++-8-dev|8.3.0-6||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libstdc++6|8.3.0-6||
@@ -622,8 +624,8 @@
 |HIGH|[CVE-2023-0266](https://nvd.nist.gov/vuln/detail/CVE-2023-0266)|Move rwsem lock inside snd_ctl_elem_read to prevent UAF|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-0386](https://nvd.nist.gov/vuln/detail/CVE-2023-0386)|FUSE filesystem low-privileged user privileges escalation|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-0461](https://nvd.nist.gov/vuln/detail/CVE-2023-0461)|use-after-free in listening ULP sockets|linux-libc-dev|4.19.235-1|4.19.282-1|
-|HIGH|[CVE-2023-1077](https://nvd.nist.gov/vuln/detail/CVE-2023-1077)|kernel: Type confusion in pick_next_rt_entity()|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)|kernel: Heap OOB Write in rds_rm_zerocopy_callback()|linux-libc-dev|4.19.235-1|4.19.282-1|
+|HIGH|[CVE-2023-1077](https://nvd.nist.gov/vuln/detail/CVE-2023-1077)|Type confusion in pick_next_rt_entity()|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)|Heap OOB Write in rds_rm_zerocopy_callback()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-1118](https://nvd.nist.gov/vuln/detail/CVE-2023-1118)|use-after-free in drivers/media/rc/ene_ir.c due to race condition|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)|Use After Free vulnerability in traffic control index filter (tcindex) allows Privilege Escalation|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)|a USB-accessible slab-out-of-bounds read in brcmfmac|linux-libc-dev|4.19.235-1||
@@ -672,6 +674,7 @@
 |HIGH|[CVE-2023-0215](https://nvd.nist.gov/vuln/detail/CVE-2023-0215)|use-after-free following BIO_new_NDEF|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.1n-0+deb10u2||
+|HIGH|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|openssl|1.1.1n-0+deb10u2||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl|5.28.1-6+deb10u1||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl|5.28.1-6+deb10u1||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-base|5.28.1-6+deb10u1||
@@ -716,22 +719,22 @@
 |MEDIUM|[CVE-2022-43552](https://nvd.nist.gov/vuln/detail/CVE-2022-43552)|Use-after-free triggered by an HTTP proxy deny response|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u4|
 |MEDIUM|[CVE-2023-23916](https://nvd.nist.gov/vuln/detail/CVE-2023-23916)|HTTP multi-header compression denial of service|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u5|
 |MEDIUM|[CVE-2023-27538](https://nvd.nist.gov/vuln/detail/CVE-2023-27538)|SSH connection too eager reuse still|curl|7.64.0-4+deb10u2|7.64.0-4+deb10u6|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|dirmngr|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|dirmngr|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2019-20446](https://nvd.nist.gov/vuln/detail/CVE-2019-20446)|librsvg: Resource exhaustion via crafted SVG file with nested patterns|gir1.2-rsvg-2.0|2.44.10-2.1|2.44.10-2.1+deb10u1|
 |MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|exposure of sensitive information to a malicious actor|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |MEDIUM|[CVE-2023-22490](https://nvd.nist.gov/vuln/detail/CVE-2023-22490)|data exfiltration with maliciously crafted repository|git|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u8|
 |MEDIUM|[CVE-2022-39253](https://nvd.nist.gov/vuln/detail/CVE-2022-39253)|exposure of sensitive information to a malicious actor|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u5|
 |MEDIUM|[CVE-2023-22490](https://nvd.nist.gov/vuln/detail/CVE-2023-22490)|data exfiltration with maliciously crafted repository|git-man|1:2.20.1-2+deb10u3|1:2.20.1-2+deb10u8|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-l10n|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gnupg-utils|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpg|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpg-agent|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpg-wks-client|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpg-wks-server|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpgconf|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpgsm|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
-|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|gpg: Signature spoofing via status line injection|gpgv|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gnupg|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gnupg-l10n|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gnupg-utils|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gpg|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gpg-agent|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gpg-wks-client|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gpg-wks-server|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gpgconf|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gpgsm|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
+|MEDIUM|[CVE-2022-34903](https://nvd.nist.gov/vuln/detail/CVE-2022-34903)|Signature spoofing via status line injection|gpgv|2.2.12-1+deb10u1|2.2.12-1+deb10u2|
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1245,12 +1248,10 @@
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|libssl-dev|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl-dev|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl-dev|1.1.1n-0+deb10u2||
-|MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl-dev|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2022-2097](https://nvd.nist.gov/vuln/detail/CVE-2022-2097)|AES OCB fails to encrypt some bytes|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|libssl1.1|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl1.1|1.1.1n-0+deb10u2||
-|MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl1.1|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2021-3997](https://nvd.nist.gov/vuln/detail/CVE-2021-3997)|systemd: Uncontrolled recursion in systemd-tmpfiles when removing files|libsystemd0|241-7~deb10u8||
 |MEDIUM|[CVE-2022-3821](https://nvd.nist.gov/vuln/detail/CVE-2022-3821)|buffer overrun in format_timespan() function|libsystemd0|241-7~deb10u8||
 |MEDIUM|[CVE-2022-4415](https://nvd.nist.gov/vuln/detail/CVE-2022-4415)|systemd: local information leak due to systemd-coredump not respecting fs.suid_dumpable kernel setti|libsystemd0|241-7~deb10u8||
@@ -1462,9 +1463,9 @@
 |MEDIUM|[CVE-2023-0590](https://nvd.nist.gov/vuln/detail/CVE-2023-0590)|use-after-free due to race condition in qdisc_graft()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)|Randomize per-cpu entry area|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)|kernel: multiple issues for the Video for Linux version 2 test driver|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)|kernel: HID: check empty report_list in hid_validate_values()|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-1074](https://nvd.nist.gov/vuln/detail/CVE-2023-1074)|kernel: sctp: fail if no bound addresses can be used for a given scope|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)|kernel: tap: tap_open(): correctly initialize socket uid|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-1073](https://nvd.nist.gov/vuln/detail/CVE-2023-1073)|check empty report_list in hid_validate_values()|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-1074](https://nvd.nist.gov/vuln/detail/CVE-2023-1074)|fail if no bound addresses can be used for a given scope|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-1076](https://nvd.nist.gov/vuln/detail/CVE-2023-1076)|correctly initialize socket uid|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1079](https://nvd.nist.gov/vuln/detail/CVE-2023-1079)|Use After Free in asus_remove()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-1095](https://nvd.nist.gov/vuln/detail/CVE-2023-1095)|NULL pointer dereference in nf_tables due to zeroed list head|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)|use-after-free in smb2_is_status_io_timeout()|linux-libc-dev|4.19.235-1||
@@ -1504,7 +1505,6 @@
 |MEDIUM|[CVE-2022-4304](https://nvd.nist.gov/vuln/detail/CVE-2022-4304)|timing attack in RSA Decryption implementation|openssl|1.1.1n-0+deb10u2|1.1.1n-0+deb10u4|
 |MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl|1.1.1n-0+deb10u2||
-|MEDIUM|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|openssl|1.1.1n-0+deb10u2||
 |MEDIUM|[CVE-2020-8492](https://nvd.nist.gov/vuln/detail/CVE-2020-8492)|python: wrong backtracking in urllib.request.AbstractBasicAuthHandler allows for a ReDoS|python2.7|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|python: Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolo|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python2.7|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
@@ -2449,11 +2449,11 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount-dev|2.33.1-0.1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libmount1|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libmount1|2.33.1-0.1||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses-dev|6.1+20181013-2+deb10u2||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses5-dev|6.1+20181013-2+deb10u2||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses6|6.1+20181013-2+deb10u2||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncursesw5-dev|6.1+20181013-2+deb10u2||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncursesw6|6.1+20181013-2+deb10u2||
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses-dev|6.1+20181013-2+deb10u2||
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses5-dev|6.1+20181013-2+deb10u2||
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses6|6.1+20181013-2+deb10u2||
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncursesw5-dev|6.1+20181013-2+deb10u2||
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncursesw6|6.1+20181013-2+deb10u2||
 |LOW|[CVE-2017-14988](https://nvd.nist.gov/vuln/detail/CVE-2017-14988)|OpenEXR: Excessive memory allocation in Header::readfrom|libopenexr-dev|2.2.1-4.1+deb10u1||
 |LOW|[CVE-2018-18443](https://nvd.nist.gov/vuln/detail/CVE-2018-18443)|OpenEXR: Memory leak in ThreadPool in in IlmBase/IlmThread/IlmThreadPool.cpp|libopenexr-dev|2.2.1-4.1+deb10u1||
 |LOW|[CVE-2021-20304](https://nvd.nist.gov/vuln/detail/CVE-2021-20304)|OpenEXR: Undefined-shift in Imf_2_5::hufDecode|libopenexr-dev|2.2.1-4.1+deb10u1||
@@ -2634,7 +2634,7 @@
 |LOW|[CVE-2022-2953](https://nvd.nist.gov/vuln/detail/CVE-2022-2953)|heap-buffer-overflow in extractImageSection in tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2023-1916](https://nvd.nist.gov/vuln/detail/CVE-2023-1916)|out-of-bounds read in extractImageSection() in tools/tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
 |LOW|[CVE-2023-30775](https://nvd.nist.gov/vuln/detail/CVE-2023-30775)|Heap buffer overflow in extractContigSamples32bits, tiffcrop.c|libtiffxx5|4.1.0+git191117-2~deb10u4||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libtinfo6|6.1+20181013-2+deb10u2||
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libtinfo6|6.1+20181013-2+deb10u2||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|241-7~deb10u8||
 |LOW|[CVE-2019-20386](https://nvd.nist.gov/vuln/detail/CVE-2019-20386)|systemd: memory leak in button_open() in login/logind-button.c when udev events are received|libudev1|241-7~deb10u8||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libudev1|241-7~deb10u8||
@@ -2653,10 +2653,6 @@
 |LOW|[CVE-2019-25042](https://nvd.nist.gov/vuln/detail/CVE-2019-25042)|unbound: out-of-bounds write via a compressed name in rdata_copy|libunbound8|1.9.0-2+deb10u2||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libuuid1|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libuuid1|2.33.1-0.1||
-|LOW|[CVE-2016-9085](https://nvd.nist.gov/vuln/detail/CVE-2016-9085)|libwebp: Several integer overflows|libwebp-dev|0.6.1-2+deb10u1||
-|LOW|[CVE-2016-9085](https://nvd.nist.gov/vuln/detail/CVE-2016-9085)|libwebp: Several integer overflows|libwebp6|0.6.1-2+deb10u1||
-|LOW|[CVE-2016-9085](https://nvd.nist.gov/vuln/detail/CVE-2016-9085)|libwebp: Several integer overflows|libwebpdemux2|0.6.1-2+deb10u1||
-|LOW|[CVE-2016-9085](https://nvd.nist.gov/vuln/detail/CVE-2016-9085)|libwebp: Several integer overflows|libwebpmux3|0.6.1-2+deb10u1||
 |LOW|[CVE-2007-3476](https://nvd.nist.gov/vuln/detail/CVE-2007-3476)|libgd Denial of service by corrupted GIF images|libwmf-dev|0.2.8.4-14||
 |LOW|[CVE-2007-3477](https://nvd.nist.gov/vuln/detail/CVE-2007-3477)|gd: arc drawing functions can consume large amount of CPU time|libwmf-dev|0.2.8.4-14||
 |LOW|[CVE-2007-3996](https://nvd.nist.gov/vuln/detail/CVE-2007-3996)|php multiple integer overflows in gd|libwmf-dev|0.2.8.4-14||
@@ -2751,8 +2747,8 @@
 |LOW|[CVE-2008-1688](https://nvd.nist.gov/vuln/detail/CVE-2008-1688)|m4: code execution via -F argument|m4|1.4.18-2||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|mount|2.33.1-0.1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|mount|2.33.1-0.1||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-base|6.1+20181013-2+deb10u2||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-bin|6.1+20181013-2+deb10u2||
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-base|6.1+20181013-2+deb10u2||
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-bin|6.1+20181013-2+deb10u2||
 |LOW|[CVE-2007-2243](https://nvd.nist.gov/vuln/detail/CVE-2007-2243)|OpenSSH 4.6 and earlier, when ChallengeResponseAuthentication is enabl ...|openssh-client|1:7.9p1-10+deb10u2||
 |LOW|[CVE-2007-2768](https://nvd.nist.gov/vuln/detail/CVE-2007-2768)|OpenSSH, when using OPIE (One-Time Passwords in Everything) for PAM, a ...|openssh-client|1:7.9p1-10+deb10u2||
 |LOW|[CVE-2008-3234](https://nvd.nist.gov/vuln/detail/CVE-2008-3234)|sshd in OpenSSH 4 on Debian GNU/Linux, and the 20070303 OpenSSH snapsh ...|openssh-client|1:7.9p1-10+deb10u2||
@@ -2844,7 +2840,6 @@
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
-|UNKNOWN|[CVE-2023-34255](https://nvd.nist.gov/vuln/detail/CVE-2023-34255)|An issue was discovered in the Linux kernel through 6.3.5. There is a  ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)|An issue was discovered in the Linux kernel before 6.3.3. There is an  ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
@@ -2853,4 +2848,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-06-05
+Date: 2023-06-06
