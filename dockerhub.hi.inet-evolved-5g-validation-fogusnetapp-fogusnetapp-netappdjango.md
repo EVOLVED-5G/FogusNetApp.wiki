@@ -7,8 +7,8 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 19 |
-| HIGH | 244 |
-| MEDIUM | 280 |
+| HIGH | 239 |
+| MEDIUM | 274 |
 | LOW | 657 |
 
 ***
@@ -226,10 +226,6 @@
 |HIGH|[CVE-2021-31239](https://nvd.nist.gov/vuln/detail/CVE-2021-31239)|denial of service via the appendvfs.c function|libsqlite3-0|3.34.1-3||
 |HIGH|[CVE-2021-31239](https://nvd.nist.gov/vuln/detail/CVE-2021-31239)|denial of service via the appendvfs.c function|libsqlite3-dev|3.34.1-3||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|libss2|1.46.2-2||
-|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|libssl-dev|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
-|HIGH|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl-dev|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
-|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|libssl1.1|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
-|HIGH|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|libssl1.1|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
 |HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libtinfo6|6.2+20201114-2+deb11u1||
 |HIGH|[CVE-2022-4899](https://nvd.nist.gov/vuln/detail/CVE-2022-4899)|buffer overrun in util.c|libzstd1|1.4.8+dfsg-2.1||
 |HIGH|[CVE-2013-7445](https://nvd.nist.gov/vuln/detail/CVE-2013-7445)|kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects|linux-libc-dev|5.10.179-1||
@@ -250,12 +246,11 @@
 |HIGH|[CVE-2023-2156](https://nvd.nist.gov/vuln/detail/CVE-2023-2156)|IPv6 RPL protocol reachable assertion leads to DoS|linux-libc-dev|5.10.179-1||
 |HIGH|[CVE-2023-22995](https://nvd.nist.gov/vuln/detail/CVE-2023-22995)|kernel: missing platform_device_put() and kfree() calls in an error path in dwc3_qcom_acpi_register_|linux-libc-dev|5.10.179-1||
 |HIGH|[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)|Use after free in prepare_to_relocate in fs/btrfs/relocation.c|linux-libc-dev|5.10.179-1||
+|HIGH|[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)|NULL pointer dereference in gfs2_evict_inode() in fs/gfs2/super.c|linux-libc-dev|5.10.179-1||
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|e2fsprogs: out-of-bounds read/write via crafted filesystem|logsave|1.46.2-2||
 |HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-base|6.2+20201114-2+deb11u1||
 |HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-bin|6.2+20201114-2+deb11u1||
 |HIGH|[CVE-2021-41617](https://nvd.nist.gov/vuln/detail/CVE-2021-41617)|openssh: privilege escalation when AuthorizedKeysCommand or AuthorizedPrincipalsCommand are configur|openssh-client|1:8.4p1-5+deb11u1||
-|HIGH|[CVE-2023-0464](https://nvd.nist.gov/vuln/detail/CVE-2023-0464)|Denial of service by excessive resource usage in verifying X509 policy constraints|openssl|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
-|HIGH|[CVE-2023-2650](https://nvd.nist.gov/vuln/detail/CVE-2023-2650)|Possible DoS translating ASN.1 object identifiers|openssl|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl|5.32.1-4+deb11u2||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl|5.32.1-4+deb11u2||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|perl-CPAN: Bypass of verification of signatures in CHECKSUMS files|perl-base|5.32.1-4+deb11u2||
@@ -491,10 +486,6 @@
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|libpython3.9-stdlib|3.9.2-1||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.9-stdlib|3.9.2-1||
-|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl-dev|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
-|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl-dev|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
-|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|libssl1.1|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
-|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|libssl1.1|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
 |MEDIUM|[CVE-2023-2731](https://nvd.nist.gov/vuln/detail/CVE-2023-2731)|null pointer deference in LZWDecode() in libtiff/tif_lzw.c|libtiff-dev|4.2.0-1+deb11u4||
 |MEDIUM|[CVE-2023-30086](https://nvd.nist.gov/vuln/detail/CVE-2023-30086)|Heap buffer overflow in tiffcp() at tiffcp.c|libtiff-dev|4.2.0-1+deb11u4||
 |MEDIUM|[CVE-2023-30774](https://nvd.nist.gov/vuln/detail/CVE-2023-30774)|heap buffer overflow issues related to TIFFTAG_INKNAMES and related TIFFTAG_NUMBEROFINKS value|libtiff-dev|4.2.0-1+deb11u4||
@@ -522,16 +513,16 @@
 |MEDIUM|[CVE-2021-44879](https://nvd.nist.gov/vuln/detail/CVE-2021-44879)|NULL pointer dereference in folio_mark_dirty() via a crafted f2fs image|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-0480](https://nvd.nist.gov/vuln/detail/CVE-2022-0480)|memcg does not limit the number of POSIX file locks allowing memory exhaustion|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-1280](https://nvd.nist.gov/vuln/detail/CVE-2022-1280)|concurrency use-after-free between drm_setmaster_ioctl and drm_mode_getresources|linux-libc-dev|5.10.179-1||
-|MEDIUM|[CVE-2022-27672](https://nvd.nist.gov/vuln/detail/CVE-2022-27672)|kernel: AMD: Cross-Thread Return Address Predictions|linux-libc-dev|5.10.179-1||
+|MEDIUM|[CVE-2022-27672](https://nvd.nist.gov/vuln/detail/CVE-2022-27672)|Cross-Thread Return Address Predictions|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-3108](https://nvd.nist.gov/vuln/detail/CVE-2022-3108)|NULL pointer dereference in kfd_parse_subtype_iolink()|linux-libc-dev|5.10.179-1||
-|MEDIUM|[CVE-2022-3114](https://nvd.nist.gov/vuln/detail/CVE-2022-3114)|Unchecked kcalloc return leads to null pointer dereference.|linux-libc-dev|5.10.179-1||
+|MEDIUM|[CVE-2022-3114](https://nvd.nist.gov/vuln/detail/CVE-2022-3114)|NULL pointer dereference in imx_register_uart_clocks()|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-3344](https://nvd.nist.gov/vuln/detail/CVE-2022-3344)|kernel: KVM: SVM: nested shutdown interception could lead to host crash|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-3523](https://nvd.nist.gov/vuln/detail/CVE-2022-3523)|race when faulting a device private page in memory manager|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-3567](https://nvd.nist.gov/vuln/detail/CVE-2022-3567)|data races around sk->sk_prot|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-38457](https://nvd.nist.gov/vuln/detail/CVE-2022-38457)|use-after-free in vmw_cmd_res_check|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-40133](https://nvd.nist.gov/vuln/detail/CVE-2022-40133)|kernel: vmwgfx: use-after-free in vmw_execbuf_tie_context|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-4269](https://nvd.nist.gov/vuln/detail/CVE-2022-4269)|CPU soft lockup in TC mirred egress-to-ingress action|linux-libc-dev|5.10.179-1||
-|MEDIUM|[CVE-2022-4543](https://nvd.nist.gov/vuln/detail/CVE-2022-4543)|kernel: KASLR Prefetch Bypass Breaks KPTI|linux-libc-dev|5.10.179-1||
+|MEDIUM|[CVE-2022-4543](https://nvd.nist.gov/vuln/detail/CVE-2022-4543)|KASLR Prefetch Bypass Breaks KPTI|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2023-0160](https://nvd.nist.gov/vuln/detail/CVE-2023-0160)|kernel: possibility of deadlock in libbpf function sock_hash_delete_elem|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)|Randomize per-cpu entry area|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)|use-after-free in smb2_is_status_io_timeout()|linux-libc-dev|5.10.179-1||
@@ -546,8 +537,6 @@
 |MEDIUM|[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)|Use after free bug in r592_remove|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)|An issue was discovered in the Linux kernel before 6.3.3. There is an  ...|linux-libc-dev|5.10.179-1||
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|mariadb-common|1:10.5.19-0+deb11u2||
-|MEDIUM|[CVE-2023-0465](https://nvd.nist.gov/vuln/detail/CVE-2023-0465)|Invalid certificate policies in leaf certificates are silently ignored|openssl|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
-|MEDIUM|[CVE-2023-0466](https://nvd.nist.gov/vuln/detail/CVE-2023-0466)|Certificate policy check not enabled|openssl|1.1.1n-0+deb11u4|1.1.1n-0+deb11u5|
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python3.9|3.9.2-1||
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|python3.9|3.9.2-1||
@@ -1055,10 +1044,10 @@
 |LOW|[CVE-2021-36690](https://nvd.nist.gov/vuln/detail/CVE-2021-36690)|A segmentation fault can occur in the sqlite3.exe command-line compone ...|libsqlite3-dev|3.34.1-3||
 |LOW|[CVE-2021-45346](https://nvd.nist.gov/vuln/detail/CVE-2021-45346)|sqlite: crafted SQL query allows a malicious user to obtain sensitive information|libsqlite3-dev|3.34.1-3||
 |LOW|[CVE-2022-35737](https://nvd.nist.gov/vuln/detail/CVE-2022-35737)|an array-bounds overflow if billions of bytes are used in a string argument to a C API|libsqlite3-dev|3.34.1-3||
-|LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl-dev|1.1.1n-0+deb11u4||
-|LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl-dev|1.1.1n-0+deb11u4||
-|LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.1n-0+deb11u4||
-|LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.1n-0+deb11u4||
+|LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl-dev|1.1.1n-0+deb11u5||
+|LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl-dev|1.1.1n-0+deb11u5||
+|LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|libssl1.1|1.1.1n-0+deb11u5||
+|LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|libssl1.1|1.1.1n-0+deb11u5||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|247.3-7+deb11u2||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libsystemd0|247.3-7+deb11u2||
 |LOW|[CVE-2021-35331](https://nvd.nist.gov/vuln/detail/CVE-2021-35331)|In Tcl 8.6.11, a format string vulnerability in nmakehlp.c might allow ...|libtcl8.6|8.6.11+dfsg-1||
@@ -1187,8 +1176,8 @@
 |LOW|[CVE-2020-14145](https://nvd.nist.gov/vuln/detail/CVE-2020-14145)|openssh: Observable discrepancy leading to an information leak in the algorithm negotiation|openssh-client|1:8.4p1-5+deb11u1||
 |LOW|[CVE-2020-15778](https://nvd.nist.gov/vuln/detail/CVE-2020-15778)|openssh: scp allows command injection when using backtick characters in the destination argument|openssh-client|1:8.4p1-5+deb11u1||
 |LOW|[CVE-2021-36368](https://nvd.nist.gov/vuln/detail/CVE-2021-36368)|openssh: possible bypass of fido 2 devices and ssh-askpass|openssh-client|1:8.4p1-5+deb11u1||
-|LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|openssl|1.1.1n-0+deb11u4||
-|LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|openssl|1.1.1n-0+deb11u4||
+|LOW|[CVE-2007-6755](https://nvd.nist.gov/vuln/detail/CVE-2007-6755)|Dual_EC_DRBG: weak pseudo random number generator|openssl|1.1.1n-0+deb11u5||
+|LOW|[CVE-2010-0928](https://nvd.nist.gov/vuln/detail/CVE-2010-0928)|openssl: RSA authentication weakness|openssl|1.1.1n-0+deb11u5||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|passwd|1:4.8.1-1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|passwd|1:4.8.1-1||
 |LOW|[CVE-2019-19882](https://nvd.nist.gov/vuln/detail/CVE-2019-19882)|shadow-utils: local users can obtain root access because setuid programs are misconfigured|passwd|1:4.8.1-1||
@@ -1218,4 +1207,4 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.36.1-8+deb11u1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 ***
-Date: 2023-06-13
+Date: 2023-06-14
