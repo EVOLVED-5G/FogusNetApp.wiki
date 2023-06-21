@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 49 |
 | HIGH | 635 |
-| MEDIUM | 863 |
+| MEDIUM | 866 |
 | LOW | 1289 |
-| UNKNOWN | 38 |
+| UNKNOWN | 36 |
 
 ***
 
@@ -1522,7 +1522,7 @@
 |MEDIUM|[CVE-2023-3006](https://nvd.nist.gov/vuln/detail/CVE-2023-3006)|Add Spectre-BHB mitigation for AmpereOne|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-3022](https://nvd.nist.gov/vuln/detail/CVE-2023-3022)|panic in fib6_rule_suppress when fib6_rule_lookup fails|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|missing consistency checks for CR0 and CR4|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-30772](https://nvd.nist.gov/vuln/detail/CVE-2023-30772)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-30772](https://nvd.nist.gov/vuln/detail/CVE-2023-30772)|race condition leading to use-after-free in da9150_charger_remove()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-31082](https://nvd.nist.gov/vuln/detail/CVE-2023-31082)|sleeping function called from an invalid context in gsmld_write|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)|race condition between HCIUARTSETPROTO and HCIUARTGETPROTO in hci_uart_tty_ioctl|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-31084](https://nvd.nist.gov/vuln/detail/CVE-2023-31084)|blocking operation in dvb_frontend_get_event and wait_event_interruptible|linux-libc-dev|4.19.235-1||
@@ -1534,6 +1534,9 @@
 |MEDIUM|[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)|race condition leading to use-after-free in emac_remove()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-33288](https://nvd.nist.gov/vuln/detail/CVE-2023-33288)|use-after-free in bq24190_remove in drivers/power/supply/bq24190_charger.c|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)|An issue was discovered in the Linux kernel before 6.3.3. There is an  ...|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|race condition leading to use-after-free in saa7134_finidev()|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|race condition leading to use-after-free in dm1105_remove.c()|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.39-0+deb10u1|
@@ -2779,7 +2782,7 @@
 |LOW|[CVE-2023-23039](https://nvd.nist.gov/vuln/detail/CVE-2023-23039)|kernel: tty: vcc: race condition leading to use-after-free in vcc_open()|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2023-26242](https://nvd.nist.gov/vuln/detail/CVE-2023-26242)|afu_mmio_region_get_by_offset in drivers/fpga/dfl-afu-region.c in the  ...|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2023-31085](https://nvd.nist.gov/vuln/detail/CVE-2023-31085)|divide-by-zero error in ctrl_cdev_ioctl when do_div happens and erasesize is 0|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2023-35828](https://nvd.nist.gov/vuln/detail/CVE-2023-35828)|An issue was discovered in the Linux kernel before 6.3.2. A use-after- ...|linux-libc-dev|4.19.235-1||
+|LOW|[CVE-2023-35828](https://nvd.nist.gov/vuln/detail/CVE-2023-35828)|race condition leading to use-after-free in renesas_usb3_remove()|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.5-1.1||
 |LOW|[CVE-2013-4235](https://nvd.nist.gov/vuln/detail/CVE-2013-4235)|shadow-utils: TOCTOU race conditions by copying and removing directory trees|login|1:4.5-1.1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|login|1:4.5-1.1||
@@ -2882,10 +2885,8 @@
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
+|UNKNOWN|[CVE-2023-3220](https://nvd.nist.gov/vuln/detail/CVE-2023-3220)|An issue was discovered in the Linux kernel through 6.1-rc8. dpu_crtc_ ...|linux-libc-dev|4.19.235-1|4.19.282-1|
 |UNKNOWN|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|An issue was discovered in fl_set_geneve_opt in net/sched/cls_flower.c ...|linux-libc-dev|4.19.235-1||
-|UNKNOWN|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|An issue was discovered in the Linux kernel before 6.3.2. A use-after- ...|linux-libc-dev|4.19.235-1||
-|UNKNOWN|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|An issue was discovered in the Linux kernel before 6.3.2. A use-after- ...|linux-libc-dev|4.19.235-1||
-|UNKNOWN|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|An issue was discovered in the Linux kernel through 6.3.8. A use-after ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
@@ -2893,4 +2894,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-06-20
+Date: 2023-06-21

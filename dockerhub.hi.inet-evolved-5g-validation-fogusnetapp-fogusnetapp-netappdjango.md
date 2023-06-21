@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 3 |
 | HIGH | 45 |
-| MEDIUM | 128 |
+| MEDIUM | 133 |
 | LOW | 494 |
-| UNKNOWN | 6 |
+| UNKNOWN | 1 |
 
 ***
 
@@ -188,6 +188,11 @@
 |MEDIUM|[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)|out-of-bounds access in relay_file_read|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-3317](https://nvd.nist.gov/vuln/detail/CVE-2023-3317)|use-after-free in wifi  mt7921 fw features query|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)|An issue was discovered in the Linux kernel before 6.3.3. There is an  ...|linux-libc-dev|6.1.27-1||
+|MEDIUM|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|race condition leading to use-after-free in saa7134_finidev()|linux-libc-dev|6.1.27-1||
+|MEDIUM|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|race condition leading to use-after-free in dm1105_remove.c()|linux-libc-dev|6.1.27-1||
+|MEDIUM|[CVE-2023-35826](https://nvd.nist.gov/vuln/detail/CVE-2023-35826)|race condition leading to use-after-free in cedrus_remove()|linux-libc-dev|6.1.27-1||
+|MEDIUM|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.27-1||
+|MEDIUM|[CVE-2023-35829](https://nvd.nist.gov/vuln/detail/CVE-2023-35829)|race condition leading to use-after-free in rkvdec_remove()|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11|3.11.2-6||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|wget: authorization header disclosure on redirect|wget|1.21.3-1+b2||
@@ -649,7 +654,7 @@
 |LOW|[CVE-2023-26242](https://nvd.nist.gov/vuln/detail/CVE-2023-26242)|afu_mmio_region_get_by_offset in drivers/fpga/dfl-afu-region.c in the  ...|linux-libc-dev|6.1.27-1||
 |LOW|[CVE-2023-31081](https://nvd.nist.gov/vuln/detail/CVE-2023-31081)|An issue was discovered in drivers/media/test-drivers/vidtv/vidtv_brid ...|linux-libc-dev|6.1.27-1||
 |LOW|[CVE-2023-31085](https://nvd.nist.gov/vuln/detail/CVE-2023-31085)|divide-by-zero error in ctrl_cdev_ioctl when do_div happens and erasesize is 0|linux-libc-dev|6.1.27-1||
-|LOW|[CVE-2023-35828](https://nvd.nist.gov/vuln/detail/CVE-2023-35828)|An issue was discovered in the Linux kernel before 6.3.2. A use-after- ...|linux-libc-dev|6.1.27-1||
+|LOW|[CVE-2023-35828](https://nvd.nist.gov/vuln/detail/CVE-2023-35828)|race condition leading to use-after-free in renesas_usb3_remove()|linux-libc-dev|6.1.27-1||
 |LOW|[CVE-2007-5686](https://nvd.nist.gov/vuln/detail/CVE-2007-5686)|initscripts in rPath Linux 1 sets insecure permissions for the /var/lo ...|login|1:4.13+dfsg1-1+b1||
 |LOW|[CVE-2019-19882](https://nvd.nist.gov/vuln/detail/CVE-2019-19882)|shadow-utils: local users can obtain root access because setuid programs are misconfigured|login|1:4.13+dfsg1-1+b1||
 |LOW|[CVE-2023-29383](https://nvd.nist.gov/vuln/detail/CVE-2023-29383)|Improper input validation in shadow-utils package utility chfn|login|1:4.13+dfsg1-1+b1||
@@ -689,10 +694,5 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |UNKNOWN|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|An issue was discovered in fl_set_geneve_opt in net/sched/cls_flower.c ...|linux-libc-dev|6.1.27-1||
-|UNKNOWN|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|An issue was discovered in the Linux kernel before 6.3.2. A use-after- ...|linux-libc-dev|6.1.27-1||
-|UNKNOWN|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|An issue was discovered in the Linux kernel before 6.3.2. A use-after- ...|linux-libc-dev|6.1.27-1||
-|UNKNOWN|[CVE-2023-35826](https://nvd.nist.gov/vuln/detail/CVE-2023-35826)|An issue was discovered in the Linux kernel before 6.3.2. A use-after- ...|linux-libc-dev|6.1.27-1||
-|UNKNOWN|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|An issue was discovered in the Linux kernel through 6.3.8. A use-after ...|linux-libc-dev|6.1.27-1||
-|UNKNOWN|[CVE-2023-35829](https://nvd.nist.gov/vuln/detail/CVE-2023-35829)|An issue was discovered in the Linux kernel before 6.3.2. A use-after- ...|linux-libc-dev|6.1.27-1||
 ***
-Date: 2023-06-20
+Date: 2023-06-21
