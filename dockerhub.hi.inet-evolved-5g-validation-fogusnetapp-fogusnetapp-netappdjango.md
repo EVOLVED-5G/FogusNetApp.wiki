@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 45 |
-| MEDIUM | 133 |
-| LOW | 494 |
-| UNKNOWN | 1 |
+| HIGH | 52 |
+| MEDIUM | 129 |
+| LOW | 500 |
+| UNKNOWN | 2 |
 
 ***
 
@@ -56,7 +56,14 @@
 |HIGH|[CVE-2023-2156](https://nvd.nist.gov/vuln/detail/CVE-2023-2156)|IPv6 RPL protocol reachable assertion leads to DoS|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)|Use after free bug in r592_remove|linux-libc-dev|6.1.27-1||
-|HIGH|[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)|NULL pointer dereference in gfs2_evict_inode() in fs/gfs2/super.c|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)|out-of-bounds access in relay_file_read|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-3397](https://nvd.nist.gov/vuln/detail/CVE-2023-3397)|slab-use-after-free Write in txEnd due to race condition|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|out-of-bounds write in fl_set_geneve_opt()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|race condition leading to use-after-free in saa7134_finidev()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|race condition leading to use-after-free in dm1105_remove.c()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35826](https://nvd.nist.gov/vuln/detail/CVE-2023-35826)|race condition leading to use-after-free in cedrus_remove()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.27-1||
+|HIGH|[CVE-2023-35829](https://nvd.nist.gov/vuln/detail/CVE-2023-35829)|race condition leading to use-after-free in rkvdec_remove()|linux-libc-dev|6.1.27-1||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-modules-5.36|5.36.0-7||
@@ -165,9 +172,9 @@
 |MEDIUM|[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)|null pointer dereference in TIFFClose()|libtiff-dev|4.5.0-6||
 |MEDIUM|[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)|null pointer dereference in TIFFClose()|libtiff6|4.5.0-6||
 |MEDIUM|[CVE-2023-3316](https://nvd.nist.gov/vuln/detail/CVE-2023-3316)|null pointer dereference in TIFFClose()|libtiffxx6|4.5.0-6||
-|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-6|2:1.8.4-2||
-|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-data|2:1.8.4-2||
-|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-dev|2:1.8.4-2||
+|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-6|2:1.8.4-2|2:1.8.4-2+deb12u1|
+|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-data|2:1.8.4-2|2:1.8.4-2+deb12u1|
+|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-dev|2:1.8.4-2|2:1.8.4-2+deb12u1|
 |MEDIUM|[CVE-2019-15213](https://nvd.nist.gov/vuln/detail/CVE-2019-15213)|kernel: use-after-free caused by malicious USB device in drivers/media/usb/dvb-usb/dvb-usb-init.c|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2019-16089](https://nvd.nist.gov/vuln/detail/CVE-2019-16089)|Improper return check in nbd_genl_status function in drivers/block/nbd.c|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2019-20794](https://nvd.nist.gov/vuln/detail/CVE-2019-20794)|task processes not being properly ended could lead to resource exhaustion|linux-libc-dev|6.1.27-1||
@@ -178,6 +185,7 @@
 |MEDIUM|[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)|Randomize per-cpu entry area|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)|use-after-free in smb2_is_status_io_timeout()|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-1193](https://nvd.nist.gov/vuln/detail/CVE-2023-1193)|kernel: use-after-free in setup_async_work()|linux-libc-dev|6.1.27-1||
+|MEDIUM|[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)|hash collisions in the IPv6 connection lookup table|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-2269](https://nvd.nist.gov/vuln/detail/CVE-2023-2269)|A possible deadlock in dm_get_inactive_table in dm- ioctl.c leads to dos|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-23005](https://nvd.nist.gov/vuln/detail/CVE-2023-23005)|kernel: incorrect check for error case in the memory_tier_init|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-2430](https://nvd.nist.gov/vuln/detail/CVE-2023-2430)|missing lock in io_uring/msg_ring.c for IOPOLL in io_uring cause denial of service|linux-libc-dev|6.1.27-1||
@@ -185,14 +193,9 @@
 |MEDIUM|[CVE-2023-31082](https://nvd.nist.gov/vuln/detail/CVE-2023-31082)|sleeping function called from an invalid context in gsmld_write|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-31083](https://nvd.nist.gov/vuln/detail/CVE-2023-31083)|race condition between HCIUARTSETPROTO and HCIUARTGETPROTO in hci_uart_tty_ioctl|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-31084](https://nvd.nist.gov/vuln/detail/CVE-2023-31084)|blocking operation in dvb_frontend_get_event and wait_event_interruptible|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)|out-of-bounds access in relay_file_read|linux-libc-dev|6.1.27-1||
+|MEDIUM|[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)|NULL pointer dereference in gfs2_evict_inode()|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-3317](https://nvd.nist.gov/vuln/detail/CVE-2023-3317)|use-after-free in wifi  mt7921 fw features query|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)|An issue was discovered in the Linux kernel before 6.3.3. There is an  ...|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|race condition leading to use-after-free in saa7134_finidev()|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|race condition leading to use-after-free in dm1105_remove.c()|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35826](https://nvd.nist.gov/vuln/detail/CVE-2023-35826)|race condition leading to use-after-free in cedrus_remove()|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.27-1||
-|MEDIUM|[CVE-2023-35829](https://nvd.nist.gov/vuln/detail/CVE-2023-35829)|race condition leading to use-after-free in rkvdec_remove()|linux-libc-dev|6.1.27-1||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11|3.11.2-6||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.11-minimal|3.11.2-6||
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|wget: authorization header disclosure on redirect|wget|1.21.3-1+b2||
@@ -545,6 +548,9 @@
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libstdc++-12-dev|12.2.0-14||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libstdc++6|12.2.0-14||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|252.6-1||
+|LOW|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libsystemd0|252.6-1||
+|LOW|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libsystemd0|252.6-1||
+|LOW|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libsystemd0|252.6-1||
 |LOW|[CVE-2021-35331](https://nvd.nist.gov/vuln/detail/CVE-2021-35331)|In Tcl 8.6.11, a format string vulnerability in nmakehlp.c might allow ...|libtcl8.6|8.6.13+dfsg-2||
 |LOW|[CVE-2014-8130](https://nvd.nist.gov/vuln/detail/CVE-2014-8130)|libtiff: divide by zero in the tiffdither tool|libtiff-dev|4.5.0-6||
 |LOW|[CVE-2017-16232](https://nvd.nist.gov/vuln/detail/CVE-2017-16232)|libtiff: Memory leaks in tif_open.c, tif_lzw.c, and tif_aux.c|libtiff-dev|4.5.0-6||
@@ -576,6 +582,9 @@
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libtsan2|12.2.0-14||
 |LOW|[CVE-2022-27943](https://nvd.nist.gov/vuln/detail/CVE-2022-27943)|libiberty/rust-demangle.c in GNU GCC 11.2 allows stack exhaustion in demangle_const|libubsan1|12.2.0-14||
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|252.6-1||
+|LOW|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libudev1|252.6-1||
+|LOW|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libudev1|252.6-1||
+|LOW|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libudev1|252.6-1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libuuid1|2.38.1-5+b1||
 |LOW|[CVE-2007-3476](https://nvd.nist.gov/vuln/detail/CVE-2007-3476)|libgd Denial of service by corrupted GIF images|libwmf-0.2-7|0.2.12-5.1||
 |LOW|[CVE-2007-3477](https://nvd.nist.gov/vuln/detail/CVE-2007-3477)|gd: arc drawing functions can consume large amount of CPU time|libwmf-0.2-7|0.2.12-5.1||
@@ -693,6 +702,7 @@
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|util-linux-extra|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|util-linux: partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|uuid-dev|2.38.1-5+b1||
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
-|UNKNOWN|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|An issue was discovered in fl_set_geneve_opt in net/sched/cls_flower.c ...|linux-libc-dev|6.1.27-1||
+|UNKNOWN|[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)|A heap out-of-bounds write vulnerability in the Linux Kernel ipvlan ne ...|linux-libc-dev|6.1.27-1||
+|UNKNOWN|[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)|A use-after-free vulnerability was found in the Linux kernel's netfilt ...|linux-libc-dev|6.1.27-1||
 ***
-Date: 2023-06-21
+Date: 2023-06-29

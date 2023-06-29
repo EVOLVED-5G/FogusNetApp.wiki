@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 49 |
-| HIGH | 635 |
-| MEDIUM | 866 |
-| LOW | 1289 |
-| UNKNOWN | 36 |
+| HIGH | 640 |
+| MEDIUM | 882 |
+| LOW | 1295 |
+| UNKNOWN | 37 |
 
 ***
 
@@ -615,7 +615,7 @@
 |HIGH|[CVE-2023-1077](https://nvd.nist.gov/vuln/detail/CVE-2023-1077)|Type confusion in pick_next_rt_entity()|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-1078](https://nvd.nist.gov/vuln/detail/CVE-2023-1078)|Heap OOB Write in rds_rm_zerocopy_callback()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-1118](https://nvd.nist.gov/vuln/detail/CVE-2023-1118)|use-after-free in drivers/media/rc/ene_ir.c due to race condition|linux-libc-dev|4.19.235-1|4.19.282-1|
-|HIGH|[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)|Use After Free vulnerability in traffic control index filter (tcindex) allows Privilege Escalation|linux-libc-dev|4.19.235-1|4.19.282-1|
+|HIGH|[CVE-2023-1281](https://nvd.nist.gov/vuln/detail/CVE-2023-1281)|use-after-free vulnerability in traffic control index filter allows privilege escalation|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)|a USB-accessible slab-out-of-bounds read in brcmfmac|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-1670](https://nvd.nist.gov/vuln/detail/CVE-2023-1670)|use after free bug in xirc2ps_detach|linux-libc-dev|4.19.235-1|4.19.282-1|
 |HIGH|[CVE-2023-1829](https://nvd.nist.gov/vuln/detail/CVE-2023-1829)|Use-after-free vulnerability in the Linux Kernel traffic control index filter|linux-libc-dev|4.19.235-1|4.19.282-1|
@@ -630,8 +630,13 @@
 |HIGH|[CVE-2023-3111](https://nvd.nist.gov/vuln/detail/CVE-2023-3111)|Use after free in prepare_to_relocate in fs/btrfs/relocation.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-3141](https://nvd.nist.gov/vuln/detail/CVE-2023-3141)|Use after free bug in r592_remove|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)|out-of-bounds write in qfq_change_class function|linux-libc-dev|4.19.235-1|4.19.282-1|
-|HIGH|[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)|NULL pointer dereference in gfs2_evict_inode() in fs/gfs2/super.c|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)|use-after-free in nf_tables when processing batch requests can lead to privilege escalation|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)|out-of-bounds access in relay_file_read|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-3397](https://nvd.nist.gov/vuln/detail/CVE-2023-3397)|slab-use-after-free Write in txEnd due to race condition|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|out-of-bounds write in fl_set_geneve_opt()|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|race condition leading to use-after-free in saa7134_finidev()|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|race condition leading to use-after-free in dm1105_remove.c()|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2021-46669](https://nvd.nist.gov/vuln/detail/CVE-2021-46669)|mariadb: MariaDB through 10.5.9 allows attackers to trigger a convert_const_to_int use-after-free wh|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27376](https://nvd.nist.gov/vuln/detail/CVE-2022-27376)|mariadb: assertion failure in Item_args::walk_arg|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |HIGH|[CVE-2022-27377](https://nvd.nist.gov/vuln/detail/CVE-2022-27377)|mariadb: use-after-poison when complex conversion is involved in blob|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
@@ -1377,9 +1382,9 @@
 |MEDIUM|[CVE-2020-28935](https://nvd.nist.gov/vuln/detail/CVE-2020-28935)|unbound: symbolic link traversal when writing PID file|libunbound8|1.9.0-2+deb10u2|1.9.0-2+deb10u3|
 |MEDIUM|[CVE-2022-30698](https://nvd.nist.gov/vuln/detail/CVE-2022-30698)|unbound: novel ghost domain attack that allows attackers to trigger continued resolvability of malic|libunbound8|1.9.0-2+deb10u2|1.9.0-2+deb10u3|
 |MEDIUM|[CVE-2022-30699](https://nvd.nist.gov/vuln/detail/CVE-2022-30699)|unbound: novel ghost domain attack that allows attackers to trigger continued resolvability of malic|libunbound8|1.9.0-2+deb10u2|1.9.0-2+deb10u3|
-|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-6|2:1.6.7-1+deb10u2||
-|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-data|2:1.6.7-1+deb10u2||
-|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-dev|2:1.6.7-1+deb10u2||
+|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-6|2:1.6.7-1+deb10u2|2:1.6.7-1+deb10u3|
+|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-data|2:1.6.7-1+deb10u2|2:1.6.7-1+deb10u3|
+|MEDIUM|[CVE-2023-3138](https://nvd.nist.gov/vuln/detail/CVE-2023-3138)|InitExt.c can overwrite unintended portions of the Display structure if the extension request leads |libx11-dev|2:1.6.7-1+deb10u2|2:1.6.7-1+deb10u3|
 |MEDIUM|[CVE-2016-3709](https://nvd.nist.gov/vuln/detail/CVE-2016-3709)|Incorrect server side include parsing can lead to XSS|libxml2|2.9.4+dfsg1-7+deb10u4||
 |MEDIUM|[CVE-2016-9318](https://nvd.nist.gov/vuln/detail/CVE-2016-9318)|libxml2: XML External Entity vulnerability|libxml2|2.9.4+dfsg1-7+deb10u4||
 |MEDIUM|[CVE-2023-28484](https://nvd.nist.gov/vuln/detail/CVE-2023-28484)|NULL dereference in xmlSchemaFixupComplexType|libxml2|2.9.4+dfsg1-7+deb10u4|2.9.4+dfsg1-7+deb10u6|
@@ -1490,7 +1495,7 @@
 |MEDIUM|[CVE-2023-0160](https://nvd.nist.gov/vuln/detail/CVE-2023-0160)|kernel: possibility of deadlock in libbpf function sock_hash_delete_elem|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0394](https://nvd.nist.gov/vuln/detail/CVE-2023-0394)|NULL pointer dereference in rawv6_push_pending_frames|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-0458](https://nvd.nist.gov/vuln/detail/CVE-2023-0458)|speculative pointer dereference in do_prlimit() in kernel/sys.c|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)|Copy_from_user on 64-bit versions of the Linux kernel does not impleme ...|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-0459](https://nvd.nist.gov/vuln/detail/CVE-2023-0459)|Copy_from_user on 64-bit versions may leak kernel information|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-0590](https://nvd.nist.gov/vuln/detail/CVE-2023-0590)|use-after-free due to race condition in qdisc_graft()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0597](https://nvd.nist.gov/vuln/detail/CVE-2023-0597)|Randomize per-cpu entry area|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-0615](https://nvd.nist.gov/vuln/detail/CVE-2023-0615)|kernel: multiple issues for the Video for Linux version 2 test driver|linux-libc-dev|4.19.235-1|4.19.282-1|
@@ -1500,6 +1505,7 @@
 |MEDIUM|[CVE-2023-1079](https://nvd.nist.gov/vuln/detail/CVE-2023-1079)|Use After Free in asus_remove()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-1095](https://nvd.nist.gov/vuln/detail/CVE-2023-1095)|NULL pointer dereference in nf_tables due to zeroed list head|linux-libc-dev|4.19.235-1|4.19.260-1|
 |MEDIUM|[CVE-2023-1192](https://nvd.nist.gov/vuln/detail/CVE-2023-1192)|use-after-free in smb2_is_status_io_timeout()|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-1206](https://nvd.nist.gov/vuln/detail/CVE-2023-1206)|hash collisions in the IPv6 connection lookup table|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1249](https://nvd.nist.gov/vuln/detail/CVE-2023-1249)|missing mmap_lock in file_files_note that could possibly lead to a use after free in the coredump co|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-1382](https://nvd.nist.gov/vuln/detail/CVE-2023-1382)|denial of service in tipc_conn_close|linux-libc-dev|4.19.235-1|4.19.269-1|
 |MEDIUM|[CVE-2023-1582](https://nvd.nist.gov/vuln/detail/CVE-2023-1582)|Soft lockup occurred during __page_mapcount|linux-libc-dev|4.19.235-1||
@@ -1528,15 +1534,14 @@
 |MEDIUM|[CVE-2023-31084](https://nvd.nist.gov/vuln/detail/CVE-2023-31084)|blocking operation in dvb_frontend_get_event and wait_event_interruptible|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-3159](https://nvd.nist.gov/vuln/detail/CVE-2023-3159)|use after free issue in driver/firewire in outbound_phy_packet_callback|linux-libc-dev|4.19.235-1|4.19.249-1|
 |MEDIUM|[CVE-2023-3161](https://nvd.nist.gov/vuln/detail/CVE-2023-3161)|shift-out-of-bounds in fbcon_set_font()|linux-libc-dev|4.19.235-1|4.19.282-1|
+|MEDIUM|[CVE-2023-3212](https://nvd.nist.gov/vuln/detail/CVE-2023-3212)|NULL pointer dereference in gfs2_evict_inode()|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-3220](https://nvd.nist.gov/vuln/detail/CVE-2023-3220)|NULL pointer dereference in dpu_crtc_atomic_check() in drivers/gpu/drm/msm/disp/dpu1/dpu_crtc.c|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-32269](https://nvd.nist.gov/vuln/detail/CVE-2023-32269)|user after free in nr_listen in net/netrom/af_netrom.c|linux-libc-dev|4.19.235-1|4.19.282-1|
-|MEDIUM|[CVE-2023-3268](https://nvd.nist.gov/vuln/detail/CVE-2023-3268)|out-of-bounds access in relay_file_read|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-3317](https://nvd.nist.gov/vuln/detail/CVE-2023-3317)|use-after-free in wifi  mt7921 fw features query|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)|race condition leading to use-after-free in emac_remove()|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-33288](https://nvd.nist.gov/vuln/detail/CVE-2023-33288)|use-after-free in bq24190_remove in drivers/power/supply/bq24190_charger.c|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-3358](https://nvd.nist.gov/vuln/detail/CVE-2023-3358)|shtp_cl_get_dma_send_buf in drivers/hid/intel-ish-hid/ishtp/dma-if.c lacks check of the return value|linux-libc-dev|4.19.235-1|4.19.282-1|
 |MEDIUM|[CVE-2023-34256](https://nvd.nist.gov/vuln/detail/CVE-2023-34256)|An issue was discovered in the Linux kernel before 6.3.3. There is an  ...|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-35823](https://nvd.nist.gov/vuln/detail/CVE-2023-35823)|race condition leading to use-after-free in saa7134_finidev()|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-35824](https://nvd.nist.gov/vuln/detail/CVE-2023-35824)|race condition leading to use-after-free in dm1105_remove.c()|linux-libc-dev|4.19.235-1||
-|MEDIUM|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|mariadb: compress_write() fails to release mutex on failure|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.39-0+deb10u1|
@@ -1567,6 +1572,22 @@
 |MEDIUM|[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)|unzip: Heap out-of-bound writes and reads during conversion of wide string to local string|unzip|6.0-23+deb10u2|6.0-23+deb10u3|
 |MEDIUM|[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)|unzip: SIGSEGV during the conversion of an utf-8 string to a local string|unzip|6.0-23+deb10u2|6.0-23+deb10u3|
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|wget: authorization header disclosure on redirect|wget|1.20.1-1.1||
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|5.7.1|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|6.3.0|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|7.3.5|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|7.3.5|7.5.2|
+|MEDIUM|[CVE-2022-25883](https://nvd.nist.gov/vuln/detail/CVE-2022-25883)|semver vulnerable to Regular Expression Denial of Service|semver|7.3.5|7.5.2|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210908233432-aa78b53d3365|0.0.0-20220412211240-33da011f77ad|
 |LOW|[CVE-2011-3374](https://nvd.nist.gov/vuln/detail/CVE-2011-3374)|It was found that apt-key in apt, all versions, do not correctly valid ...|apt|1.8.2.3||
 |LOW|[CVE-2019-18276](https://nvd.nist.gov/vuln/detail/CVE-2019-18276)|bash: when effective UID is not equal to its real UID the saved UID is not dropped|bash|5.0-4||
@@ -2625,6 +2646,9 @@
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libsystemd0|241-7~deb10u8||
 |LOW|[CVE-2019-20386](https://nvd.nist.gov/vuln/detail/CVE-2019-20386)|systemd: memory leak in button_open() in login/logind-button.c when udev events are received|libsystemd0|241-7~deb10u8||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libsystemd0|241-7~deb10u8||
+|LOW|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libsystemd0|241-7~deb10u8||
+|LOW|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libsystemd0|241-7~deb10u8||
+|LOW|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libsystemd0|241-7~deb10u8||
 |LOW|[CVE-2018-1000654](https://nvd.nist.gov/vuln/detail/CVE-2018-1000654)|libtasn1: Infinite loop in _asn1_expand_object_id(ptree) leads to memory exhaustion|libtasn1-6|4.13-3||
 |LOW|[CVE-2018-1000654](https://nvd.nist.gov/vuln/detail/CVE-2018-1000654)|libtasn1: Infinite loop in _asn1_expand_object_id(ptree) leads to memory exhaustion|libtasn1-6-dev|4.13-3||
 |LOW|[CVE-2014-8130](https://nvd.nist.gov/vuln/detail/CVE-2014-8130)|libtiff: divide by zero in the tiffdither tool|libtiff-dev|4.1.0+git191117-2~deb10u4||
@@ -2682,6 +2706,9 @@
 |LOW|[CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392)|TOCTOU race condition when updating file permissions and SELinux security contexts|libudev1|241-7~deb10u8||
 |LOW|[CVE-2019-20386](https://nvd.nist.gov/vuln/detail/CVE-2019-20386)|systemd: memory leak in button_open() in login/logind-button.c when udev events are received|libudev1|241-7~deb10u8||
 |LOW|[CVE-2020-13529](https://nvd.nist.gov/vuln/detail/CVE-2020-13529)|systemd: DHCP FORCERENEW authentication not implemented can cause a system running the DHCP client t|libudev1|241-7~deb10u8||
+|LOW|[CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437)|An issue was discovered in systemd 253. An attacker can modify a seale ...|libudev1|241-7~deb10u8||
+|LOW|[CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438)|An issue was discovered in systemd 253. An attacker can truncate a sea ...|libudev1|241-7~deb10u8||
+|LOW|[CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439)|An issue was discovered in systemd 253. An attacker can modify the con ...|libudev1|241-7~deb10u8||
 |LOW|[CVE-2019-18934](https://nvd.nist.gov/vuln/detail/CVE-2019-18934)|unbound: command injection with data coming from a specially crafted IPSECKEY answer|libunbound8|1.9.0-2+deb10u2||
 |LOW|[CVE-2019-25031](https://nvd.nist.gov/vuln/detail/CVE-2019-25031)|unbound: configuration injection in create_unbound_ad_servers.sh upon a successful man-in-the-middle|libunbound8|1.9.0-2+deb10u2||
 |LOW|[CVE-2019-25032](https://nvd.nist.gov/vuln/detail/CVE-2019-25032)|unbound: integer overflow in the regional allocator via regional_alloc|libunbound8|1.9.0-2+deb10u2||
@@ -2885,8 +2912,9 @@
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
-|UNKNOWN|[CVE-2023-3220](https://nvd.nist.gov/vuln/detail/CVE-2023-3220)|An issue was discovered in the Linux kernel through 6.1-rc8. dpu_crtc_ ...|linux-libc-dev|4.19.235-1|4.19.282-1|
-|UNKNOWN|[CVE-2023-35788](https://nvd.nist.gov/vuln/detail/CVE-2023-35788)|An issue was discovered in fl_set_geneve_opt in net/sched/cls_flower.c ...|linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2023-3090](https://nvd.nist.gov/vuln/detail/CVE-2023-3090)|A heap out-of-bounds write vulnerability in the Linux Kernel ipvlan ne ...|linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2023-3338](https://nvd.nist.gov/vuln/detail/CVE-2023-3338)|[NULL Pointer Dereference in DECnet]|linux-libc-dev|4.19.235-1||
+|UNKNOWN|[CVE-2023-3390](https://nvd.nist.gov/vuln/detail/CVE-2023-3390)|A use-after-free vulnerability was found in the Linux kernel's netfilt ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
@@ -2894,4 +2922,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-06-21
+Date: 2023-06-29
