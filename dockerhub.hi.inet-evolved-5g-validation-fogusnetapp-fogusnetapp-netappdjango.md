@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 3 |
 | HIGH | 63 |
-| MEDIUM | 213 |
+| MEDIUM | 214 |
 | LOW | 509 |
 
 ***
@@ -282,6 +282,7 @@
 |MEDIUM|[CVE-2023-4569](https://nvd.nist.gov/vuln/detail/CVE-2023-4569)|information leak in nft_set_catchall_flush in net/netfilter/nf_tables_api.c|linux-libc-dev|6.1.38-4|6.1.52-1|
 |MEDIUM|[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)|use after free in unix_stream_sendpage|linux-libc-dev|6.1.38-4|6.1.52-1|
 |MEDIUM|[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)|sch_hfsc UAF|linux-libc-dev|6.1.38-4||
+|MEDIUM|[CVE-2023-4881](https://nvd.nist.gov/vuln/detail/CVE-2023-4881)|stack out-of-bounds write in nft_exthdr ip/tcp/sctp functions|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|openssl|3.0.9-1||
@@ -806,4 +807,4 @@
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
 ***
-Date: 2023-09-11
+Date: 2023-09-12
