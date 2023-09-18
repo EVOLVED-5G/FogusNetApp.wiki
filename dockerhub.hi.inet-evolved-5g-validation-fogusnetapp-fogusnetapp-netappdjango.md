@@ -7,8 +7,8 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 7 |
-| HIGH | 67 |
-| MEDIUM | 238 |
+| HIGH | 72 |
+| MEDIUM | 233 |
 | LOW | 494 |
 | UNKNOWN | 2 |
 
@@ -25,6 +25,7 @@
 |CRITICAL|[CVE-2023-25775](https://nvd.nist.gov/vuln/detail/CVE-2023-25775)|Improper access control|linux-libc-dev|6.1.38-4||
 |CRITICAL|[CVE-2023-28531](https://nvd.nist.gov/vuln/detail/CVE-2023-28531)|openssh: smartcard keys to ssh-agent without the intended per-hop destination constraints.|openssh-client|1:9.2p1-2||
 |CRITICAL|[CVE-2023-38408](https://nvd.nist.gov/vuln/detail/CVE-2023-38408)|Remote code execution in ssh-agent PKCS#11 support|openssh-client|1:9.2p1-2||
+|HIGH|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|out of heap memory issue due to missing limit on header quntity|curl|7.88.1-10+deb12u1||
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git|1:2.39.2-1.1||
 |HIGH|[CVE-2023-29007](https://nvd.nist.gov/vuln/detail/CVE-2023-29007)|arbitrary configuration injection when renaming or deleting a section from a configuration file|git|1:2.39.2-1.1||
 |HIGH|[CVE-2023-25652](https://nvd.nist.gov/vuln/detail/CVE-2023-25652)|by feeding specially crafted input to `git apply --reject`, a path outside the working tree can be o|git-man|1:2.39.2-1.1||
@@ -33,6 +34,9 @@
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2021-3610](https://nvd.nist.gov/vuln/detail/CVE-2021-3610)|heap-based buffer overflow in ReadTIFFImage() in coders/tiff.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |HIGH|[CVE-2023-39616](https://nvd.nist.gov/vuln/detail/CVE-2023-39616)|AOMedia v3.0.0 to v3.5.0 was discovered to contain an invalid read mem ...|libaom3|3.6.0-1||
+|HIGH|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|out of heap memory issue due to missing limit on header quntity|libcurl3-gnutls|7.88.1-10+deb12u1||
+|HIGH|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|out of heap memory issue due to missing limit on header quntity|libcurl4|7.88.1-10+deb12u1||
+|HIGH|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|out of heap memory issue due to missing limit on header quntity|libcurl4-openssl-dev|7.88.1-10+deb12u1||
 |HIGH|[CVE-2023-27103](https://nvd.nist.gov/vuln/detail/CVE-2023-27103)|Libde265 v1.0.11 was discovered to contain a heap buffer overflow via  ...|libde265-0|1.0.11-1||
 |HIGH|[CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193)|allows attackers to trigger O(n^2) growth via consecutive marks|libharfbuzz0b|6.0.0+dfsg-3||
 |HIGH|[CVE-2023-2953](https://nvd.nist.gov/vuln/detail/CVE-2023-2953)|null pointer dereference in  ber_memalloc_x  function|libldap-2.5-0|2.5.13+dfsg-5||
@@ -81,6 +85,7 @@
 |HIGH|[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)|Use-after-free in nft_verdict_dump due to a race between set GC and transaction|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)|use after free in unix_stream_sendpage|linux-libc-dev|6.1.38-4|6.1.52-1|
 |HIGH|[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)|sch_hfsc UAF|linux-libc-dev|6.1.38-4||
+|HIGH|[CVE-2023-4881](https://nvd.nist.gov/vuln/detail/CVE-2023-4881)|stack out-of-bounds write in nft_exthdr ip/tcp/sctp functions|linux-libc-dev|6.1.38-4||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-base|5.36.0-7||
 |HIGH|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading distributions over HTTPS|perl-modules-5.36|5.36.0-7||
@@ -93,7 +98,6 @@
 |HIGH|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|Regular Expression Denial of Service (ReDoS) in package_index.py|setuptools|57.5.0|65.5.1|
 |HIGH|[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)|remote attackers can cause  denial of service via attacker controlled input to wheel cli|wheel|0.36.2|0.38.1|
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|cpp-12|12.2.0-14||
-|MEDIUM|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|[HTTP headers eat all memory]|curl|7.88.1-10+deb12u1||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|g++-12|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|gcc-12|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|gcc-12-base|12.2.0-14||
@@ -133,9 +137,6 @@
 |MEDIUM|[CVE-2023-4527](https://nvd.nist.gov/vuln/detail/CVE-2023-4527)|Stack read overflow in getaddrinfo in no-aaaa mode|libc6-dev|2.36-9+deb12u1||
 |MEDIUM|[CVE-2023-4806](https://nvd.nist.gov/vuln/detail/CVE-2023-4806)|potential use-after-free in getaddrinfo()|libc6-dev|2.36-9+deb12u1||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libcc1-0|12.2.0-14||
-|MEDIUM|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|[HTTP headers eat all memory]|libcurl3-gnutls|7.88.1-10+deb12u1||
-|MEDIUM|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|[HTTP headers eat all memory]|libcurl4|7.88.1-10+deb12u1||
-|MEDIUM|[CVE-2023-38039](https://nvd.nist.gov/vuln/detail/CVE-2023-38039)|[HTTP headers eat all memory]|libcurl4-openssl-dev|7.88.1-10+deb12u1||
 |MEDIUM|[CVE-2023-32570](https://nvd.nist.gov/vuln/detail/CVE-2023-32570)|VideoLAN dav1d before 1.2.0 has a thread_task.c race condition that ca ...|libdav1d6|1.0.0-2||
 |MEDIUM|[CVE-2023-27102](https://nvd.nist.gov/vuln/detail/CVE-2023-27102)|Libde265 v1.0.11 was discovered to contain a segmentation violation vi ...|libde265-0|1.0.11-1||
 |MEDIUM|[CVE-2021-46310](https://nvd.nist.gov/vuln/detail/CVE-2021-46310)|An issue was discovered IW44Image.cpp in djvulibre 3.5.28 in allows at ...|libdjvulibre-dev|3.5.28-2+b1||
@@ -315,7 +316,6 @@
 |MEDIUM|[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)|correctly initialize socket uid next fix of i_uid to current_fsuid|linux-libc-dev|6.1.38-4|6.1.52-1|
 |MEDIUM|[CVE-2023-4273](https://nvd.nist.gov/vuln/detail/CVE-2023-4273)|stack overflow in exfat_get_uniname_from_ext_entry|linux-libc-dev|6.1.38-4|6.1.52-1|
 |MEDIUM|[CVE-2023-4569](https://nvd.nist.gov/vuln/detail/CVE-2023-4569)|information leak in nft_set_catchall_flush in net/netfilter/nf_tables_api.c|linux-libc-dev|6.1.38-4|6.1.52-1|
-|MEDIUM|[CVE-2023-4881](https://nvd.nist.gov/vuln/detail/CVE-2023-4881)|stack out-of-bounds write in nft_exthdr ip/tcp/sctp functions|linux-libc-dev|6.1.38-4||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
 |MEDIUM|[CVE-2023-2975](https://nvd.nist.gov/vuln/detail/CVE-2023-2975)|AES-SIV cipher implementation contains a bug that causes it to ignore empty associated data entries|openssl|3.0.9-1||
 |MEDIUM|[CVE-2023-3446](https://nvd.nist.gov/vuln/detail/CVE-2023-3446)|Excessive time spent checking DH keys and parameters|openssl|3.0.9-1||
@@ -416,26 +416,26 @@
 |LOW|[CVE-2023-1972](https://nvd.nist.gov/vuln/detail/CVE-2023-1972)|Illegal memory access when accessing a zer0-lengthverdef table|libbinutils|2.40-2||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid-dev|2.38.1-5+b1||
 |LOW|[CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563)|partial disclosure of arbitrary files in chfn and chsh when compiled with libreadline|libblkid1|2.38.1-5+b1||
-|LOW|[CVE-2016-9797](https://nvd.nist.gov/vuln/detail/CVE-2016-9797)|bluez: buffer over-read in l2cap_dump()|libbluetooth-dev|5.66-1||
-|LOW|[CVE-2016-9798](https://nvd.nist.gov/vuln/detail/CVE-2016-9798)|bluez: use-after-free in conf_opt()|libbluetooth-dev|5.66-1||
+|LOW|[CVE-2016-9797](https://nvd.nist.gov/vuln/detail/CVE-2016-9797)|buffer over-read in l2cap_dump()|libbluetooth-dev|5.66-1||
+|LOW|[CVE-2016-9798](https://nvd.nist.gov/vuln/detail/CVE-2016-9798)|use-after-free in conf_opt()|libbluetooth-dev|5.66-1||
 |LOW|[CVE-2016-9799](https://nvd.nist.gov/vuln/detail/CVE-2016-9799)|bluez: buffer overflow in pklg_read_hci()|libbluetooth-dev|5.66-1||
-|LOW|[CVE-2016-9800](https://nvd.nist.gov/vuln/detail/CVE-2016-9800)|bluez: buffer overflow in pin_code_reply_dump()|libbluetooth-dev|5.66-1||
-|LOW|[CVE-2016-9801](https://nvd.nist.gov/vuln/detail/CVE-2016-9801)|bluez: buffer overflow in set_ext_ctrl()|libbluetooth-dev|5.66-1||
+|LOW|[CVE-2016-9800](https://nvd.nist.gov/vuln/detail/CVE-2016-9800)|buffer overflow in pin_code_reply_dump()|libbluetooth-dev|5.66-1||
+|LOW|[CVE-2016-9801](https://nvd.nist.gov/vuln/detail/CVE-2016-9801)|buffer overflow in set_ext_ctrl()|libbluetooth-dev|5.66-1||
 |LOW|[CVE-2016-9802](https://nvd.nist.gov/vuln/detail/CVE-2016-9802)|bluez: buffer over-read in l2cap_packet()|libbluetooth-dev|5.66-1||
 |LOW|[CVE-2016-9803](https://nvd.nist.gov/vuln/detail/CVE-2016-9803)|bluez: out-of-bounds read in le_meta_ev_dump()|libbluetooth-dev|5.66-1||
 |LOW|[CVE-2016-9804](https://nvd.nist.gov/vuln/detail/CVE-2016-9804)|bluez: buffer overflow in commands_dump()|libbluetooth-dev|5.66-1||
-|LOW|[CVE-2016-9917](https://nvd.nist.gov/vuln/detail/CVE-2016-9917)|bluez: Heap-based buffer overflow vulnerability in read_n()|libbluetooth-dev|5.66-1||
-|LOW|[CVE-2016-9918](https://nvd.nist.gov/vuln/detail/CVE-2016-9918)|bluez: Out of bounds stack read in packet_hexdump()|libbluetooth-dev|5.66-1||
-|LOW|[CVE-2016-9797](https://nvd.nist.gov/vuln/detail/CVE-2016-9797)|bluez: buffer over-read in l2cap_dump()|libbluetooth3|5.66-1||
-|LOW|[CVE-2016-9798](https://nvd.nist.gov/vuln/detail/CVE-2016-9798)|bluez: use-after-free in conf_opt()|libbluetooth3|5.66-1||
+|LOW|[CVE-2016-9917](https://nvd.nist.gov/vuln/detail/CVE-2016-9917)|Heap-based buffer overflow vulnerability in read_n()|libbluetooth-dev|5.66-1||
+|LOW|[CVE-2016-9918](https://nvd.nist.gov/vuln/detail/CVE-2016-9918)|Out of bounds stack read in packet_hexdump()|libbluetooth-dev|5.66-1||
+|LOW|[CVE-2016-9797](https://nvd.nist.gov/vuln/detail/CVE-2016-9797)|buffer over-read in l2cap_dump()|libbluetooth3|5.66-1||
+|LOW|[CVE-2016-9798](https://nvd.nist.gov/vuln/detail/CVE-2016-9798)|use-after-free in conf_opt()|libbluetooth3|5.66-1||
 |LOW|[CVE-2016-9799](https://nvd.nist.gov/vuln/detail/CVE-2016-9799)|bluez: buffer overflow in pklg_read_hci()|libbluetooth3|5.66-1||
-|LOW|[CVE-2016-9800](https://nvd.nist.gov/vuln/detail/CVE-2016-9800)|bluez: buffer overflow in pin_code_reply_dump()|libbluetooth3|5.66-1||
-|LOW|[CVE-2016-9801](https://nvd.nist.gov/vuln/detail/CVE-2016-9801)|bluez: buffer overflow in set_ext_ctrl()|libbluetooth3|5.66-1||
+|LOW|[CVE-2016-9800](https://nvd.nist.gov/vuln/detail/CVE-2016-9800)|buffer overflow in pin_code_reply_dump()|libbluetooth3|5.66-1||
+|LOW|[CVE-2016-9801](https://nvd.nist.gov/vuln/detail/CVE-2016-9801)|buffer overflow in set_ext_ctrl()|libbluetooth3|5.66-1||
 |LOW|[CVE-2016-9802](https://nvd.nist.gov/vuln/detail/CVE-2016-9802)|bluez: buffer over-read in l2cap_packet()|libbluetooth3|5.66-1||
 |LOW|[CVE-2016-9803](https://nvd.nist.gov/vuln/detail/CVE-2016-9803)|bluez: out-of-bounds read in le_meta_ev_dump()|libbluetooth3|5.66-1||
 |LOW|[CVE-2016-9804](https://nvd.nist.gov/vuln/detail/CVE-2016-9804)|bluez: buffer overflow in commands_dump()|libbluetooth3|5.66-1||
-|LOW|[CVE-2016-9917](https://nvd.nist.gov/vuln/detail/CVE-2016-9917)|bluez: Heap-based buffer overflow vulnerability in read_n()|libbluetooth3|5.66-1||
-|LOW|[CVE-2016-9918](https://nvd.nist.gov/vuln/detail/CVE-2016-9918)|bluez: Out of bounds stack read in packet_hexdump()|libbluetooth3|5.66-1||
+|LOW|[CVE-2016-9917](https://nvd.nist.gov/vuln/detail/CVE-2016-9917)|Heap-based buffer overflow vulnerability in read_n()|libbluetooth3|5.66-1||
+|LOW|[CVE-2016-9918](https://nvd.nist.gov/vuln/detail/CVE-2016-9918)|Out of bounds stack read in packet_hexdump()|libbluetooth3|5.66-1||
 |LOW|[CVE-2010-4756](https://nvd.nist.gov/vuln/detail/CVE-2010-4756)|glibc: glob implementation can cause excessive CPU and memory consumption due to crafted glob expres|libc-bin|2.36-9+deb12u1||
 |LOW|[CVE-2018-20796](https://nvd.nist.gov/vuln/detail/CVE-2018-20796)|glibc: uncontrolled recursion in function check_dst_limits_calc_pos_1 in posix/regexec.c|libc-bin|2.36-9+deb12u1||
 |LOW|[CVE-2019-1010022](https://nvd.nist.gov/vuln/detail/CVE-2019-1010022)|glibc: stack guard protection bypass|libc-bin|2.36-9+deb12u1||
@@ -626,29 +626,29 @@
 |LOW|[CVE-2021-26945](https://nvd.nist.gov/vuln/detail/CVE-2021-26945)|DeepTiledInputPart>|libopenexr-3-1-30|3.1.5-5||
 |LOW|[CVE-2017-14988](https://nvd.nist.gov/vuln/detail/CVE-2017-14988)|OpenEXR: Excessive memory allocation in Header::readfrom|libopenexr-dev|3.1.5-5||
 |LOW|[CVE-2021-26945](https://nvd.nist.gov/vuln/detail/CVE-2021-26945)|DeepTiledInputPart>|libopenexr-dev|3.1.5-5||
-|LOW|[CVE-2016-10505](https://nvd.nist.gov/vuln/detail/CVE-2016-10505)|openjpeg: NULL pointer dereference in imagetopnm function in convert.c|libopenjp2-7|2.5.0-2||
-|LOW|[CVE-2016-10506](https://nvd.nist.gov/vuln/detail/CVE-2016-10506)|openjpeg: Division by zero in functions opj_pi_next_cprl, opj_pi_next_pcrl, and opj_pi_next_rpcl in |libopenjp2-7|2.5.0-2||
+|LOW|[CVE-2016-10505](https://nvd.nist.gov/vuln/detail/CVE-2016-10505)|NULL pointer dereference in imagetopnm function in convert.c|libopenjp2-7|2.5.0-2||
+|LOW|[CVE-2016-10506](https://nvd.nist.gov/vuln/detail/CVE-2016-10506)|Division by zero in functions opj_pi_next_cprl, opj_pi_next_pcrl, and opj_pi_next_rpcl in pi.c|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2016-9113](https://nvd.nist.gov/vuln/detail/CVE-2016-9113)|CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multiple security i|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2016-9114](https://nvd.nist.gov/vuln/detail/CVE-2016-9114)|CVE-2016-9113 CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multi|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2016-9115](https://nvd.nist.gov/vuln/detail/CVE-2016-9115)|CVE-2016-9113 CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multi|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2016-9116](https://nvd.nist.gov/vuln/detail/CVE-2016-9116)|CVE-2016-9113 CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multi|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2016-9117](https://nvd.nist.gov/vuln/detail/CVE-2016-9117)|CVE-2016-9113 CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multi|libopenjp2-7|2.5.0-2||
-|LOW|[CVE-2016-9580](https://nvd.nist.gov/vuln/detail/CVE-2016-9580)|openjpeg2: Integer overflow in tiftoimage causes heap buffer overflow|libopenjp2-7|2.5.0-2||
-|LOW|[CVE-2016-9581](https://nvd.nist.gov/vuln/detail/CVE-2016-9581)|openjpeg2: Infinite loop in tiftoimage resulting into heap buffer overflow in convert_32s_C1P1|libopenjp2-7|2.5.0-2||
+|LOW|[CVE-2016-9580](https://nvd.nist.gov/vuln/detail/CVE-2016-9580)|Integer overflow in tiftoimage causes heap buffer overflow|libopenjp2-7|2.5.0-2||
+|LOW|[CVE-2016-9581](https://nvd.nist.gov/vuln/detail/CVE-2016-9581)|Infinite loop in tiftoimage resulting into heap buffer overflow in convert_32s_C1P1|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2017-17479](https://nvd.nist.gov/vuln/detail/CVE-2017-17479)|openjpeg: Stack-buffer overflow in the pgxtoimage function|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2018-16375](https://nvd.nist.gov/vuln/detail/CVE-2018-16375)|openjpeg: Heap-based buffer overflow in pnmtoimage function in bin/jpwl/convert.c|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2018-16376](https://nvd.nist.gov/vuln/detail/CVE-2018-16376)|openjpeg: Heap-based buffer overflow in function t2_encode_packet in src/lib/openmj2/t2.c|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2018-20846](https://nvd.nist.gov/vuln/detail/CVE-2018-20846)|openjpeg: out-of-bounds read in functions pi_next_lrcp, pi_next_rlcp, pi_next_rpcl, pi_next_pcrl, pi|libopenjp2-7|2.5.0-2||
 |LOW|[CVE-2019-6988](https://nvd.nist.gov/vuln/detail/CVE-2019-6988)|openjpeg: DoS via memory exhaustion in opj_decompress|libopenjp2-7|2.5.0-2||
-|LOW|[CVE-2016-10505](https://nvd.nist.gov/vuln/detail/CVE-2016-10505)|openjpeg: NULL pointer dereference in imagetopnm function in convert.c|libopenjp2-7-dev|2.5.0-2||
-|LOW|[CVE-2016-10506](https://nvd.nist.gov/vuln/detail/CVE-2016-10506)|openjpeg: Division by zero in functions opj_pi_next_cprl, opj_pi_next_pcrl, and opj_pi_next_rpcl in |libopenjp2-7-dev|2.5.0-2||
+|LOW|[CVE-2016-10505](https://nvd.nist.gov/vuln/detail/CVE-2016-10505)|NULL pointer dereference in imagetopnm function in convert.c|libopenjp2-7-dev|2.5.0-2||
+|LOW|[CVE-2016-10506](https://nvd.nist.gov/vuln/detail/CVE-2016-10506)|Division by zero in functions opj_pi_next_cprl, opj_pi_next_pcrl, and opj_pi_next_rpcl in pi.c|libopenjp2-7-dev|2.5.0-2||
 |LOW|[CVE-2016-9113](https://nvd.nist.gov/vuln/detail/CVE-2016-9113)|CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multiple security i|libopenjp2-7-dev|2.5.0-2||
 |LOW|[CVE-2016-9114](https://nvd.nist.gov/vuln/detail/CVE-2016-9114)|CVE-2016-9113 CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multi|libopenjp2-7-dev|2.5.0-2||
 |LOW|[CVE-2016-9115](https://nvd.nist.gov/vuln/detail/CVE-2016-9115)|CVE-2016-9113 CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multi|libopenjp2-7-dev|2.5.0-2||
 |LOW|[CVE-2016-9116](https://nvd.nist.gov/vuln/detail/CVE-2016-9116)|CVE-2016-9113 CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multi|libopenjp2-7-dev|2.5.0-2||
 |LOW|[CVE-2016-9117](https://nvd.nist.gov/vuln/detail/CVE-2016-9117)|CVE-2016-9113 CVE-2016-9114 CVE-2016-9115 CVE-2016-9116 CVE-2016-9117 CVE-2016-9118 openjpeg2: Multi|libopenjp2-7-dev|2.5.0-2||
-|LOW|[CVE-2016-9580](https://nvd.nist.gov/vuln/detail/CVE-2016-9580)|openjpeg2: Integer overflow in tiftoimage causes heap buffer overflow|libopenjp2-7-dev|2.5.0-2||
-|LOW|[CVE-2016-9581](https://nvd.nist.gov/vuln/detail/CVE-2016-9581)|openjpeg2: Infinite loop in tiftoimage resulting into heap buffer overflow in convert_32s_C1P1|libopenjp2-7-dev|2.5.0-2||
+|LOW|[CVE-2016-9580](https://nvd.nist.gov/vuln/detail/CVE-2016-9580)|Integer overflow in tiftoimage causes heap buffer overflow|libopenjp2-7-dev|2.5.0-2||
+|LOW|[CVE-2016-9581](https://nvd.nist.gov/vuln/detail/CVE-2016-9581)|Infinite loop in tiftoimage resulting into heap buffer overflow in convert_32s_C1P1|libopenjp2-7-dev|2.5.0-2||
 |LOW|[CVE-2017-17479](https://nvd.nist.gov/vuln/detail/CVE-2017-17479)|openjpeg: Stack-buffer overflow in the pgxtoimage function|libopenjp2-7-dev|2.5.0-2||
 |LOW|[CVE-2018-16375](https://nvd.nist.gov/vuln/detail/CVE-2018-16375)|openjpeg: Heap-based buffer overflow in pnmtoimage function in bin/jpwl/convert.c|libopenjp2-7-dev|2.5.0-2||
 |LOW|[CVE-2018-16376](https://nvd.nist.gov/vuln/detail/CVE-2018-16376)|openjpeg: Heap-based buffer overflow in function t2_encode_packet in src/lib/openmj2/t2.c|libopenjp2-7-dev|2.5.0-2||
@@ -827,4 +827,4 @@
 |UNKNOWN|[CVE-2023-3867](https://nvd.nist.gov/vuln/detail/CVE-2023-3867)|[ksmbd: add missing compound request handing in some commands]|linux-libc-dev|6.1.38-4|6.1.52-1|
 |UNKNOWN|[CVE-2023-4921](https://nvd.nist.gov/vuln/detail/CVE-2023-4921)|A use-after-free vulnerability in the Linux kernel's net/sched: sch_qf ...|linux-libc-dev|6.1.38-4||
 ***
-Date: 2023-09-15
+Date: 2023-09-18
