@@ -829,4 +829,4 @@
 |UNKNOWN|[CVE-2023-3867](https://nvd.nist.gov/vuln/detail/CVE-2023-3867)|[ksmbd: add missing compound request handing in some commands]|linux-libc-dev|6.1.38-4|6.1.52-1|
 |UNKNOWN|[CVE-2023-42752](https://nvd.nist.gov/vuln/detail/CVE-2023-42752)|[integer overflows in kmalloc_reserve()]|linux-libc-dev|6.1.38-4||
 ***
-Date: 2023-09-19
+Date: 2023-09-20
