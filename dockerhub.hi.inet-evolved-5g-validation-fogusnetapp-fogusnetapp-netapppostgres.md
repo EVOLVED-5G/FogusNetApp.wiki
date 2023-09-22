@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 3 |
 | HIGH | 36 |
-| MEDIUM | 15 |
+| MEDIUM | 16 |
 | LOW | 48 |
 
 ***
@@ -32,7 +32,7 @@
 |HIGH|[CVE-2022-1304](https://nvd.nist.gov/vuln/detail/CVE-2022-1304)|out-of-bounds read/write via crafted filesystem|libcomerr2|1.43.4-2+deb9u2||
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|libfdisk1|2.29.2-1+deb9u1||
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libgcc1|1:6.3.0-18+deb9u1||
-|HIGH|[CVE-2021-33560](https://nvd.nist.gov/vuln/detail/CVE-2021-33560)|libgcrypt: mishandles ElGamal encryption because it lacks exponent blinding to address a side-channe|libgcrypt20|1.7.6-2+deb9u4||
+|HIGH|[CVE-2021-33560](https://nvd.nist.gov/vuln/detail/CVE-2021-33560)|mishandles ElGamal encryption because it lacks exponent blinding to address a side-channel attack ag|libgcrypt20|1.7.6-2+deb9u4||
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|libmount1|2.29.2-1+deb9u1||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|libncurses5|6.0+20161126-1+deb9u2||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|libncursesw5|6.0+20161126-1+deb9u2||
@@ -71,6 +71,7 @@
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|integer overflow in netlink bytemsg length field allows attacker to override netlink-based container|github.com/opencontainers/runc|v1.0.1|1.0.3|
 |MEDIUM|[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)|runc: incorrect handling of inheritable capabilities|github.com/opencontainers/runc|v1.0.1|1.1.2|
 |MEDIUM|[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)|AppArmor can be bypassed when `/proc` inside the container is symlinked with a specific mount config|github.com/opencontainers/runc|v1.0.1|1.1.5|
+|MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210817142637-7d9622a276b7|0.0.0-20220412211240-33da011f77ad|
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|bsdutils|1:2.29.2-1+deb9u1||
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.26-3||
 |LOW|[CVE-2018-9234](https://nvd.nist.gov/vuln/detail/CVE-2018-9234)|GnuPG: Unenforced configuration allows for apparently valid certifications actually signed by signin|dirmngr|2.1.18-8~deb9u4||
@@ -120,4 +121,4 @@
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)|Rootless runc makes `/sys/fs/cgroup` writable|github.com/opencontainers/runc|v1.0.1|1.1.5|
 ***
-Date: 2023-09-18
+Date: 2023-09-22
