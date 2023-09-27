@@ -8,9 +8,9 @@
 |---|---|
 | CRITICAL | 58 |
 | HIGH | 721 |
-| MEDIUM | 1049 |
+| MEDIUM | 1050 |
 | LOW | 1395 |
-| UNKNOWN | 35 |
+| UNKNOWN | 39 |
 
 ***
 
@@ -222,11 +222,11 @@
 |HIGH|[CVE-2018-12886](https://nvd.nist.gov/vuln/detail/CVE-2018-12886)|gcc: spilling of stack protection address in cfgexpand.c and function.c leads to stack-overflow prot|libgcc1|1:8.3.0-6||
 |HIGH|[CVE-2019-15847](https://nvd.nist.gov/vuln/detail/CVE-2019-15847)|gcc: POWER9 "DARN" RNG intrinsic produces repeated output|libgcc1|1:8.3.0-6||
 |HIGH|[CVE-2021-33560](https://nvd.nist.gov/vuln/detail/CVE-2021-33560)|mishandles ElGamal encryption because it lacks exponent blinding to address a side-channel attack ag|libgcrypt20|1.8.4-5+deb10u1||
-|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-0|2.58.3-2+deb10u3||
-|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-bin|2.58.3-2+deb10u3||
-|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-data|2.58.3-2+deb10u3||
-|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-dev|2.58.3-2+deb10u3||
-|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-dev-bin|2.58.3-2+deb10u3||
+|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-0|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
+|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-bin|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
+|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-data|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
+|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-dev|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
+|HIGH|[CVE-2023-29499](https://nvd.nist.gov/vuln/detail/CVE-2023-29499)|GVariant offset table entry size is not checked in is_normal()|libglib2.0-dev-bin|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
 |HIGH|[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)|Double free during gnutls_pkcs7_verify|libgnutls-dane0|3.6.7-4+deb10u7|3.6.7-4+deb10u9|
 |HIGH|[CVE-2023-0361](https://nvd.nist.gov/vuln/detail/CVE-2023-0361)|timing side-channel in the TLS RSA key exchange code|libgnutls-dane0|3.6.7-4+deb10u7|3.6.7-4+deb10u10|
 |HIGH|[CVE-2022-2509](https://nvd.nist.gov/vuln/detail/CVE-2022-2509)|Double free during gnutls_pkcs7_verify|libgnutls-openssl27|3.6.7-4+deb10u7|3.6.7-4+deb10u9|
@@ -715,7 +715,7 @@
 |HIGH|[CVE-2023-4207](https://nvd.nist.gov/vuln/detail/CVE-2023-4207)|A use-after-free vulnerability in the Linux kernel's cls_fw component that can be exploited to achie|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-4208](https://nvd.nist.gov/vuln/detail/CVE-2023-4208)|cls_u32 UAF|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-4244](https://nvd.nist.gov/vuln/detail/CVE-2023-4244)|Use-after-free in nft_verdict_dump due to a race between set GC and transaction|linux-libc-dev|4.19.235-1||
-|HIGH|[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)|[netfilter: ipset: add the missing IP_SET_HASH_WITH_NET0 macro for ip_set_hash_netportnet.c]|linux-libc-dev|4.19.235-1||
+|HIGH|[CVE-2023-42753](https://nvd.nist.gov/vuln/detail/CVE-2023-42753)|potential slab-out-of-bound access due to integer underflow|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-4387](https://nvd.nist.gov/vuln/detail/CVE-2023-4387)|use-after-free in vmxnet3_rq_alloc_rx_buf()|linux-libc-dev|4.19.235-1|4.19.249-1|
 |HIGH|[CVE-2023-4622](https://nvd.nist.gov/vuln/detail/CVE-2023-4622)|use after free in unix_stream_sendpage|linux-libc-dev|4.19.235-1||
 |HIGH|[CVE-2023-4623](https://nvd.nist.gov/vuln/detail/CVE-2023-4623)|sch_hfsc UAF|linux-libc-dev|4.19.235-1||
@@ -1020,20 +1020,20 @@
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libgcc1|1:8.3.0-6||
 |MEDIUM|[CVE-2019-13627](https://nvd.nist.gov/vuln/detail/CVE-2019-13627)|ECDSA timing attack allowing private key leak|libgcrypt20|1.8.4-5+deb10u1||
 |MEDIUM|[CVE-2021-3800](https://nvd.nist.gov/vuln/detail/CVE-2021-3800)|Possible privilege escalation thourgh pkexec and aliases|libglib2.0-0|2.58.3-2+deb10u3|2.58.3-2+deb10u4|
-|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-0|2.58.3-2+deb10u3||
-|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-0|2.58.3-2+deb10u3||
+|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-0|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
+|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-0|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
 |MEDIUM|[CVE-2021-3800](https://nvd.nist.gov/vuln/detail/CVE-2021-3800)|Possible privilege escalation thourgh pkexec and aliases|libglib2.0-bin|2.58.3-2+deb10u3|2.58.3-2+deb10u4|
-|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-bin|2.58.3-2+deb10u3||
-|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-bin|2.58.3-2+deb10u3||
+|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-bin|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
+|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-bin|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
 |MEDIUM|[CVE-2021-3800](https://nvd.nist.gov/vuln/detail/CVE-2021-3800)|Possible privilege escalation thourgh pkexec and aliases|libglib2.0-data|2.58.3-2+deb10u3|2.58.3-2+deb10u4|
-|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-data|2.58.3-2+deb10u3||
-|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-data|2.58.3-2+deb10u3||
+|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-data|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
+|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-data|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
 |MEDIUM|[CVE-2021-3800](https://nvd.nist.gov/vuln/detail/CVE-2021-3800)|Possible privilege escalation thourgh pkexec and aliases|libglib2.0-dev|2.58.3-2+deb10u3|2.58.3-2+deb10u4|
-|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-dev|2.58.3-2+deb10u3||
-|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-dev|2.58.3-2+deb10u3||
+|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-dev|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
+|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-dev|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
 |MEDIUM|[CVE-2021-3800](https://nvd.nist.gov/vuln/detail/CVE-2021-3800)|Possible privilege escalation thourgh pkexec and aliases|libglib2.0-dev-bin|2.58.3-2+deb10u3|2.58.3-2+deb10u4|
-|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-dev-bin|2.58.3-2+deb10u3||
-|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-dev-bin|2.58.3-2+deb10u3||
+|MEDIUM|[CVE-2023-32611](https://nvd.nist.gov/vuln/detail/CVE-2023-32611)|g_variant_byteswap() can take a long time with some non-normal inputs|libglib2.0-dev-bin|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
+|MEDIUM|[CVE-2023-32665](https://nvd.nist.gov/vuln/detail/CVE-2023-32665)|GVariant deserialisation does not match spec for non-normal data|libglib2.0-dev-bin|2.58.3-2+deb10u3|2.58.3-2+deb10u5|
 |MEDIUM|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|Null pointer dereference in MD_UPDATE|libgnutls-dane0|3.6.7-4+deb10u7|3.6.7-4+deb10u9|
 |MEDIUM|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|Null pointer dereference in MD_UPDATE|libgnutls-openssl27|3.6.7-4+deb10u7|3.6.7-4+deb10u9|
 |MEDIUM|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|Null pointer dereference in MD_UPDATE|libgnutls28-dev|3.6.7-4+deb10u7|3.6.7-4+deb10u9|
@@ -1785,6 +1785,7 @@
 |MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|use-after-free in ch_flower_stats_cb()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-4194](https://nvd.nist.gov/vuln/detail/CVE-2023-4194)|correctly initialize socket uid next fix of i_uid to current_fsuid|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-4273](https://nvd.nist.gov/vuln/detail/CVE-2023-4273)|stack overflow in exfat_get_uniname_from_ext_entry|linux-libc-dev|4.19.235-1||
+|MEDIUM|[CVE-2023-42755](https://nvd.nist.gov/vuln/detail/CVE-2023-42755)|wild pointer access in rsvp_classify()|linux-libc-dev|4.19.235-1||
 |MEDIUM|[CVE-2023-4385](https://nvd.nist.gov/vuln/detail/CVE-2023-4385)|NULL pointer dereference in dbFree()|linux-libc-dev|4.19.235-1|4.19.249-1|
 |MEDIUM|[CVE-2023-4459](https://nvd.nist.gov/vuln/detail/CVE-2023-4459)|NULL pointer dereference in vmxnet3_rq_cleanup()|linux-libc-dev|4.19.235-1|4.19.249-1|
 |MEDIUM|[CVE-2023-4569](https://nvd.nist.gov/vuln/detail/CVE-2023-4569)|information leak in nft_set_catchall_flush in net/netfilter/nf_tables_api.c|linux-libc-dev|4.19.235-1||
@@ -2184,7 +2185,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2220,7 +2221,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2256,7 +2257,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2520,7 +2521,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2556,7 +2557,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2592,7 +2593,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2628,7 +2629,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2664,7 +2665,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2700,7 +2701,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2736,7 +2737,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2772,7 +2773,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2808,7 +2809,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -2844,7 +2845,7 @@
 |LOW|[CVE-2020-27759](https://nvd.nist.gov/vuln/detail/CVE-2020-27759)|ImageMagick: outside the range of representable values of type 'int' at MagickCore/quantize.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27761](https://nvd.nist.gov/vuln/detail/CVE-2020-27761)|ImageMagick: outside the range of representable values of type 'unsigned long' at coders/palm.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27763](https://nvd.nist.gov/vuln/detail/CVE-2020-27763)|ImageMagick: division by zero at MagickCore/resize.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
-|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|ImageMagick: outside the range of representable values of type 'unsigned long' at MagickCore/statist|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
+|LOW|[CVE-2020-27764](https://nvd.nist.gov/vuln/detail/CVE-2020-27764)|outside the range of representable values of type 'unsigned long' at MagickCore/statistic.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27765](https://nvd.nist.gov/vuln/detail/CVE-2020-27765)|ImageMagick: division by zero at MagickCore/segment.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27767](https://nvd.nist.gov/vuln/detail/CVE-2020-27767)|ImageMagick: outside the range of representable values of type 'float' at MagickCore/quantum.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |LOW|[CVE-2020-27768](https://nvd.nist.gov/vuln/detail/CVE-2020-27768)|ImageMagick: outside the range of representable values of type 'unsigned int' at MagickCore/quantum-|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -3148,9 +3149,9 @@
 |LOW|[CVE-2022-3521](https://nvd.nist.gov/vuln/detail/CVE-2022-3521)|kernel: race condition in kcm_tx_work() in net/kcm/kcmsock.c|linux-libc-dev|4.19.235-1|4.19.269-1|
 |LOW|[CVE-2022-3629](https://nvd.nist.gov/vuln/detail/CVE-2022-3629)|memory leak in the function vsock_connect of Virtual Socket Protocol|linux-libc-dev|4.19.235-1|4.19.260-1|
 |LOW|[CVE-2022-41848](https://nvd.nist.gov/vuln/detail/CVE-2022-41848)|Race condition between mgslpc_ioctl and mgslpc_detach|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2022-44032](https://nvd.nist.gov/vuln/detail/CVE-2022-44032)|Kernel: Race between cmm_open() and cm4000_detach() result in UAF|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2022-44033](https://nvd.nist.gov/vuln/detail/CVE-2022-44033)|Kernel: A race condition between cm4040_open() and reader_detach() may result in UAF|linux-libc-dev|4.19.235-1||
-|LOW|[CVE-2022-44034](https://nvd.nist.gov/vuln/detail/CVE-2022-44034)|Kernel: A use-after-free due to race between scr24x_open()  and scr24x_remove()|linux-libc-dev|4.19.235-1||
+|LOW|[CVE-2022-44032](https://nvd.nist.gov/vuln/detail/CVE-2022-44032)|Race between cmm_open() and cm4000_detach() result in UAF|linux-libc-dev|4.19.235-1||
+|LOW|[CVE-2022-44033](https://nvd.nist.gov/vuln/detail/CVE-2022-44033)|A race condition between cm4040_open() and reader_detach() may result in UAF|linux-libc-dev|4.19.235-1||
+|LOW|[CVE-2022-44034](https://nvd.nist.gov/vuln/detail/CVE-2022-44034)|A use-after-free due to race between scr24x_open()  and scr24x_remove()|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-45884](https://nvd.nist.gov/vuln/detail/CVE-2022-45884)|use-after-free due to race condition occurring in dvb_register_device()|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-45885](https://nvd.nist.gov/vuln/detail/CVE-2022-45885)|use-after-free due to race condition occurring in dvb_frontend.c|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2022-45886](https://nvd.nist.gov/vuln/detail/CVE-2022-45886)|use-after-free due to race condition occurring in dvb_net.c|linux-libc-dev|4.19.235-1||
@@ -3270,6 +3271,10 @@
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
+|UNKNOWN|[CVE-2023-5129](https://nvd.nist.gov/vuln/detail/CVE-2023-5129)|With a specially crafted WebP lossless file, libwebp may write data ou ...|libwebp-dev|0.6.1-2+deb10u1|0.6.1-2+deb10u3|
+|UNKNOWN|[CVE-2023-5129](https://nvd.nist.gov/vuln/detail/CVE-2023-5129)|With a specially crafted WebP lossless file, libwebp may write data ou ...|libwebp6|0.6.1-2+deb10u1|0.6.1-2+deb10u3|
+|UNKNOWN|[CVE-2023-5129](https://nvd.nist.gov/vuln/detail/CVE-2023-5129)|With a specially crafted WebP lossless file, libwebp may write data ou ...|libwebpdemux2|0.6.1-2+deb10u1|0.6.1-2+deb10u3|
+|UNKNOWN|[CVE-2023-5129](https://nvd.nist.gov/vuln/detail/CVE-2023-5129)|With a specially crafted WebP lossless file, libwebp may write data ou ...|libwebpmux3|0.6.1-2+deb10u1|0.6.1-2+deb10u3|
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
@@ -3277,4 +3282,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-09-25
+Date: 2023-09-27
