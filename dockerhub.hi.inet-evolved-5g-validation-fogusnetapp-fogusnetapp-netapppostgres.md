@@ -102,12 +102,12 @@
 |LOW|[CVE-2021-36087](https://nvd.nist.gov/vuln/detail/CVE-2021-36087)|libsepol: heap-based buffer overflow in ebitmap_match_any()|libsepol1|2.6-2||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libsmartcols1|2.29.2-1+deb9u1||
 |LOW|[CVE-2018-16888](https://nvd.nist.gov/vuln/detail/CVE-2018-16888)|systemd: kills privileged process if unprivileged PIDFile was tampered|libsystemd0|232-25+deb9u13||
-|LOW|[CVE-2018-6954](https://nvd.nist.gov/vuln/detail/CVE-2018-6954)|systemd: Mishandled symlinks in systemd-tmpfiles allows local users to obtain ownership of arbitrary|libsystemd0|232-25+deb9u13||
+|LOW|[CVE-2018-6954](https://nvd.nist.gov/vuln/detail/CVE-2018-6954)|Mishandled symlinks in systemd-tmpfiles allows local users to obtain ownership of arbitrary files|libsystemd0|232-25+deb9u13||
 |LOW|[CVE-2018-19211](https://nvd.nist.gov/vuln/detail/CVE-2018-19211)|ncurses: Null pointer dereference at function _nc_parse_entry in parse_entry.c|libtinfo5|6.0+20161126-1+deb9u2||
 |LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|libtinfo5|6.0+20161126-1+deb9u2||
 |LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|libtinfo5|6.0+20161126-1+deb9u2||
 |LOW|[CVE-2018-16888](https://nvd.nist.gov/vuln/detail/CVE-2018-16888)|systemd: kills privileged process if unprivileged PIDFile was tampered|libudev1|232-25+deb9u13||
-|LOW|[CVE-2018-6954](https://nvd.nist.gov/vuln/detail/CVE-2018-6954)|systemd: Mishandled symlinks in systemd-tmpfiles allows local users to obtain ownership of arbitrary|libudev1|232-25+deb9u13||
+|LOW|[CVE-2018-6954](https://nvd.nist.gov/vuln/detail/CVE-2018-6954)|Mishandled symlinks in systemd-tmpfiles allows local users to obtain ownership of arbitrary files|libudev1|232-25+deb9u13||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|libuuid1|2.29.2-1+deb9u1||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|login|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|mount|2.29.2-1+deb9u1||
@@ -121,4 +121,4 @@
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
 |LOW|[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)|Rootless runc makes `/sys/fs/cgroup` writable|github.com/opencontainers/runc|v1.0.1|1.1.5|
 ***
-Date: 2023-09-29
+Date: 2023-10-13
