@@ -28,6 +28,6 @@
 |low|Dominios expuestos|FROM dockerhub.hi.inet|[iac/slave/Dockerfile](https://github.com/Telefonica/Evolved5g-FogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/iac/slave/Dockerfile#L4-L4)|[copying code](https://github.com/Telefonica/Evolved5g-FogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
 |low|Dominios expuestos|te --quiet https://artifactory.hi.inet|[iac/slave/Dockerfile](https://github.com/Telefonica/Evolved5g-FogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/iac/slave/Dockerfile#L77-L77)|[copying code](https://github.com/Telefonica/Evolved5g-FogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
 ***
-Date: 2023-10-16
+Date: 2023-10-17
 
 
