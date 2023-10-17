@@ -481,8 +481,8 @@
 |HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncursesw5-dev|6.1+20181013-2+deb10u2||
 |HIGH|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|segfaulting OOB read|libncursesw6|6.1+20181013-2+deb10u2|6.1+20181013-2+deb10u3|
 |HIGH|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncursesw6|6.1+20181013-2+deb10u2||
-|HIGH|[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)|overly large SETTINGS frames can lead to DoS|libnghttp2-14|1.36.0-2+deb10u1||
-|HIGH|[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)|Multiple HTTP/2 enabled web servers are vulnerable to a DDoS attack (Rapid Reset Attack)|libnghttp2-14|1.36.0-2+deb10u1||
+|HIGH|[CVE-2020-11080](https://nvd.nist.gov/vuln/detail/CVE-2020-11080)|overly large SETTINGS frames can lead to DoS|libnghttp2-14|1.36.0-2+deb10u1|1.36.0-2+deb10u2|
+|HIGH|[CVE-2023-44487](https://nvd.nist.gov/vuln/detail/CVE-2023-44487)|Multiple HTTP/2 enabled web servers are vulnerable to a DDoS attack (Rapid Reset Attack)|libnghttp2-14|1.36.0-2+deb10u1|1.36.0-2+deb10u2|
 |HIGH|[CVE-2021-20298](https://nvd.nist.gov/vuln/detail/CVE-2021-20298)|OpenEXR: Out-of-memory in B44Compressor|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
 |HIGH|[CVE-2021-20299](https://nvd.nist.gov/vuln/detail/CVE-2021-20299)|OpenEXR: Null-dereference READ in Imf_2_5::Header::operator|libopenexr-dev|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
 |HIGH|[CVE-2021-20298](https://nvd.nist.gov/vuln/detail/CVE-2021-20298)|OpenEXR: Out-of-memory in B44Compressor|libopenexr23|2.2.1-4.1+deb10u1|2.2.1-4.1+deb10u2|
@@ -3261,4 +3261,4 @@
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-10-16
+Date: 2023-10-17
