@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 61 |
 | HIGH | 718 |
-| MEDIUM | 1040 |
+| MEDIUM | 1053 |
 | LOW | 1395 |
 | UNKNOWN | 36 |
 
@@ -855,6 +855,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|imagemagick|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -882,6 +883,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|imagemagick-6-common|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -909,6 +911,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|imagemagick-6.q16|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2019-20795](https://nvd.nist.gov/vuln/detail/CVE-2019-20795)|iproute: use-after-free in get_netnsid_from_name in ip/ipnetns.c|iproute2|4.20.0-2+deb10u1||
 |MEDIUM|[CVE-2023-36054](https://nvd.nist.gov/vuln/detail/CVE-2023-36054)|Denial of service through freeing uninitialized pointer|krb5-multidev|1.17-3+deb10u3|1.17-3+deb10u6|
 |MEDIUM|[CVE-2022-25147](https://nvd.nist.gov/vuln/detail/CVE-2022-25147)|out-of-bounds writes in the apr_base64|libaprutil1|1.6.1-4|1.6.1-4+deb10u1|
@@ -1090,6 +1093,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6-arch-config|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1117,6 +1121,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1144,6 +1149,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1171,6 +1177,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6.q16-6-extra|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1198,6 +1205,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1225,6 +1233,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1252,6 +1261,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickwand-6-headers|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1279,6 +1289,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickwand-6.q16-6|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1306,6 +1317,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickwand-6.q16-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25664](https://nvd.nist.gov/vuln/detail/CVE-2020-25664)|ImageMagick: heap-based buffer overflow in PopShortPixel in MagickCore/quantum-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2020-25665](https://nvd.nist.gov/vuln/detail/CVE-2020-25665)|ImageMagick: heap-based buffer overflow in WritePALMImage in coders/palm.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
 |MEDIUM|[CVE-2020-25674](https://nvd.nist.gov/vuln/detail/CVE-2020-25674)|ImageMagick: heap-based buffer overflow in WriteOnePNGImage in coders/png.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1|8:6.9.10.23+dfsg-2.1+deb10u2|
@@ -1333,6 +1345,7 @@
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2023-3745](https://nvd.nist.gov/vuln/detail/CVE-2023-3745)|heap-buffer-overflow in PushCharPixel() in quantum-private.h|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickwand-dev|8:6.9.10.23+dfsg-2.1+deb10u1||
 |MEDIUM|[CVE-2022-21427](https://nvd.nist.gov/vuln/detail/CVE-2022-21427)|mysql: Server: FTS unspecified vulnerability (CPU Apr 2022)|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-38791](https://nvd.nist.gov/vuln/detail/CVE-2022-38791)|compress_write() fails to release mutex on failure|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u1|
 |MEDIUM|[CVE-2022-47015](https://nvd.nist.gov/vuln/detail/CVE-2022-47015)|print_warnings()|libmariadb-dev|1:10.3.34-0+deb10u1|1:10.3.39-0+deb10u1|

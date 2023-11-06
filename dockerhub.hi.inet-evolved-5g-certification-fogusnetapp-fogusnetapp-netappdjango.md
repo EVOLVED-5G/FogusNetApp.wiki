@@ -8,7 +8,7 @@
 |---|---|
 | CRITICAL | 3 |
 | HIGH | 57 |
-| MEDIUM | 204 |
+| MEDIUM | 217 |
 | LOW | 492 |
 | UNKNOWN | 1 |
 
@@ -90,6 +90,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|imagemagick|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|imagemagick|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|imagemagick|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
@@ -98,6 +99,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|imagemagick-6-common|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
@@ -106,6 +108,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|imagemagick-6.q16|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libasan8|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libatomic1|12.2.0-14||
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|-fstack-protector fails to guard dynamic stack allocations on ARM64|libcc1-0|12.2.0-14||
@@ -131,6 +134,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6-arch-config|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
@@ -139,6 +143,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
@@ -147,6 +152,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
@@ -155,6 +161,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6.q16-6-extra|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
@@ -163,6 +170,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
@@ -171,6 +179,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickcore-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
@@ -179,6 +188,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickwand-6-headers|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
@@ -187,6 +197,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickwand-6.q16-6|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
@@ -195,6 +206,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickwand-6.q16-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-1115](https://nvd.nist.gov/vuln/detail/CVE-2022-1115)|ImageMagick: heap-buffer-overflow in PushShortPixel of quantum-private.h|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2022-3213](https://nvd.nist.gov/vuln/detail/CVE-2022-3213)|ImageMagick: heap buffer overflow while processing a malformed TIFF file|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-1289](https://nvd.nist.gov/vuln/detail/CVE-2023-1289)|ImageMagick: Specially crafted SVG leads to segmentation fault and generate trash files in "/tmp", p|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
@@ -203,6 +215,7 @@
 |MEDIUM|[CVE-2023-3195](https://nvd.nist.gov/vuln/detail/CVE-2023-3195)|stack overflow in coders/tiff.c while parsing malicious tiff file|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-34151](https://nvd.nist.gov/vuln/detail/CVE-2023-34151)|Undefined behaviors of casting double to size_t in svg, mvg and other coders|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-3428](https://nvd.nist.gov/vuln/detail/CVE-2023-3428)|heap-buffer-overflow in coders/tiff.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
+|MEDIUM|[CVE-2023-5341](https://nvd.nist.gov/vuln/detail/CVE-2023-5341)|Heap use-after-free in coders/bmp.c|libmagickwand-dev|8:6.9.11.60+dfsg-1.6||
 |MEDIUM|[CVE-2023-37769](https://nvd.nist.gov/vuln/detail/CVE-2023-37769)|stress-test master commit e4c878 was discovered to contain a FPE vulne ...|libpixman-1-0|0.42.2-1||
 |MEDIUM|[CVE-2023-37769](https://nvd.nist.gov/vuln/detail/CVE-2023-37769)|stress-test master commit e4c878 was discovered to contain a FPE vulne ...|libpixman-1-dev|0.42.2-1||
 |MEDIUM|[CVE-2023-39418](https://nvd.nist.gov/vuln/detail/CVE-2023-39418)|MERGE fails to enforce UPDATE or SELECT row security policies|libpq-dev|15.3-0+deb12u1||
