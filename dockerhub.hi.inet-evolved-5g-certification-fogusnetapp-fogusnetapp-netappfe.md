@@ -10,7 +10,7 @@
 | HIGH | 718 |
 | MEDIUM | 1053 |
 | LOW | 1395 |
-| UNKNOWN | 36 |
+| UNKNOWN | 39 |
 
 ***
 
@@ -3274,12 +3274,15 @@
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq-dev|11.16-0+deb10u1|11.19-0+deb10u1|
 |UNKNOWN|[DLA-3189-1](https://nvd.nist.gov/vuln/detail/DLA-3189-1)|postgresql-11 - bugfix update|libpq5|11.16-0+deb10u1|11.18-0+deb10u1|
 |UNKNOWN|[DLA-3316-1](https://nvd.nist.gov/vuln/detail/DLA-3316-1)|postgresql-11 - security update|libpq5|11.16-0+deb10u1|11.19-0+deb10u1|
+|UNKNOWN|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|Issue summary: Generating excessively long X9.42 DH keys or checking e ...|libssl-dev|1.1.1n-0+deb10u2||
+|UNKNOWN|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|Issue summary: Generating excessively long X9.42 DH keys or checking e ...|libssl1.1|1.1.1n-0+deb10u2||
 |UNKNOWN|[CVE-2023-47233](https://nvd.nist.gov/vuln/detail/CVE-2023-47233)|The brcm80211 component in the Linux kernel through 6.5.10 has a brcmf ...|linux-libc-dev|4.19.235-1||
 |UNKNOWN|[DLA-3114-2](https://nvd.nist.gov/vuln/detail/DLA-3114-2)|mariadb-10.3 - regression update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.36-0+deb10u2|
 |UNKNOWN|[DLA-3337-1](https://nvd.nist.gov/vuln/detail/DLA-3337-1)|mariadb-10.3 - bugfix update|mariadb-common|1:10.3.34-0+deb10u1|1:10.3.38-0+deb10u1|
+|UNKNOWN|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|Issue summary: Generating excessively long X9.42 DH keys or checking e ...|openssl|1.1.1n-0+deb10u2||
 |UNKNOWN|[DLA-3134-1](https://nvd.nist.gov/vuln/detail/DLA-3134-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u7|
 |UNKNOWN|[DLA-3161-1](https://nvd.nist.gov/vuln/detail/DLA-3161-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u8|
 |UNKNOWN|[DLA-3366-1](https://nvd.nist.gov/vuln/detail/DLA-3366-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u10|
 |UNKNOWN|[DLA-3412-1](https://nvd.nist.gov/vuln/detail/DLA-3412-1)|tzdata - new timezone database|tzdata|2021a-0+deb10u4|2021a-0+deb10u11|
 ***
-Date: 2023-11-06
+Date: 2023-11-07

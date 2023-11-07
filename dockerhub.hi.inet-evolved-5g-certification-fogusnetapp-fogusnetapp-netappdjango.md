@@ -7,10 +7,10 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | CRITICAL | 3 |
-| HIGH | 57 |
-| MEDIUM | 217 |
+| HIGH | 56 |
+| MEDIUM | 218 |
 | LOW | 492 |
-| UNKNOWN | 1 |
+| UNKNOWN | 4 |
 
 ***
 
@@ -62,7 +62,6 @@
 |HIGH|[CVE-2023-35827](https://nvd.nist.gov/vuln/detail/CVE-2023-35827)|race condition leading to use-after-free in ravb_remove()|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-3640](https://nvd.nist.gov/vuln/detail/CVE-2023-3640)|a per-cpu entry area leak was identified through the init_cea_offsets function when prefetchnta and |linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-46813](https://nvd.nist.gov/vuln/detail/CVE-2023-46813)|SEV-ES local priv escalation|linux-libc-dev|6.1.55-1||
-|HIGH|[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)|[x86: KVM: SVM: always update the x2avic msr interception]|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5178](https://nvd.nist.gov/vuln/detail/CVE-2023-5178)|use after free in nvmet_tcp_free_crypto in NVMe|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5345](https://nvd.nist.gov/vuln/detail/CVE-2023-5345)|use-after-free vulnerability in the smb client component|linux-libc-dev|6.1.55-1||
 |HIGH|[CVE-2023-5633](https://nvd.nist.gov/vuln/detail/CVE-2023-5633)|reference count issue leads to use-after-free in surface handling|linux-libc-dev|6.1.55-1||
@@ -281,6 +280,7 @@
 |MEDIUM|[CVE-2023-4010](https://nvd.nist.gov/vuln/detail/CVE-2023-4010)|malformed USB descriptor leads to infinite loop in usb_giveback_urb()|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-4133](https://nvd.nist.gov/vuln/detail/CVE-2023-4133)|use-after-free in ch_flower_stats_cb()|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-46862](https://nvd.nist.gov/vuln/detail/CVE-2023-46862)|NULL pointer dereference vulnerability in io_uring_show_fdinfo|linux-libc-dev|6.1.55-1||
+|MEDIUM|[CVE-2023-5090](https://nvd.nist.gov/vuln/detail/CVE-2023-5090)|improper check in svm_set_x2apic_msr_interception allows direct access to host x2apic msrs|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-5158](https://nvd.nist.gov/vuln/detail/CVE-2023-5158)|Possible DOS from guest to host invringh_kiov_advance in vhost driver at drivers/vhost/vringh.c|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-5197](https://nvd.nist.gov/vuln/detail/CVE-2023-5197)|use-after-free due to addition and removal of rules from chain bindings within the same transaction|linux-libc-dev|6.1.55-1||
 |MEDIUM|[CVE-2023-4641](https://nvd.nist.gov/vuln/detail/CVE-2023-4641)|possible password leak during passwd(1) change|login|1:4.13+dfsg1-1+b1||
@@ -787,6 +787,9 @@
 |LOW|[GHSA-5cpq-8wj7-hf2v](https://nvd.nist.gov/vuln/detail/GHSA-5cpq-8wj7-hf2v)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.0|
 |LOW|[GHSA-jm77-qphf-c4w8](https://nvd.nist.gov/vuln/detail/GHSA-jm77-qphf-c4w8)|pyca/cryptography's wheels include vulnerable OpenSSL|cryptography|38.0.4|41.0.3|
 |LOW|[GHSA-v8gr-m533-ghj9](https://nvd.nist.gov/vuln/detail/GHSA-v8gr-m533-ghj9)|Vulnerable OpenSSL included in cryptography wheels|cryptography|38.0.4|41.0.4|
+|UNKNOWN|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|Issue summary: Generating excessively long X9.42 DH keys or checking e ...|libssl-dev|3.0.11-1~deb12u2||
+|UNKNOWN|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|Issue summary: Generating excessively long X9.42 DH keys or checking e ...|libssl3|3.0.11-1~deb12u2||
 |UNKNOWN|[CVE-2023-47233](https://nvd.nist.gov/vuln/detail/CVE-2023-47233)|The brcm80211 component in the Linux kernel through 6.5.10 has a brcmf ...|linux-libc-dev|6.1.55-1||
+|UNKNOWN|[CVE-2023-5678](https://nvd.nist.gov/vuln/detail/CVE-2023-5678)|Issue summary: Generating excessively long X9.42 DH keys or checking e ...|openssl|3.0.11-1~deb12u2||
 ***
-Date: 2023-11-06
+Date: 2023-11-07
