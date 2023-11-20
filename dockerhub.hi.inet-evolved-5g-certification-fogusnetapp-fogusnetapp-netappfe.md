@@ -9,7 +9,7 @@
 | CRITICAL | 61 |
 | HIGH | 721 |
 | MEDIUM | 1058 |
-| LOW | 1407 |
+| LOW | 1403 |
 | UNKNOWN | 41 |
 
 ***
@@ -1425,14 +1425,14 @@
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|libpython2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|libpython2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)|constant-time-defeating optimisations issue in the compare_digest function in Lib/hmac.p|libpython2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython2.7-minimal|2.7.16-2+deb10u1||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython2.7-minimal|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|libpython2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
 |MEDIUM|[CVE-2020-8492](https://nvd.nist.gov/vuln/detail/CVE-2020-8492)|wrong backtracking in urllib.request.AbstractBasicAuthHandler allows for a ReDoS|libpython2.7-stdlib|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolon in que|libpython2.7-stdlib|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|libpython2.7-stdlib|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|libpython2.7-stdlib|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)|constant-time-defeating optimisations issue in the compare_digest function in Lib/hmac.p|libpython2.7-stdlib|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython2.7-stdlib|2.7.16-2+deb10u1||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython2.7-stdlib|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|libpython2.7-stdlib|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolon in que|libpython3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|libpython3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u5|
@@ -1440,7 +1440,7 @@
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|libpython3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u5|
 |MEDIUM|[CVE-2022-48564](https://nvd.nist.gov/vuln/detail/CVE-2022-48564)|python: DoS when processing malformed Apple Property List files in binary format|libpython3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
 |MEDIUM|[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)|constant-time-defeating optimisations issue in the compare_digest function in Lib/hmac.p|libpython3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.7-minimal|3.7.3-2+deb10u3||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|libpython3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolon in que|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|libpython3.7-stdlib|3.7.3-2+deb10u3|3.7.3-2+deb10u5|
@@ -1448,7 +1448,7 @@
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|libpython3.7-stdlib|3.7.3-2+deb10u3|3.7.3-2+deb10u5|
 |MEDIUM|[CVE-2022-48564](https://nvd.nist.gov/vuln/detail/CVE-2022-48564)|python: DoS when processing malformed Apple Property List files in binary format|libpython3.7-stdlib|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
 |MEDIUM|[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)|constant-time-defeating optimisations issue in the compare_digest function in Lib/hmac.p|libpython3.7-stdlib|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.7-stdlib|3.7.3-2+deb10u3||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.7-stdlib|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|libpython3.7-stdlib|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
 |MEDIUM|[CVE-2023-4039](https://nvd.nist.gov/vuln/detail/CVE-2023-4039)|gcc: -fstack-protector fails to guard dynamic stack allocations on ARM64|libquadmath0|8.3.0-6||
 |MEDIUM|[CVE-2019-20446](https://nvd.nist.gov/vuln/detail/CVE-2019-20446)|librsvg: Resource exhaustion via crafted SVG file with nested patterns|librsvg2-2|2.44.10-2.1|2.44.10-2.1+deb10u1|
@@ -1825,14 +1825,14 @@
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python2.7|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|python2.7|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)|constant-time-defeating optimisations issue in the compare_digest function in Lib/hmac.p|python2.7|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python2.7|2.7.16-2+deb10u1||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python2.7|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|python2.7|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
 |MEDIUM|[CVE-2020-8492](https://nvd.nist.gov/vuln/detail/CVE-2020-8492)|wrong backtracking in urllib.request.AbstractBasicAuthHandler allows for a ReDoS|python2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolon in que|python2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
 |MEDIUM|[CVE-2021-3733](https://nvd.nist.gov/vuln/detail/CVE-2021-3733)|python: urllib: Regular expression DoS in AbstractBasicAuthHandler|python2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|python2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u2|
 |MEDIUM|[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)|constant-time-defeating optimisations issue in the compare_digest function in Lib/hmac.p|python2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python2.7-minimal|2.7.16-2+deb10u1||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python2.7-minimal|2.7.16-2+deb10u1||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|python2.7-minimal|2.7.16-2+deb10u1|2.7.16-2+deb10u3|
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolon in que|python3.7|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.7|3.7.3-2+deb10u3|3.7.3-2+deb10u5|
@@ -1840,7 +1840,7 @@
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|python3.7|3.7.3-2+deb10u3|3.7.3-2+deb10u5|
 |MEDIUM|[CVE-2022-48564](https://nvd.nist.gov/vuln/detail/CVE-2022-48564)|python: DoS when processing malformed Apple Property List files in binary format|python3.7|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
 |MEDIUM|[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)|constant-time-defeating optimisations issue in the compare_digest function in Lib/hmac.p|python3.7|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.7|3.7.3-2+deb10u3||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.7|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|python3.7|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
 |MEDIUM|[CVE-2021-23336](https://nvd.nist.gov/vuln/detail/CVE-2021-23336)|Web cache poisoning via urllib.parse.parse_qsl and urllib.parse.parse_qs by using a semicolon in que|python3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2021-3426](https://nvd.nist.gov/vuln/detail/CVE-2021-3426)|python: Information disclosure via pydoc|python3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u5|
@@ -1848,7 +1848,7 @@
 |MEDIUM|[CVE-2021-4189](https://nvd.nist.gov/vuln/detail/CVE-2021-4189)|ftplib should not use the host from the PASV response|python3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u5|
 |MEDIUM|[CVE-2022-48564](https://nvd.nist.gov/vuln/detail/CVE-2022-48564)|python: DoS when processing malformed Apple Property List files in binary format|python3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
 |MEDIUM|[CVE-2022-48566](https://nvd.nist.gov/vuln/detail/CVE-2022-48566)|constant-time-defeating optimisations issue in the compare_digest function in Lib/hmac.p|python3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
-|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.7-minimal|3.7.3-2+deb10u3||
+|MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|python: Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.7-minimal|3.7.3-2+deb10u3||
 |MEDIUM|[CVE-2023-40217](https://nvd.nist.gov/vuln/detail/CVE-2023-40217)|python: TLS handshake bypass|python3.7-minimal|3.7.3-2+deb10u3|3.7.3-2+deb10u6|
 |MEDIUM|[CVE-2022-0529](https://nvd.nist.gov/vuln/detail/CVE-2022-0529)|Heap out-of-bound writes and reads during conversion of wide string to local string|unzip|6.0-23+deb10u2|6.0-23+deb10u3|
 |MEDIUM|[CVE-2022-0530](https://nvd.nist.gov/vuln/detail/CVE-2022-0530)|SIGSEGV during the conversion of an utf-8 string to a local string|unzip|6.0-23+deb10u2|6.0-23+deb10u3|
@@ -1920,9 +1920,8 @@
 |LOW|[CVE-2020-35507](https://nvd.nist.gov/vuln/detail/CVE-2020-35507)|NULL pointer dereference in bfd_pef_parse_function_stubs function in bfd/pef.c|binutils|2.31.1-16||
 |LOW|[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)|Race window allows users to own arbitrary files|binutils|2.31.1-16||
 |LOW|[CVE-2021-20284](https://nvd.nist.gov/vuln/detail/CVE-2021-20284)|binutils: Heap-based buffer overflow in _bfd_elf_slurp_secondary_reloc_section in elf.c|binutils|2.31.1-16||
-|LOW|[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)|stack buffer overflow WRITE may lead to a DoS via a crafted ELF|binutils|2.31.1-16||
+|LOW|[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)|binutils: stack buffer overflow WRITE may lead to a DoS via a crafted ELF|binutils|2.31.1-16||
 |LOW|[CVE-2021-32256](https://nvd.nist.gov/vuln/detail/CVE-2021-32256)|stack-overflow issue in demangle_type in rust-demangle.c.|binutils|2.31.1-16||
-|LOW|[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)|Excessive debug section size can cause excessive memory consumption in bfd's dwarf2.c read_section()|binutils|2.31.1-16||
 |LOW|[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)|binutils: stack memory exhaustion in demangle_path() in rust-demangle.c|binutils|2.31.1-16||
 |LOW|[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)|binutils: heap-based buffer overflow in avr_elf32_load_records_from_section() via large section para|binutils|2.31.1-16||
 |LOW|[CVE-2021-3826](https://nvd.nist.gov/vuln/detail/CVE-2021-3826)|Heap/stack buffer overflow in the dlang_lname function in d-demangle.c|binutils|2.31.1-16||
@@ -2010,9 +2009,8 @@
 |LOW|[CVE-2020-35507](https://nvd.nist.gov/vuln/detail/CVE-2020-35507)|NULL pointer dereference in bfd_pef_parse_function_stubs function in bfd/pef.c|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)|Race window allows users to own arbitrary files|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-20284](https://nvd.nist.gov/vuln/detail/CVE-2021-20284)|binutils: Heap-based buffer overflow in _bfd_elf_slurp_secondary_reloc_section in elf.c|binutils-common|2.31.1-16||
-|LOW|[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)|stack buffer overflow WRITE may lead to a DoS via a crafted ELF|binutils-common|2.31.1-16||
+|LOW|[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)|binutils: stack buffer overflow WRITE may lead to a DoS via a crafted ELF|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-32256](https://nvd.nist.gov/vuln/detail/CVE-2021-32256)|stack-overflow issue in demangle_type in rust-demangle.c.|binutils-common|2.31.1-16||
-|LOW|[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)|Excessive debug section size can cause excessive memory consumption in bfd's dwarf2.c read_section()|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)|binutils: stack memory exhaustion in demangle_path() in rust-demangle.c|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)|binutils: heap-based buffer overflow in avr_elf32_load_records_from_section() via large section para|binutils-common|2.31.1-16||
 |LOW|[CVE-2021-3826](https://nvd.nist.gov/vuln/detail/CVE-2021-3826)|Heap/stack buffer overflow in the dlang_lname function in d-demangle.c|binutils-common|2.31.1-16||
@@ -2100,9 +2098,8 @@
 |LOW|[CVE-2020-35507](https://nvd.nist.gov/vuln/detail/CVE-2020-35507)|NULL pointer dereference in bfd_pef_parse_function_stubs function in bfd/pef.c|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)|Race window allows users to own arbitrary files|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-20284](https://nvd.nist.gov/vuln/detail/CVE-2021-20284)|binutils: Heap-based buffer overflow in _bfd_elf_slurp_secondary_reloc_section in elf.c|binutils-x86-64-linux-gnu|2.31.1-16||
-|LOW|[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)|stack buffer overflow WRITE may lead to a DoS via a crafted ELF|binutils-x86-64-linux-gnu|2.31.1-16||
+|LOW|[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)|binutils: stack buffer overflow WRITE may lead to a DoS via a crafted ELF|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-32256](https://nvd.nist.gov/vuln/detail/CVE-2021-32256)|stack-overflow issue in demangle_type in rust-demangle.c.|binutils-x86-64-linux-gnu|2.31.1-16||
-|LOW|[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)|Excessive debug section size can cause excessive memory consumption in bfd's dwarf2.c read_section()|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)|binutils: stack memory exhaustion in demangle_path() in rust-demangle.c|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)|binutils: heap-based buffer overflow in avr_elf32_load_records_from_section() via large section para|binutils-x86-64-linux-gnu|2.31.1-16||
 |LOW|[CVE-2021-3826](https://nvd.nist.gov/vuln/detail/CVE-2021-3826)|Heap/stack buffer overflow in the dlang_lname function in d-demangle.c|binutils-x86-64-linux-gnu|2.31.1-16||
@@ -2343,9 +2340,8 @@
 |LOW|[CVE-2020-35507](https://nvd.nist.gov/vuln/detail/CVE-2020-35507)|NULL pointer dereference in bfd_pef_parse_function_stubs function in bfd/pef.c|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-20197](https://nvd.nist.gov/vuln/detail/CVE-2021-20197)|Race window allows users to own arbitrary files|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-20284](https://nvd.nist.gov/vuln/detail/CVE-2021-20284)|binutils: Heap-based buffer overflow in _bfd_elf_slurp_secondary_reloc_section in elf.c|libbinutils|2.31.1-16||
-|LOW|[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)|stack buffer overflow WRITE may lead to a DoS via a crafted ELF|libbinutils|2.31.1-16||
+|LOW|[CVE-2021-20294](https://nvd.nist.gov/vuln/detail/CVE-2021-20294)|binutils: stack buffer overflow WRITE may lead to a DoS via a crafted ELF|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-32256](https://nvd.nist.gov/vuln/detail/CVE-2021-32256)|stack-overflow issue in demangle_type in rust-demangle.c.|libbinutils|2.31.1-16||
-|LOW|[CVE-2021-3487](https://nvd.nist.gov/vuln/detail/CVE-2021-3487)|Excessive debug section size can cause excessive memory consumption in bfd's dwarf2.c read_section()|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-3530](https://nvd.nist.gov/vuln/detail/CVE-2021-3530)|binutils: stack memory exhaustion in demangle_path() in rust-demangle.c|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-3549](https://nvd.nist.gov/vuln/detail/CVE-2021-3549)|binutils: heap-based buffer overflow in avr_elf32_load_records_from_section() via large section para|libbinutils|2.31.1-16||
 |LOW|[CVE-2021-3826](https://nvd.nist.gov/vuln/detail/CVE-2021-3826)|Heap/stack buffer overflow in the dlang_lname function in d-demangle.c|libbinutils|2.31.1-16||
@@ -3175,7 +3171,7 @@
 |LOW|[CVE-2022-45886](https://nvd.nist.gov/vuln/detail/CVE-2022-45886)|kernel: use-after-free due to race condition occurring in dvb_net.c|linux-libc-dev|4.19.235-1|4.19.289-1|
 |LOW|[CVE-2022-45887](https://nvd.nist.gov/vuln/detail/CVE-2022-45887)|kernel: memory leak in ttusb_dec_exit_dvb() in media/usb/ttusb-dec/ttusb_dec.c|linux-libc-dev|4.19.235-1|4.19.289-1|
 |LOW|[CVE-2022-45919](https://nvd.nist.gov/vuln/detail/CVE-2022-45919)|kernel: use-after-free due to race condition occurring in dvb_ca_en50221.c|linux-libc-dev|4.19.235-1|4.19.289-1|
-|LOW|[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)|information leak in KVM_GET_DEBUGREGS ioctl on 32-bit systems|linux-libc-dev|4.19.235-1|4.19.282-1|
+|LOW|[CVE-2023-1513](https://nvd.nist.gov/vuln/detail/CVE-2023-1513)|kernel: KVM: information leak in KVM_GET_DEBUGREGS ioctl on 32-bit systems|linux-libc-dev|4.19.235-1|4.19.282-1|
 |LOW|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2023-23003](https://nvd.nist.gov/vuln/detail/CVE-2023-23003)|kernel: missing check for return value of hashmap__new() in the function expr__ctx_new|linux-libc-dev|4.19.235-1||
 |LOW|[CVE-2023-23039](https://nvd.nist.gov/vuln/detail/CVE-2023-23039)|kernel: tty: vcc: race condition leading to use-after-free in vcc_open()|linux-libc-dev|4.19.235-1||
