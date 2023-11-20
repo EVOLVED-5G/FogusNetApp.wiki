@@ -55,7 +55,7 @@
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|Bypass of verification of signatures in CHECKSUMS files|perl-base|5.24.1-3+deb9u7||
 |HIGH|[CVE-2020-16156](https://nvd.nist.gov/vuln/detail/CVE-2020-16156)|Bypass of verification of signatures in CHECKSUMS files|perl-modules-5.24|5.24.1-3+deb9u7||
 |HIGH|[CVE-2016-2779](https://nvd.nist.gov/vuln/detail/CVE-2016-2779)|util-linux: runuser tty hijack via TIOCSTI ioctl|util-linux|2.29.2-1+deb9u1||
-|HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.0.1|1.1.5|
+|HIGH|[CVE-2023-27561](https://nvd.nist.gov/vuln/detail/CVE-2023-27561)|runc: volume mount race condition (regression of CVE-2019-19921)|github.com/opencontainers/runc|v1.0.1|1.1.5|
 |MEDIUM|[CVE-2019-13627](https://nvd.nist.gov/vuln/detail/CVE-2019-13627)|ECDSA timing attack allowing private key leak|libgcrypt20|1.7.6-2+deb9u4||
 |MEDIUM|[CVE-2018-16868](https://nvd.nist.gov/vuln/detail/CVE-2018-16868)|Bleichenbacher-like side channel leakage in PKCS#1 v1.5 verification and padding oracle verification|libgnutls30|3.5.8-5+deb9u6||
 |MEDIUM|[CVE-2021-4209](https://nvd.nist.gov/vuln/detail/CVE-2021-4209)|Null pointer dereference in MD_UPDATE|libgnutls30|3.5.8-5+deb9u6||
@@ -70,7 +70,7 @@
 |MEDIUM|[CVE-2021-4160](https://nvd.nist.gov/vuln/detail/CVE-2021-4160)|openssl: Carry propagation bug in the MIPS32 and MIPS64 squaring procedure|openssl|1.1.0l-1~deb9u6||
 |MEDIUM|[CVE-2021-43784](https://nvd.nist.gov/vuln/detail/CVE-2021-43784)|integer overflow in netlink bytemsg length field allows attacker to override netlink-based container|github.com/opencontainers/runc|v1.0.1|1.0.3|
 |MEDIUM|[CVE-2022-29162](https://nvd.nist.gov/vuln/detail/CVE-2022-29162)|runc: incorrect handling of inheritable capabilities|github.com/opencontainers/runc|v1.0.1|1.1.2|
-|MEDIUM|[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)|AppArmor can be bypassed when `/proc` inside the container is symlinked with a specific mount config|github.com/opencontainers/runc|v1.0.1|1.1.5|
+|MEDIUM|[CVE-2023-28642](https://nvd.nist.gov/vuln/detail/CVE-2023-28642)|runc: AppArmor can be bypassed when `/proc` inside the container is symlinked with a specific mount |github.com/opencontainers/runc|v1.0.1|1.1.5|
 |MEDIUM|[CVE-2022-29526](https://nvd.nist.gov/vuln/detail/CVE-2022-29526)|faccessat checks wrong group|golang.org/x/sys|v0.0.0-20210817142637-7d9622a276b7|0.0.0-20220412211240-33da011f77ad|
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|bsdutils|1:2.29.2-1+deb9u1||
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.26-3||
@@ -119,6 +119,6 @@
 |LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|ncurses-bin|6.0+20161126-1+deb9u2||
 |LOW|[CVE-2018-7169](https://nvd.nist.gov/vuln/detail/CVE-2018-7169)|shadow-utils: newgidmap allows unprivileged user to drop supplementary groups potentially allowing p|passwd|1:4.4-4.1+deb9u1||
 |LOW|[CVE-2021-37600](https://nvd.nist.gov/vuln/detail/CVE-2021-37600)|util-linux: integer overflow can lead to buffer overflow in get_sem_elements() in sys-utils/ipcutils|util-linux|2.29.2-1+deb9u1||
-|LOW|[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)|Rootless runc makes `/sys/fs/cgroup` writable|github.com/opencontainers/runc|v1.0.1|1.1.5|
+|LOW|[CVE-2023-25809](https://nvd.nist.gov/vuln/detail/CVE-2023-25809)|runc: Rootless runc makes `/sys/fs/cgroup` writable|github.com/opencontainers/runc|v1.0.1|1.1.5|
 ***
-Date: 2023-11-10
+Date: 2023-11-20
