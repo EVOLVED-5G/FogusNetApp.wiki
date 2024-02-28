@@ -28,6 +28,6 @@
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-deploy.groovy](https://github.com/Telefonica/Evolved5g-fogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/pac/Jenkins-deploy.groovy#L13-L13)|[copying code](https://github.com/Telefonica/Evolved5g-fogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-destroy.groovy](https://github.com/Telefonica/Evolved5g-fogusNetApp/blob/699cd0dc9483f99e33e4340884d814dfb8bc0821/pac/Jenkins-destroy.groovy#L13-L13)|[copying code](https://github.com/Telefonica/Evolved5g-fogusNetApp/commit/699cd0dc9483f99e33e4340884d814dfb8bc0821)|Alejandro Molina Sanchez|2022-09-29 12:43|
 ***
-Date: 2024-02-20
+Date: 2024-02-28
 
 
